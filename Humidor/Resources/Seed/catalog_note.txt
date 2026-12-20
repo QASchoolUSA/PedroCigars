@@ -1,0 +1,2 @@
+Catalog seed lives in CatalogService.seedCatalog() for offline-first demo.
+Production imports should load from Supabase `cigars` table via Edge Function sync.

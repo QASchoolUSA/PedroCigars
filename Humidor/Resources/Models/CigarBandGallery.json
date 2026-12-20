@@ -1,0 +1,1272 @@
+{
+  "version": 1,
+  "modelName": "CigarBandEmbedding",
+  "embeddingDim": 0,
+  "note": "Class labels from Create ML map to these catalog IDs. Fill embeddings after an embedding-model export; classifier path uses labels.",
+  "entries": [
+    {
+      "cigarId": "4db4a9d9-ae4c-370c-9e96-825c7c380b2f",
+      "brand": "Padron",
+      "line": "1964 Anniversary",
+      "vitola": "Diplomatico",
+      "imageCount": 25,
+      "embeddings": []
+    },
+    {
+      "cigarId": "16c023fe-a703-310d-800a-9e9c9a5c62a3",
+      "brand": "Padron",
+      "line": "1926 Serie",
+      "vitola": "No. 9",
+      "imageCount": 25,
+      "embeddings": []
+    },
+    {
+      "cigarId": "c3087664-3f4c-344a-8551-864ff00ef8b3",
+      "brand": "Arturo Fuente",
+      "line": "OpusX",
+      "vitola": "Perfecxion X",
+      "imageCount": 25,
+      "embeddings": []
+    },
+    {
+      "cigarId": "a697c985-a3b8-375f-86fa-0c23c944ba53",
+      "brand": "Arturo Fuente",
+      "line": "Hemingway",
+      "vitola": "Short Story",
+      "imageCount": 25,
+      "embeddings": []
+    },
+    {
+      "cigarId": "138254e1-d5e2-3786-a928-8582c0c1f421",
+      "brand": "Oliva",
+      "line": "Serie V Melanio",
+      "vitola": "Figurado",
+      "imageCount": 25,
+      "embeddings": []
+    },
+    {
+      "cigarId": "023a36f4-ed6a-3909-b6fd-29352203e5cf",
+      "brand": "My Father",
+      "line": "Le Bijou 1922",
+      "vitola": "Torpedo Box Pressed",
+      "imageCount": 25,
+      "embeddings": []
+    },
+    {
+      "cigarId": "5e17315b-1b06-3f32-b7e7-856c3187555c",
+      "brand": "My Father",
+      "line": "The Judge",
+      "vitola": "Grand Robusto",
+      "imageCount": 25,
+      "embeddings": []
+    },
+    {
+      "cigarId": "f72acdad-17db-328c-93e2-f27ca09b7067",
+      "brand": "Davidoff",
+      "line": "Winston Churchill",
+      "vitola": "The Late Hour Robusto",
+      "imageCount": 25,
+      "embeddings": []
+    },
+    {
+      "cigarId": "93e12e62-9a28-3c74-ba2d-08da3c584a52",
+      "brand": "Davidoff",
+      "line": "Aniversario",
+      "vitola": "No. 3",
+      "imageCount": 25,
+      "embeddings": []
+    },
+    {
+      "cigarId": "f4247132-77af-316e-ac33-7f8b6ebe5b8f",
+      "brand": "Cohiba",
+      "line": "Behike",
+      "vitola": "BHK 52",
+      "imageCount": 25,
+      "embeddings": []
+    },
+    {
+      "cigarId": "e76ae114-1536-356d-b72b-46f4395e9bfd",
+      "brand": "Montecristo",
+      "line": "No. 2",
+      "vitola": "Pir\u00e1mide",
+      "imageCount": 25,
+      "embeddings": []
+    },
+    {
+      "cigarId": "f1ba89e8-46fb-3d5b-adb3-fc5518a917e6",
+      "brand": "Partagas",
+      "line": "Serie D No. 4",
+      "vitola": "Robusto",
+      "imageCount": 25,
+      "embeddings": []
+    },
+    {
+      "cigarId": "ce99be7c-e41f-3cb0-9efa-f47accef282e",
+      "brand": "Romeo y Julieta",
+      "line": "Churchill",
+      "vitola": "Churchill",
+      "imageCount": 25,
+      "embeddings": []
+    },
+    {
+      "cigarId": "2b44dc48-5aa9-357c-8f7f-90769e518930",
+      "brand": "Oliva",
+      "line": "Serie V",
+      "vitola": "Double Robusto",
+      "imageCount": 25,
+      "embeddings": []
+    },
+    {
+      "cigarId": "6a9f8a62-574b-308f-b448-bec16f41c047",
+      "brand": "Cohiba",
+      "line": "Siglo VI",
+      "vitola": "Siglo VI",
+      "imageCount": 20,
+      "embeddings": []
+    },
+    {
+      "cigarId": "c2b4c1b8-8eae-3696-8c38-79d42dfdac2f",
+      "brand": "Padron",
+      "line": "Family Reserve",
+      "vitola": "No. 45",
+      "imageCount": 25,
+      "embeddings": []
+    },
+    {
+      "cigarId": "87f1aa76-2105-3f67-9587-e9cf3ebaefd1",
+      "brand": "Arturo Fuente",
+      "line": "Don Carlos",
+      "vitola": "Robusto",
+      "imageCount": 25,
+      "embeddings": []
+    },
+    {
+      "cigarId": "9a479b26-2dfc-3261-80b7-d7d4e27b8192",
+      "brand": "Davidoff",
+      "line": "Grand Cru",
+      "vitola": "No. 2",
+      "imageCount": 25,
+      "embeddings": []
+    },
+    {
+      "cigarId": "e8d3736d-8f4d-3e02-9b3c-7f17772ff691",
+      "brand": "Cohiba",
+      "line": "Robusto",
+      "vitola": "Robusto",
+      "imageCount": 25,
+      "embeddings": []
+    },
+    {
+      "cigarId": "3e2c5d8a-a3d6-3ea9-b610-4c8c463a46c6",
+      "brand": "Hoyo de Monterrey",
+      "line": "Epicure No. 2",
+      "vitola": "Robusto",
+      "imageCount": 25,
+      "embeddings": []
+    },
+    {
+      "cigarId": "36b6cb32-1a27-3fb4-8752-c6c61a050388",
+      "brand": "Liga Privada",
+      "line": "No. 9",
+      "vitola": "Robusto",
+      "imageCount": 25,
+      "embeddings": []
+    },
+    {
+      "cigarId": "8ba366dd-6b06-36a6-a075-3b1beff013f4",
+      "brand": "Liga Privada",
+      "line": "T52",
+      "vitola": "Belicoso",
+      "imageCount": 25,
+      "embeddings": []
+    },
+    {
+      "cigarId": "c5c36e69-acf4-3500-8c7a-da0e27bc9123",
+      "brand": "Bolivar",
+      "line": "Belicosos Finos",
+      "vitola": "Belicoso",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "0fb48ba0-ef9f-3ccb-a343-a1086e82dda7",
+      "brand": "Arturo Fuente",
+      "line": "8-5-8",
+      "vitola": "8-5-8",
+      "imageCount": 12,
+      "embeddings": []
+    },
+    {
+      "cigarId": "e92a337f-e761-3427-9440-eb4637fa20f9",
+      "brand": "Ashton",
+      "line": "ESG",
+      "vitola": "22-Year Salute",
+      "imageCount": 12,
+      "embeddings": []
+    },
+    {
+      "cigarId": "df162698-13e9-3f41-9e54-78d10ed45681",
+      "brand": "Ashton",
+      "line": "VSG",
+      "vitola": "Robusto",
+      "imageCount": 15,
+      "embeddings": []
+    },
+    {
+      "cigarId": "37831dd6-20d0-34b8-bea2-1ca4c5ce7b27",
+      "brand": "Drew Estate",
+      "line": "Undercrown Maduro",
+      "vitola": "Gran Toro",
+      "imageCount": 2,
+      "embeddings": []
+    },
+    {
+      "cigarId": "8e0a3abe-2632-3fa6-96b7-8756a0262e93",
+      "brand": "Drew Estate",
+      "line": "Acid",
+      "vitola": "Blue Blondie",
+      "imageCount": 15,
+      "embeddings": []
+    },
+    {
+      "cigarId": "e3b3922a-a9f3-3b91-bbab-1cb8bb607e73",
+      "brand": "Alec Bradley",
+      "line": "Prensado",
+      "vitola": "Robusto",
+      "imageCount": 15,
+      "embeddings": []
+    },
+    {
+      "cigarId": "3b07359c-b960-3bde-82de-6893c3e529f3",
+      "brand": "Alec Bradley",
+      "line": "Black Market",
+      "vitola": "Punk",
+      "imageCount": 15,
+      "embeddings": []
+    },
+    {
+      "cigarId": "cd65a083-ce09-38ad-b4c7-9bf94ce78470",
+      "brand": "Rocky Patel",
+      "line": "Decade",
+      "vitola": "Toro",
+      "imageCount": 15,
+      "embeddings": []
+    },
+    {
+      "cigarId": "bf567228-cb4e-3f1e-bd2d-6c2a1eb9a36a",
+      "brand": "Rocky Patel",
+      "line": "Vintage 1990",
+      "vitola": "Juniors",
+      "imageCount": 15,
+      "embeddings": []
+    },
+    {
+      "cigarId": "ae406de6-eedc-3811-a6a5-4cbdc7911230",
+      "brand": "CAO",
+      "line": "Brazilia",
+      "vitola": "Gol!",
+      "imageCount": 15,
+      "embeddings": []
+    },
+    {
+      "cigarId": "872d2d9e-da57-311a-959b-a5c4c2712208",
+      "brand": "CAO",
+      "line": "Consigliere",
+      "vitola": "Soldier",
+      "imageCount": 15,
+      "embeddings": []
+    },
+    {
+      "cigarId": "1b5558af-f10e-3440-8c1f-8a8e03a69cf9",
+      "brand": "Plasencia",
+      "line": "Alma Fuerte",
+      "vitola": "Generacion V",
+      "imageCount": 15,
+      "embeddings": []
+    },
+    {
+      "cigarId": "8d31af94-74ab-344a-a380-f7b98375f15d",
+      "brand": "Plasencia",
+      "line": "Cosecha 149",
+      "vitola": "La Vega",
+      "imageCount": 15,
+      "embeddings": []
+    },
+    {
+      "cigarId": "aed8580b-df1f-3c90-82a3-63f41638e68b",
+      "brand": "Foundation",
+      "line": "The Tabernacle",
+      "vitola": "Broadleaf Toro",
+      "imageCount": 15,
+      "embeddings": []
+    },
+    {
+      "cigarId": "7c2963ae-83b7-3d43-acd6-53cb9e7ac9f8",
+      "brand": "Foundation",
+      "line": "Charter Oak",
+      "vitola": "Maduro Grande",
+      "imageCount": 15,
+      "embeddings": []
+    },
+    {
+      "cigarId": "aaf3d9e7-ff6e-3453-b6a5-29b45111c447",
+      "brand": "Tatuaje",
+      "line": "Havana VI",
+      "vitola": "Nobles",
+      "imageCount": 15,
+      "embeddings": []
+    },
+    {
+      "cigarId": "cabffad2-48f1-3112-b659-f8b1f1a1cec4",
+      "brand": "Tatuaje",
+      "line": "Black Label",
+      "vitola": "Petit Cazadores",
+      "imageCount": 15,
+      "embeddings": []
+    },
+    {
+      "cigarId": "d00af77e-b8d3-32ab-a162-e5d6a1dd4e00",
+      "brand": "Caldwell",
+      "line": "Long Live The King",
+      "vitola": "Commandante",
+      "imageCount": 15,
+      "embeddings": []
+    },
+    {
+      "cigarId": "96620c17-cb03-359b-8ba5-11406c9aa508",
+      "brand": "Crowned Heads",
+      "line": "Mil Dias",
+      "vitola": "Edmundo",
+      "imageCount": 15,
+      "embeddings": []
+    },
+    {
+      "cigarId": "86ba4943-9e3b-3a67-a383-138d07497320",
+      "brand": "Southern Draw",
+      "line": "Kudzu",
+      "vitola": "Toro",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "a6dbbc12-b420-3af5-a532-98e61e2c99da",
+      "brand": "Warped",
+      "line": "La Hacienda",
+      "vitola": "Gran Robusto",
+      "imageCount": 15,
+      "embeddings": []
+    },
+    {
+      "cigarId": "3f897b32-2126-394a-b4de-0bbaece32075",
+      "brand": "Punch",
+      "line": "Punch Punch",
+      "vitola": "Corona Gorda",
+      "imageCount": 15,
+      "embeddings": []
+    },
+    {
+      "cigarId": "1241fc48-b434-3aaf-b520-6e902b0d1787",
+      "brand": "La Aroma de Cuba",
+      "line": "Mi Amor",
+      "vitola": "Belicoso",
+      "imageCount": 15,
+      "embeddings": []
+    },
+    {
+      "cigarId": "5fc4bbaf-fc64-3f0d-8ba4-e2adbae19b75",
+      "brand": "Macanudo",
+      "line": "Cafe",
+      "vitola": "Hyde Park",
+      "imageCount": 15,
+      "embeddings": []
+    },
+    {
+      "cigarId": "db3772d5-35de-3c20-978b-7d06d102186d",
+      "brand": "Montecristo",
+      "line": "White",
+      "vitola": "Toro",
+      "imageCount": 15,
+      "embeddings": []
+    },
+    {
+      "cigarId": "4c85d5ca-942b-3751-84a4-fc637411aaa9",
+      "brand": "Romeo y Julieta",
+      "line": "1875",
+      "vitola": "Exhibicion No. 3",
+      "imageCount": 15,
+      "embeddings": []
+    },
+    {
+      "cigarId": "101c7a92-10da-3593-9eac-d7281bb9e553",
+      "brand": "Gurkha",
+      "line": "Ghost",
+      "vitola": "Shadow",
+      "imageCount": 15,
+      "embeddings": []
+    },
+    {
+      "cigarId": "10294cf3-ee11-3ee0-a780-8dbfddea1d84",
+      "brand": "Perdomo",
+      "line": "Reserve 10th Anniversary",
+      "vitola": "Champagne Epicure",
+      "imageCount": 15,
+      "embeddings": []
+    },
+    {
+      "cigarId": "a319d50d-f2ae-3c01-930d-05d0a07e4141",
+      "brand": "Perdomo",
+      "line": "Habano Bourbon Barrel-Aged",
+      "vitola": "Epicure",
+      "imageCount": 15,
+      "embeddings": []
+    },
+    {
+      "cigarId": "9895a484-383a-3088-8884-e7f5b1cdd9a0",
+      "brand": "AJ Fernandez",
+      "line": "New World",
+      "vitola": "Dorado Toro",
+      "imageCount": 15,
+      "embeddings": []
+    },
+    {
+      "cigarId": "aa4a3c1e-8404-3ecd-903f-329ca0f8d81c",
+      "brand": "AJ Fernandez",
+      "line": "San Lotano",
+      "vitola": "Oval Toro",
+      "imageCount": 4,
+      "embeddings": []
+    },
+    {
+      "cigarId": "b3384825-5bc5-35ac-947c-d13a4e5dde86",
+      "brand": "E.P. Carrillo",
+      "line": "Pledge",
+      "vitola": "Apogee",
+      "imageCount": 15,
+      "embeddings": []
+    },
+    {
+      "cigarId": "ff9dc821-b2d4-3f65-917d-08f76fe69e0a",
+      "brand": "E.P. Carrillo",
+      "line": "Core Plus",
+      "vitola": "Natural Divinos",
+      "imageCount": 15,
+      "embeddings": []
+    },
+    {
+      "cigarId": "433117bd-bf4d-3cd5-a493-c8d05681d751",
+      "brand": "Trinidad",
+      "line": "Fundadores",
+      "vitola": "Fundadores",
+      "imageCount": 7,
+      "embeddings": []
+    },
+    {
+      "cigarId": "295402ec-ff68-34ca-b440-9841c84d4da4",
+      "brand": "Ramon Allones",
+      "line": "Specially Selected",
+      "vitola": "Robusto",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "6ffa9cbe-ea17-33bc-8ded-3bcbcec3a172",
+      "brand": "H. Upmann",
+      "line": "Magnum 46",
+      "vitola": "Corona Gorda",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "1f91e960-86e1-3e85-9177-57f706c74f99",
+      "brand": "Cuaba",
+      "line": "Divinos",
+      "vitola": "Perfecto",
+      "imageCount": 9,
+      "embeddings": []
+    },
+    {
+      "cigarId": "bcd2d215-872c-38c2-8577-1d306e4c1a38",
+      "brand": "Quai d'Orsay",
+      "line": "No. 50",
+      "vitola": "Robusto",
+      "imageCount": 12,
+      "embeddings": []
+    },
+    {
+      "cigarId": "d51b4207-5caf-3cf0-9e21-12ebda08fac7",
+      "brand": "Juan Lopez",
+      "line": "Seleccion No. 2",
+      "vitola": "Robusto",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "1cdbf0d0-86fa-3f16-a4da-4b0426bbb0cf",
+      "brand": "San Cristobal de la Habana",
+      "line": "El Prado",
+      "vitola": "Robusto",
+      "imageCount": 6,
+      "embeddings": []
+    },
+    {
+      "cigarId": "5f1d0a99-54f2-3a53-959b-03f2d13f35bc",
+      "brand": "La Flor Dominicana",
+      "line": "Air Bender",
+      "vitola": "Chisel",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "3ba2d8e0-24a6-3455-b7e2-461f7bb7bbe9",
+      "brand": "La Flor Dominicana",
+      "line": "Ligero",
+      "vitola": "Cabinet Oscuro L-400",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "28901ce2-fc36-3dad-b5bd-6e3e7ae7a28a",
+      "brand": "Illusione",
+      "line": "68",
+      "vitola": "Corojo",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "783bdadc-c8cf-3751-bd87-74d3e5015eb1",
+      "brand": "Dunbarton Tobacco & Trust",
+      "line": "Sobremesa",
+      "vitola": "Robusto Grande",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "754d8f8e-7fee-340c-9b1e-f2d9f7195fd1",
+      "brand": "Dunbarton Tobacco & Trust",
+      "line": "Sobremesa Br\u00fbl\u00e9e",
+      "vitola": "Blue",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "956cd602-02ba-36fd-b489-afd1ce5b9763",
+      "brand": "Aladino",
+      "line": "Classic",
+      "vitola": "Robusto",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "dc1d7312-7981-3d31-81fd-5f5096bddfd9",
+      "brand": "Aganorsa Leaf",
+      "line": "Aniversario",
+      "vitola": "Toro",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "a623f19f-cde4-3c72-9fdd-bc39f76957f9",
+      "brand": "RoMa Craft",
+      "line": "Crognolino",
+      "vitola": "Short Robusto",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "3c6c9714-81df-3e7e-bacd-1a192a51c58b",
+      "brand": "RoMa Craft",
+      "line": "Intemperance",
+      "vitola": "EC XVIII Wharf Rat",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "73a6e8aa-a55d-3b15-9d5d-6e660311183d",
+      "brand": "Brick House",
+      "line": "Mighty Mighty",
+      "vitola": "Toro",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "ab9f98fe-0daf-373a-bb94-00ac4f54f33c",
+      "brand": "Nub",
+      "line": "Cameroon",
+      "vitola": "460",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "c663487f-68e8-3a36-82a6-219f854f55d6",
+      "brand": "Avo",
+      "line": "Classic",
+      "vitola": "No. 2",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "b0ff4f37-1b21-3bed-9c36-cd67e2fbf75b",
+      "brand": "Camacho",
+      "line": "Corojo",
+      "vitola": "Robusto",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "d4597a41-3e4d-3009-85cf-060f990096dc",
+      "brand": "H. Upmann",
+      "line": "The Banker",
+      "vitola": "Currency",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "28aca028-2c18-3baf-9f56-e5de6cfdc436",
+      "brand": "Aging Room",
+      "line": "Quattro Nicaragua",
+      "vitola": "Espressivo",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "7c606b80-a5c3-3d63-b028-b594d1f88bb8",
+      "brand": "San Cristobal",
+      "line": "Quintessence",
+      "vitola": "Robusto",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "f1924079-388e-31a6-b639-567a83b85cbd",
+      "brand": "My Father",
+      "line": "Flor de las Antillas",
+      "vitola": "Toro",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "d659015b-7604-379b-85cf-ab6f6c0f87db",
+      "brand": "Oliva",
+      "line": "Connecticut Reserve",
+      "vitola": "Robusto",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "e83e8aa4-a6b5-34af-8aac-0f56c0fb547a",
+      "brand": "Padron",
+      "line": "Damaso",
+      "vitola": "No. 12",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "da77a635-f629-3161-aabc-62472eb7df4c",
+      "brand": "Arturo Fuente",
+      "line": "Chateau Fuente",
+      "vitola": "King T",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "c3ffad32-4b98-34a5-8d07-f6851820ddcd",
+      "brand": "Drew Estate",
+      "line": "Deadwood",
+      "vitola": "Sweet Jane",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "61828f0f-3239-34be-914a-e46629d6233f",
+      "brand": "Cohiba",
+      "line": "Blue",
+      "vitola": "Robusto",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "bfb32dea-086d-3a42-936c-4e4d48f8c91c",
+      "brand": "Montecristo",
+      "line": "Espada",
+      "vitola": "Guard",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "26c2e004-ce85-322e-b411-551a5f2d8599",
+      "brand": "Jose L. Piedra",
+      "line": "Cazadores",
+      "vitola": "Cazadores",
+      "imageCount": 6,
+      "embeddings": []
+    },
+    {
+      "cigarId": "13230b6c-5a9d-3851-83eb-e6b35126cbe3",
+      "brand": "Diamond Crown",
+      "line": "Maximus",
+      "vitola": "No. 4",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "7f088c93-5dbd-3fe0-b3d6-bd2b195bcb28",
+      "brand": "Kristoff",
+      "line": "San Andres",
+      "vitola": "Robusto",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "1a52f17c-fb91-3928-863c-06ea89910020",
+      "brand": "Room101",
+      "line": "Farce",
+      "vitola": "Robusto",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "87caff17-35f9-3484-82bf-40d26051b594",
+      "brand": "Joya de Nicaragua",
+      "line": "Anta\u00f1o 1970",
+      "vitola": "Gran Consul",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "5fd6e692-2005-3a28-8c24-9c1fdbe10ad6",
+      "brand": "Joya de Nicaragua",
+      "line": "Cuatro Cinco",
+      "vitola": "Edici\u00f3n Suprema",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "ea323994-6299-3b65-8776-95fb20f05cd4",
+      "brand": "Tatuaje",
+      "line": "Fausto FT140",
+      "vitola": "Toro",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "599c6717-2127-3357-8571-93eedf2c8542",
+      "brand": "Crowned Heads",
+      "line": "Four Kicks",
+      "vitola": "Corona Gorda",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "380cd915-7944-3212-8556-53ed1e72bfd3",
+      "brand": "Foundation",
+      "line": "El Gueguense",
+      "vitola": "Toro",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "975966ea-749a-3672-b415-5c6fab10199b",
+      "brand": "E.P. Carrillo",
+      "line": "La Historia",
+      "vitola": "El Senador",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "991a2752-b340-31be-8707-4cd460d73f4b",
+      "brand": "Arturo Fuente",
+      "line": "A\u00f1ejo",
+      "vitola": "No. 48",
+      "imageCount": 12,
+      "embeddings": []
+    },
+    {
+      "cigarId": "5a30e6ff-18bd-3be2-b123-9d8b6de888be",
+      "brand": "Arturo Fuente",
+      "line": "Casa Cuba",
+      "vitola": "Divine Inspiration",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "5d4602d6-f121-3ebc-9d75-10dd5758d6cb",
+      "brand": "Arturo Fuente",
+      "line": "Don Carlos",
+      "vitola": "Eye of the Shark",
+      "imageCount": 25,
+      "embeddings": []
+    },
+    {
+      "cigarId": "1651b32e-6c49-346c-bf26-4f8fb4d4f7f9",
+      "brand": "Arturo Fuente",
+      "line": "Double Chateau",
+      "vitola": "Fuente",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "56480bdb-facd-3ecb-acd2-bf7d1d14c306",
+      "brand": "Arturo Fuente",
+      "line": "Fuente Fuente",
+      "vitola": "OpusX Angel's Share Robusto",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "34494c34-87f7-3c3a-86d1-d7062979c97d",
+      "brand": "Arturo Fuente",
+      "line": "Gran Reserva",
+      "vitola": "Cuban Belicoso",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "556e8e2c-59b9-3205-83e2-5d4ef43a832b",
+      "brand": "Arturo Fuente",
+      "line": "Hemingway",
+      "vitola": "Classic",
+      "imageCount": 25,
+      "embeddings": []
+    },
+    {
+      "cigarId": "3f564e5b-6463-375f-a3af-da974127d881",
+      "brand": "Arturo Fuente",
+      "line": "Hungaros",
+      "vitola": "Pyramid",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "d00840cc-056a-301b-9eac-b7ce83e95b14",
+      "brand": "Arturo Fuente",
+      "line": "OpusX",
+      "vitola": "Super Fly",
+      "imageCount": 25,
+      "embeddings": []
+    },
+    {
+      "cigarId": "d6798f0c-d6a5-3871-9a64-62de9ec1f087",
+      "brand": "Arturo Fuente",
+      "line": "Rosado Sungrown",
+      "vitola": "Magnum R",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "90201836-52e8-37de-8172-33ec1962af94",
+      "brand": "Davidoff",
+      "line": "Aniversario",
+      "vitola": "Special T",
+      "imageCount": 25,
+      "embeddings": []
+    },
+    {
+      "cigarId": "22cce1ba-fcbc-390c-9e8d-5d0b2f1568e5",
+      "brand": "Davidoff",
+      "line": "Escurio",
+      "vitola": "Robusto",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "dc663948-eb3d-374a-8c48-df4ff0abee71",
+      "brand": "Davidoff",
+      "line": "Grand Cru",
+      "vitola": "Robusto",
+      "imageCount": 25,
+      "embeddings": []
+    },
+    {
+      "cigarId": "e10e0146-ea2d-32bd-989c-612721dae6fe",
+      "brand": "Davidoff",
+      "line": "Millennium Blend",
+      "vitola": "Robusto",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "1ff206c4-cff9-3535-9849-d00064ecf2cb",
+      "brand": "Davidoff",
+      "line": "Nicaragua",
+      "vitola": "Robusto",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "a36b1554-0d26-3d25-8694-22f33583e457",
+      "brand": "Davidoff",
+      "line": "Primeros",
+      "vitola": "Dominican Maduro",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "9fd0db43-b30b-37d2-bed2-3f96119a6d54",
+      "brand": "Davidoff",
+      "line": "Signature",
+      "vitola": "No. 2",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "c586c0a2-a559-3afe-b808-e48273aa22eb",
+      "brand": "Davidoff",
+      "line": "Winston Churchill",
+      "vitola": "The Raconteur Toro",
+      "imageCount": 25,
+      "embeddings": []
+    },
+    {
+      "cigarId": "7bac5f23-d43d-390a-95e3-7ba42a1d481c",
+      "brand": "Davidoff",
+      "line": "Yamasa",
+      "vitola": "Robusto",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "767b9ad6-afc0-3dea-82f8-3e9f09b56fdc",
+      "brand": "Cohiba",
+      "line": "Behike",
+      "vitola": "BHK 54",
+      "imageCount": 25,
+      "embeddings": []
+    },
+    {
+      "cigarId": "3383434e-3b10-3ff3-9f0f-f82f0e83cea8",
+      "brand": "Cohiba",
+      "line": "Black",
+      "vitola": "Robusto",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "48b54b6b-a5a0-3f1f-b8de-1d0b35762eb2",
+      "brand": "Cohiba",
+      "line": "Connecticut",
+      "vitola": "Robusto",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "c960ab43-e6aa-3645-b23b-058c681aeeca",
+      "brand": "Cohiba",
+      "line": "Esplendidos",
+      "vitola": "Churchill",
+      "imageCount": 25,
+      "embeddings": []
+    },
+    {
+      "cigarId": "7bd34d23-f79a-3169-aa4f-9dc73257220f",
+      "brand": "Cohiba",
+      "line": "Lanceros",
+      "vitola": "Lancero",
+      "imageCount": 25,
+      "embeddings": []
+    },
+    {
+      "cigarId": "b62e73f6-85ab-322a-85a2-d6f36a05e24c",
+      "brand": "Cohiba",
+      "line": "Maduro 5",
+      "vitola": "Secretos",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "a664e331-4008-383d-b95c-fcb4232ac333",
+      "brand": "Cohiba",
+      "line": "Medio Siglo",
+      "vitola": "Robusto",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "15dfb207-b280-33a0-877e-1066447c4b29",
+      "brand": "Cohiba",
+      "line": "Red Dot",
+      "vitola": "Robusto",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "eeab3fd3-719a-3337-a9a8-f6bb829fa2e0",
+      "brand": "Cohiba",
+      "line": "Siglo II",
+      "vitola": "Siglo II",
+      "imageCount": 12,
+      "embeddings": []
+    },
+    {
+      "cigarId": "3274eaa8-db2c-350c-a393-06b744134997",
+      "brand": "Cohiba",
+      "line": "Siglo IV",
+      "vitola": "Siglo IV",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "ae1a49af-3e13-3108-8e06-b34f99231361",
+      "brand": "Padron",
+      "line": "1926 Serie",
+      "vitola": "No. 6",
+      "imageCount": 25,
+      "embeddings": []
+    },
+    {
+      "cigarId": "ed6eb566-e1d3-359d-bc8d-a789c7fdfcf1",
+      "brand": "Padron",
+      "line": "1964 Anniversary",
+      "vitola": "Exclusivo",
+      "imageCount": 25,
+      "embeddings": []
+    },
+    {
+      "cigarId": "c18ac350-6d2d-3150-8f89-3750a1ebbcd0",
+      "brand": "Padron",
+      "line": "Family Reserve",
+      "vitola": "No. 50",
+      "imageCount": 25,
+      "embeddings": []
+    },
+    {
+      "cigarId": "8a91738f-3be0-3153-a192-33e286556f50",
+      "brand": "Padron",
+      "line": "Serie 2000",
+      "vitola": "Robusto",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "3b3b543e-3c0a-3a61-ac8d-3431e94df415",
+      "brand": "Padron",
+      "line": "Serie 3000",
+      "vitola": "Robusto",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "d1393ffd-12fa-33ad-916b-1d93f00f6f2e",
+      "brand": "Montecristo",
+      "line": "Classic",
+      "vitola": "Robusto",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "181323eb-4c5d-3a01-a6f5-91a85dfbfc66",
+      "brand": "Montecristo",
+      "line": "Edmundo",
+      "vitola": "Edmundo",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "84d96978-86d0-3f80-bcb1-aacce558c012",
+      "brand": "Montecristo",
+      "line": "No. 4",
+      "vitola": "Corona",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "02367360-ccf1-370f-be43-620189eb649d",
+      "brand": "Montecristo",
+      "line": "Open Eagle",
+      "vitola": "Robusto",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "68cdd106-94fd-38a6-bf0e-230e1c79b64a",
+      "brand": "Oliva",
+      "line": "Master Blends 3",
+      "vitola": "Robusto",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "49696728-926b-3a34-be92-8d5050d59089",
+      "brand": "Oliva",
+      "line": "Serie G",
+      "vitola": "Robusto",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "99280e0c-1f69-3746-b6b9-bd699cd30dd3",
+      "brand": "Oliva",
+      "line": "Serie O",
+      "vitola": "Robusto",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "3e887870-74ae-3e1a-aa62-ebd3072e4071",
+      "brand": "Oliva",
+      "line": "Serie V Melanio",
+      "vitola": "Robusto",
+      "imageCount": 25,
+      "embeddings": []
+    },
+    {
+      "cigarId": "aa08f549-7e52-3351-b5d0-3516918442c5",
+      "brand": "My Father",
+      "line": "Connecticut",
+      "vitola": "Robusto",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "8f24f146-4572-3d8b-a23d-9036a0788e82",
+      "brand": "My Father",
+      "line": "La Opulencia",
+      "vitola": "Toro",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "3325524e-1336-39b2-82dc-f7e239fb21b3",
+      "brand": "My Father",
+      "line": "Le Bijou 1922",
+      "vitola": "Grand Robusto",
+      "imageCount": 25,
+      "embeddings": []
+    },
+    {
+      "cigarId": "1d3b0fba-50d6-3cde-b3c0-7acdc66ae80f",
+      "brand": "Liga Privada",
+      "line": "H99",
+      "vitola": "Toro",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "be8f21f8-d8dc-31ee-a016-ed622b9b8704",
+      "brand": "Liga Privada",
+      "line": "No. 9",
+      "vitola": "Corona Viva",
+      "imageCount": 25,
+      "embeddings": []
+    },
+    {
+      "cigarId": "effb01d0-5dc4-3eaa-b967-2c3e4b879c46",
+      "brand": "Liga Privada",
+      "line": "\u00danico Serie",
+      "vitola": "Dirty Rat",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "e82aba9f-a18d-39b1-a29a-3c68ec1edcb7",
+      "brand": "Partagas",
+      "line": "Lusitanias",
+      "vitola": "Double Corona",
+      "imageCount": 12,
+      "embeddings": []
+    },
+    {
+      "cigarId": "8daede5d-2cdc-3b37-8dce-baad119a7045",
+      "brand": "Partagas",
+      "line": "Serie P No. 2",
+      "vitola": "Pir\u00e1mide",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "50b62018-363b-3ded-b902-72eff5a66ed1",
+      "brand": "Romeo y Julieta",
+      "line": "Wide Churchill",
+      "vitola": "Wide Churchill",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "c572bae3-a619-3c08-9a54-fa1daeb97f3b",
+      "brand": "Hoyo de Monterrey",
+      "line": "Double Coronas",
+      "vitola": "Double Corona",
+      "imageCount": 12,
+      "embeddings": []
+    },
+    {
+      "cigarId": "d1c00066-f737-334b-b454-fb7f6c44be00",
+      "brand": "Hoyo de Monterrey",
+      "line": "Epicure No. 1",
+      "vitola": "Corona Gorda",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "ea561e6e-5efc-3810-981d-d195e38ba35f",
+      "brand": "Ashton",
+      "line": "Cabinet",
+      "vitola": "No. 7",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "899c6360-ce7d-3f1a-9c7d-a9e86f1c5479",
+      "brand": "Ashton",
+      "line": "Classic",
+      "vitola": "8-9-8",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "83569186-4818-3df8-aa9e-1eb9b5bf70c8",
+      "brand": "Ashton",
+      "line": "Magnum",
+      "vitola": "Robusto",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "079419bf-11a2-3f32-8574-8230059739b8",
+      "brand": "Drew Estate",
+      "line": "Herrera Esteli",
+      "vitola": "Robusto Deluxe",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "bab9a05f-3a0a-3236-982d-acba975b1896",
+      "brand": "Drew Estate",
+      "line": "Kentucky Fire Cured",
+      "vitola": "Just a Friend",
+      "imageCount": 7,
+      "embeddings": []
+    },
+    {
+      "cigarId": "876a7f40-645d-36d2-bf14-5ea3845d9c69",
+      "brand": "Drew Estate",
+      "line": "Undercrown Shade",
+      "vitola": "Gran Toro",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "f3db34d6-1ad8-342f-9815-33265bad2a7b",
+      "brand": "Plasencia",
+      "line": "Alma del Campo",
+      "vitola": "Tribu",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "3b49343a-9010-37ac-97be-ff36b25b8f19",
+      "brand": "Plasencia",
+      "line": "Reserva Original",
+      "vitola": "Robusto",
+      "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "4fc21064-dac9-3fd9-bb8e-6e76a90df893",
+      "brand": "Plasencia",
+      "line": "Sixto I",
+      "vitola": "Hexagono",
+      "imageCount": 10,
+      "embeddings": []
+    }
+  ]
+}

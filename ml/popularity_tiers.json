@@ -1,0 +1,619 @@
+{
+  "_comment": "S = train first (must-know). A = common retail next. B/C = later fine-tune. Match brand|line keys to catalog_seed.json.",
+  "targets": {
+    "S": {
+      "min_keep": 25,
+      "sources_min": 2
+    },
+    "A": {
+      "min_keep": 20,
+      "sources_min": 2
+    },
+    "B": {
+      "min_keep": 15,
+      "sources_min": 1
+    },
+    "C": {
+      "min_keep": 10,
+      "sources_min": 1
+    }
+  },
+  "tiers": {
+    "S": [
+      {
+        "brand": "Cohiba",
+        "line": "Behike"
+      },
+      {
+        "brand": "Cohiba",
+        "line": "Siglo VI"
+      },
+      {
+        "brand": "Cohiba",
+        "line": "Robusto"
+      },
+      {
+        "brand": "Davidoff",
+        "line": "Winston Churchill"
+      },
+      {
+        "brand": "Davidoff",
+        "line": "Aniversario"
+      },
+      {
+        "brand": "Davidoff",
+        "line": "Grand Cru"
+      },
+      {
+        "brand": "Arturo Fuente",
+        "line": "OpusX"
+      },
+      {
+        "brand": "Arturo Fuente",
+        "line": "Hemingway"
+      },
+      {
+        "brand": "Arturo Fuente",
+        "line": "Don Carlos"
+      },
+      {
+        "brand": "Padron",
+        "line": "1964 Anniversary"
+      },
+      {
+        "brand": "Padron",
+        "line": "1926 Serie"
+      },
+      {
+        "brand": "Padron",
+        "line": "Family Reserve"
+      },
+      {
+        "brand": "Montecristo",
+        "line": "No. 2"
+      },
+      {
+        "brand": "Partagas",
+        "line": "Serie D No. 4"
+      },
+      {
+        "brand": "Romeo y Julieta",
+        "line": "Churchill"
+      },
+      {
+        "brand": "Oliva",
+        "line": "Serie V Melanio"
+      },
+      {
+        "brand": "Oliva",
+        "line": "Serie V"
+      },
+      {
+        "brand": "My Father",
+        "line": "Le Bijou 1922"
+      },
+      {
+        "brand": "My Father",
+        "line": "The Judge"
+      },
+      {
+        "brand": "Liga Privada",
+        "line": "No. 9"
+      },
+      {
+        "brand": "Liga Privada",
+        "line": "T52"
+      },
+      {
+        "brand": "Hoyo de Monterrey",
+        "line": "Epicure No. 2"
+      },
+      {
+        "brand": "Bolivar",
+        "line": "Belicosos Finos"
+      },
+      {
+        "brand": "Cohiba",
+        "line": "Esplendidos"
+      },
+      {
+        "brand": "Cohiba",
+        "line": "Lanceros"
+      }
+    ],
+    "A": [
+      {
+        "brand": "Ashton",
+        "line": "ESG"
+      },
+      {
+        "brand": "Ashton",
+        "line": "VSG"
+      },
+      {
+        "brand": "Drew Estate",
+        "line": "Undercrown Maduro"
+      },
+      {
+        "brand": "Drew Estate",
+        "line": "Acid"
+      },
+      {
+        "brand": "Rocky Patel",
+        "line": "Decade"
+      },
+      {
+        "brand": "Rocky Patel",
+        "line": "Vintage 1990"
+      },
+      {
+        "brand": "Plasencia",
+        "line": "Alma Fuerte"
+      },
+      {
+        "brand": "Plasencia",
+        "line": "Cosecha 149"
+      },
+      {
+        "brand": "Foundation",
+        "line": "The Tabernacle"
+      },
+      {
+        "brand": "Tatuaje",
+        "line": "Havana VI"
+      },
+      {
+        "brand": "Tatuaje",
+        "line": "Black Label"
+      },
+      {
+        "brand": "Perdomo",
+        "line": "Reserve 10th Anniversary"
+      },
+      {
+        "brand": "Perdomo",
+        "line": "Habano Bourbon Barrel-Aged"
+      },
+      {
+        "brand": "AJ Fernandez",
+        "line": "New World"
+      },
+      {
+        "brand": "AJ Fernandez",
+        "line": "San Lotano"
+      },
+      {
+        "brand": "E.P. Carrillo",
+        "line": "Pledge"
+      },
+      {
+        "brand": "E.P. Carrillo",
+        "line": "Core Plus"
+      },
+      {
+        "brand": "Macanudo",
+        "line": "Cafe"
+      },
+      {
+        "brand": "Montecristo",
+        "line": "White"
+      },
+      {
+        "brand": "Romeo y Julieta",
+        "line": "1875"
+      },
+      {
+        "brand": "La Aroma de Cuba",
+        "line": "Mi Amor"
+      },
+      {
+        "brand": "Punch",
+        "line": "Punch Punch"
+      },
+      {
+        "brand": "Arturo Fuente",
+        "line": "8-5-8"
+      },
+      {
+        "brand": "My Father",
+        "line": "Flor de las Antillas"
+      },
+      {
+        "brand": "Padron",
+        "line": "Damaso"
+      },
+      {
+        "brand": "Cohiba",
+        "line": "Blue"
+      },
+      {
+        "brand": "Montecristo",
+        "line": "Espada"
+      },
+      {
+        "brand": "Arturo Fuente",
+        "line": "Añejo"
+      },
+      {
+        "brand": "Arturo Fuente",
+        "line": "Gran Reserva"
+      },
+      {
+        "brand": "Arturo Fuente",
+        "line": "Rosado Sungrown"
+      },
+      {
+        "brand": "Arturo Fuente",
+        "line": "Fuente Fuente"
+      },
+      {
+        "brand": "Davidoff",
+        "line": "Nicaragua"
+      },
+      {
+        "brand": "Davidoff",
+        "line": "Escurio"
+      },
+      {
+        "brand": "Davidoff",
+        "line": "Yamasa"
+      },
+      {
+        "brand": "Davidoff",
+        "line": "Millennium Blend"
+      },
+      {
+        "brand": "Davidoff",
+        "line": "Grand Cru"
+      },
+      {
+        "brand": "Cohiba",
+        "line": "Siglo II"
+      },
+      {
+        "brand": "Cohiba",
+        "line": "Siglo IV"
+      },
+      {
+        "brand": "Cohiba",
+        "line": "Medio Siglo"
+      },
+      {
+        "brand": "Cohiba",
+        "line": "Maduro 5"
+      },
+      {
+        "brand": "Cohiba",
+        "line": "Red Dot"
+      },
+      {
+        "brand": "Padron",
+        "line": "Family Reserve"
+      },
+      {
+        "brand": "Montecristo",
+        "line": "No. 4"
+      },
+      {
+        "brand": "Montecristo",
+        "line": "Edmundo"
+      },
+      {
+        "brand": "Oliva",
+        "line": "Master Blends 3"
+      },
+      {
+        "brand": "My Father",
+        "line": "La Opulencia"
+      },
+      {
+        "brand": "Liga Privada",
+        "line": "Único Serie"
+      },
+      {
+        "brand": "Liga Privada",
+        "line": "H99"
+      },
+      {
+        "brand": "Romeo y Julieta",
+        "line": "Wide Churchill"
+      },
+      {
+        "brand": "Partagas",
+        "line": "Lusitanias"
+      },
+      {
+        "brand": "Partagas",
+        "line": "Serie P No. 2"
+      },
+      {
+        "brand": "Hoyo de Monterrey",
+        "line": "Epicure No. 1"
+      },
+      {
+        "brand": "Drew Estate",
+        "line": "Undercrown Shade"
+      },
+      {
+        "brand": "Drew Estate",
+        "line": "Herrera Esteli"
+      },
+      {
+        "brand": "Plasencia",
+        "line": "Alma del Campo"
+      },
+      {
+        "brand": "Plasencia",
+        "line": "Sixto I"
+      }
+    ],
+    "B": [
+      {
+        "brand": "Alec Bradley",
+        "line": "Prensado"
+      },
+      {
+        "brand": "Alec Bradley",
+        "line": "Black Market"
+      },
+      {
+        "brand": "CAO",
+        "line": "Brazilia"
+      },
+      {
+        "brand": "CAO",
+        "line": "Consigliere"
+      },
+      {
+        "brand": "Foundation",
+        "line": "Charter Oak"
+      },
+      {
+        "brand": "Caldwell",
+        "line": "Long Live The King"
+      },
+      {
+        "brand": "Crowned Heads",
+        "line": "Mil Dias"
+      },
+      {
+        "brand": "Southern Draw",
+        "line": "Kudzu"
+      },
+      {
+        "brand": "Warped",
+        "line": "La Hacienda"
+      },
+      {
+        "brand": "Gurkha",
+        "line": "Ghost"
+      },
+      {
+        "brand": "Trinidad",
+        "line": "Fundadores"
+      },
+      {
+        "brand": "Ramon Allones",
+        "line": "Specially Selected"
+      },
+      {
+        "brand": "H. Upmann",
+        "line": "Magnum 46"
+      },
+      {
+        "brand": "La Flor Dominicana",
+        "line": "Air Bender"
+      },
+      {
+        "brand": "La Flor Dominicana",
+        "line": "Ligero"
+      },
+      {
+        "brand": "Illusione",
+        "line": "68"
+      },
+      {
+        "brand": "Dunbarton Tobacco & Trust",
+        "line": "Sobremesa"
+      },
+      {
+        "brand": "Dunbarton Tobacco & Trust",
+        "line": "Sobremesa Brûlée"
+      },
+      {
+        "brand": "Aladino",
+        "line": "Classic"
+      },
+      {
+        "brand": "Aganorsa Leaf",
+        "line": "Aniversario"
+      },
+      {
+        "brand": "Brick House",
+        "line": "Mighty Mighty"
+      },
+      {
+        "brand": "Nub",
+        "line": "Cameroon"
+      },
+      {
+        "brand": "Avo",
+        "line": "Classic"
+      },
+      {
+        "brand": "Camacho",
+        "line": "Corojo"
+      },
+      {
+        "brand": "H. Upmann",
+        "line": "The Banker"
+      },
+      {
+        "brand": "Aging Room",
+        "line": "Quattro Nicaragua"
+      },
+      {
+        "brand": "San Cristobal",
+        "line": "Quintessence"
+      },
+      {
+        "brand": "Oliva",
+        "line": "Connecticut Reserve"
+      },
+      {
+        "brand": "Arturo Fuente",
+        "line": "Chateau Fuente"
+      },
+      {
+        "brand": "Drew Estate",
+        "line": "Deadwood"
+      },
+      {
+        "brand": "Joya de Nicaragua",
+        "line": "Antaño 1970"
+      },
+      {
+        "brand": "Tatuaje",
+        "line": "Fausto FT140"
+      },
+      {
+        "brand": "Crowned Heads",
+        "line": "Four Kicks"
+      },
+      {
+        "brand": "Foundation",
+        "line": "El Gueguense"
+      },
+      {
+        "brand": "E.P. Carrillo",
+        "line": "La Historia"
+      },
+      {
+        "brand": "Arturo Fuente",
+        "line": "Casa Cuba"
+      },
+      {
+        "brand": "Arturo Fuente",
+        "line": "Double Chateau"
+      },
+      {
+        "brand": "Arturo Fuente",
+        "line": "Hungaros"
+      },
+      {
+        "brand": "Davidoff",
+        "line": "Signature"
+      },
+      {
+        "brand": "Davidoff",
+        "line": "Primeros"
+      },
+      {
+        "brand": "Cohiba",
+        "line": "Black"
+      },
+      {
+        "brand": "Cohiba",
+        "line": "Connecticut"
+      },
+      {
+        "brand": "Padron",
+        "line": "Serie 3000"
+      },
+      {
+        "brand": "Padron",
+        "line": "Serie 2000"
+      },
+      {
+        "brand": "Montecristo",
+        "line": "Open Eagle"
+      },
+      {
+        "brand": "Montecristo",
+        "line": "Classic"
+      },
+      {
+        "brand": "Oliva",
+        "line": "Serie O"
+      },
+      {
+        "brand": "Oliva",
+        "line": "Serie G"
+      },
+      {
+        "brand": "My Father",
+        "line": "Connecticut"
+      },
+      {
+        "brand": "Hoyo de Monterrey",
+        "line": "Double Coronas"
+      },
+      {
+        "brand": "Ashton",
+        "line": "Cabinet"
+      },
+      {
+        "brand": "Ashton",
+        "line": "Classic"
+      },
+      {
+        "brand": "Ashton",
+        "line": "Magnum"
+      },
+      {
+        "brand": "Drew Estate",
+        "line": "Kentucky Fire Cured"
+      },
+      {
+        "brand": "Plasencia",
+        "line": "Reserva Original"
+      }
+    ],
+    "C": [
+      {
+        "brand": "Cuaba",
+        "line": "Divinos"
+      },
+      {
+        "brand": "Quai d'Orsay",
+        "line": "No. 50"
+      },
+      {
+        "brand": "Juan Lopez",
+        "line": "Seleccion No. 2"
+      },
+      {
+        "brand": "San Cristobal de la Habana",
+        "line": "El Prado"
+      },
+      {
+        "brand": "RoMa Craft",
+        "line": "Crognolino"
+      },
+      {
+        "brand": "RoMa Craft",
+        "line": "Intemperance"
+      },
+      {
+        "brand": "Jose L. Piedra",
+        "line": "Cazadores"
+      },
+      {
+        "brand": "Diamond Crown",
+        "line": "Maximus"
+      },
+      {
+        "brand": "Kristoff",
+        "line": "San Andres"
+      },
+      {
+        "brand": "Room101",
+        "line": "Farce"
+      },
+      {
+        "brand": "Joya de Nicaragua",
+        "line": "Cuatro Cinco"
+      }
+    ]
+  }
+}

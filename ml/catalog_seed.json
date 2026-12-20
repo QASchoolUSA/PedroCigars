@@ -1,0 +1,950 @@
+[
+  {
+    "brand": "Padron",
+    "line": "1964 Anniversary",
+    "vitola": "Diplomatico",
+    "tier": "S"
+  },
+  {
+    "brand": "Padron",
+    "line": "1926 Serie",
+    "vitola": "No. 9",
+    "tier": "S"
+  },
+  {
+    "brand": "Padron",
+    "line": "Family Reserve",
+    "vitola": "No. 45",
+    "tier": "S"
+  },
+  {
+    "brand": "Arturo Fuente",
+    "line": "OpusX",
+    "vitola": "Perfecxion X",
+    "tier": "S"
+  },
+  {
+    "brand": "Arturo Fuente",
+    "line": "Hemingway",
+    "vitola": "Short Story",
+    "tier": "S"
+  },
+  {
+    "brand": "Arturo Fuente",
+    "line": "Don Carlos",
+    "vitola": "Robusto",
+    "tier": "S"
+  },
+  {
+    "brand": "Arturo Fuente",
+    "line": "8-5-8",
+    "vitola": "8-5-8",
+    "tier": "A"
+  },
+  {
+    "brand": "Oliva",
+    "line": "Serie V Melanio",
+    "vitola": "Figurado",
+    "tier": "S"
+  },
+  {
+    "brand": "Oliva",
+    "line": "Serie V",
+    "vitola": "Double Robusto",
+    "tier": "S"
+  },
+  {
+    "brand": "My Father",
+    "line": "Le Bijou 1922",
+    "vitola": "Torpedo Box Pressed",
+    "tier": "S"
+  },
+  {
+    "brand": "My Father",
+    "line": "The Judge",
+    "vitola": "Grand Robusto",
+    "tier": "S"
+  },
+  {
+    "brand": "Davidoff",
+    "line": "Winston Churchill",
+    "vitola": "The Late Hour Robusto",
+    "tier": "S"
+  },
+  {
+    "brand": "Davidoff",
+    "line": "Aniversario",
+    "vitola": "No. 3",
+    "tier": "S"
+  },
+  {
+    "brand": "Davidoff",
+    "line": "Grand Cru",
+    "vitola": "No. 2",
+    "tier": "S"
+  },
+  {
+    "brand": "Cohiba",
+    "line": "Behike",
+    "vitola": "BHK 52",
+    "tier": "S"
+  },
+  {
+    "brand": "Cohiba",
+    "line": "Siglo VI",
+    "vitola": "Siglo VI",
+    "tier": "S"
+  },
+  {
+    "brand": "Cohiba",
+    "line": "Robusto",
+    "vitola": "Robusto",
+    "tier": "S"
+  },
+  {
+    "brand": "Montecristo",
+    "line": "No. 2",
+    "vitola": "Pirámide",
+    "tier": "S"
+  },
+  {
+    "brand": "Partagas",
+    "line": "Serie D No. 4",
+    "vitola": "Robusto",
+    "tier": "S"
+  },
+  {
+    "brand": "Romeo y Julieta",
+    "line": "Churchill",
+    "vitola": "Churchill",
+    "tier": "S"
+  },
+  {
+    "brand": "Hoyo de Monterrey",
+    "line": "Epicure No. 2",
+    "vitola": "Robusto",
+    "tier": "S"
+  },
+  {
+    "brand": "Bolivar",
+    "line": "Belicosos Finos",
+    "vitola": "Belicoso",
+    "tier": "S"
+  },
+  {
+    "brand": "Liga Privada",
+    "line": "No. 9",
+    "vitola": "Robusto",
+    "tier": "S"
+  },
+  {
+    "brand": "Liga Privada",
+    "line": "T52",
+    "vitola": "Belicoso",
+    "tier": "S"
+  },
+  {
+    "brand": "Ashton",
+    "line": "ESG",
+    "vitola": "22-Year Salute",
+    "tier": "A"
+  },
+  {
+    "brand": "Ashton",
+    "line": "VSG",
+    "vitola": "Robusto",
+    "tier": "A"
+  },
+  {
+    "brand": "Drew Estate",
+    "line": "Undercrown Maduro",
+    "vitola": "Gran Toro",
+    "tier": "A"
+  },
+  {
+    "brand": "Drew Estate",
+    "line": "Acid",
+    "vitola": "Blue Blondie",
+    "tier": "A"
+  },
+  {
+    "brand": "Alec Bradley",
+    "line": "Prensado",
+    "vitola": "Robusto",
+    "tier": "B"
+  },
+  {
+    "brand": "Alec Bradley",
+    "line": "Black Market",
+    "vitola": "Punk",
+    "tier": "B"
+  },
+  {
+    "brand": "Rocky Patel",
+    "line": "Decade",
+    "vitola": "Toro",
+    "tier": "A"
+  },
+  {
+    "brand": "Rocky Patel",
+    "line": "Vintage 1990",
+    "vitola": "Juniors",
+    "tier": "A"
+  },
+  {
+    "brand": "CAO",
+    "line": "Brazilia",
+    "vitola": "Gol!",
+    "tier": "B"
+  },
+  {
+    "brand": "CAO",
+    "line": "Consigliere",
+    "vitola": "Soldier",
+    "tier": "B"
+  },
+  {
+    "brand": "Plasencia",
+    "line": "Alma Fuerte",
+    "vitola": "Generacion V",
+    "tier": "A"
+  },
+  {
+    "brand": "Plasencia",
+    "line": "Cosecha 149",
+    "vitola": "La Vega",
+    "tier": "A"
+  },
+  {
+    "brand": "Foundation",
+    "line": "The Tabernacle",
+    "vitola": "Broadleaf Toro",
+    "tier": "A"
+  },
+  {
+    "brand": "Foundation",
+    "line": "Charter Oak",
+    "vitola": "Maduro Grande",
+    "tier": "B"
+  },
+  {
+    "brand": "Tatuaje",
+    "line": "Havana VI",
+    "vitola": "Nobles",
+    "tier": "A"
+  },
+  {
+    "brand": "Tatuaje",
+    "line": "Black Label",
+    "vitola": "Petit Cazadores",
+    "tier": "A"
+  },
+  {
+    "brand": "Caldwell",
+    "line": "Long Live The King",
+    "vitola": "Commandante",
+    "tier": "B"
+  },
+  {
+    "brand": "Crowned Heads",
+    "line": "Mil Dias",
+    "vitola": "Edmundo",
+    "tier": "B"
+  },
+  {
+    "brand": "Southern Draw",
+    "line": "Kudzu",
+    "vitola": "Toro",
+    "tier": "B"
+  },
+  {
+    "brand": "Warped",
+    "line": "La Hacienda",
+    "vitola": "Gran Robusto",
+    "tier": "B"
+  },
+  {
+    "brand": "Punch",
+    "line": "Punch Punch",
+    "vitola": "Corona Gorda",
+    "tier": "A"
+  },
+  {
+    "brand": "La Aroma de Cuba",
+    "line": "Mi Amor",
+    "vitola": "Belicoso",
+    "tier": "A"
+  },
+  {
+    "brand": "Macanudo",
+    "line": "Cafe",
+    "vitola": "Hyde Park",
+    "tier": "A"
+  },
+  {
+    "brand": "Montecristo",
+    "line": "White",
+    "vitola": "Toro",
+    "tier": "A"
+  },
+  {
+    "brand": "Romeo y Julieta",
+    "line": "1875",
+    "vitola": "Exhibicion No. 3",
+    "tier": "A"
+  },
+  {
+    "brand": "Gurkha",
+    "line": "Ghost",
+    "vitola": "Shadow",
+    "tier": "B"
+  },
+  {
+    "brand": "Perdomo",
+    "line": "Reserve 10th Anniversary",
+    "vitola": "Champagne Epicure",
+    "tier": "A"
+  },
+  {
+    "brand": "Perdomo",
+    "line": "Habano Bourbon Barrel-Aged",
+    "vitola": "Epicure",
+    "tier": "A"
+  },
+  {
+    "brand": "AJ Fernandez",
+    "line": "New World",
+    "vitola": "Dorado Toro",
+    "tier": "A"
+  },
+  {
+    "brand": "AJ Fernandez",
+    "line": "San Lotano",
+    "vitola": "Oval Toro",
+    "tier": "A"
+  },
+  {
+    "brand": "E.P. Carrillo",
+    "line": "Pledge",
+    "vitola": "Apogee",
+    "tier": "A"
+  },
+  {
+    "brand": "E.P. Carrillo",
+    "line": "Core Plus",
+    "vitola": "Natural Divinos",
+    "tier": "A"
+  },
+  {
+    "brand": "Trinidad",
+    "line": "Fundadores",
+    "vitola": "Fundadores",
+    "tier": "B"
+  },
+  {
+    "brand": "Ramon Allones",
+    "line": "Specially Selected",
+    "vitola": "Robusto",
+    "tier": "B"
+  },
+  {
+    "brand": "H. Upmann",
+    "line": "Magnum 46",
+    "vitola": "Corona Gorda",
+    "tier": "B"
+  },
+  {
+    "brand": "Cuaba",
+    "line": "Divinos",
+    "vitola": "Perfecto",
+    "tier": "C"
+  },
+  {
+    "brand": "Quai d'Orsay",
+    "line": "No. 50",
+    "vitola": "Robusto",
+    "tier": "C"
+  },
+  {
+    "brand": "Juan Lopez",
+    "line": "Seleccion No. 2",
+    "vitola": "Robusto",
+    "tier": "C"
+  },
+  {
+    "brand": "San Cristobal de la Habana",
+    "line": "El Prado",
+    "vitola": "Robusto",
+    "tier": "C"
+  },
+  {
+    "brand": "La Flor Dominicana",
+    "line": "Air Bender",
+    "vitola": "Chisel",
+    "tier": "B"
+  },
+  {
+    "brand": "La Flor Dominicana",
+    "line": "Ligero",
+    "vitola": "Cabinet Oscuro L-400",
+    "tier": "B"
+  },
+  {
+    "brand": "Illusione",
+    "line": "68",
+    "vitola": "Corojo",
+    "tier": "B"
+  },
+  {
+    "brand": "Dunbarton Tobacco & Trust",
+    "line": "Sobremesa",
+    "vitola": "Robusto Grande",
+    "tier": "B"
+  },
+  {
+    "brand": "Dunbarton Tobacco & Trust",
+    "line": "Sobremesa Brûlée",
+    "vitola": "Blue",
+    "tier": "B"
+  },
+  {
+    "brand": "Aladino",
+    "line": "Classic",
+    "vitola": "Robusto",
+    "tier": "B"
+  },
+  {
+    "brand": "Aganorsa Leaf",
+    "line": "Aniversario",
+    "vitola": "Toro",
+    "tier": "B"
+  },
+  {
+    "brand": "RoMa Craft",
+    "line": "Crognolino",
+    "vitola": "Short Robusto",
+    "tier": "C"
+  },
+  {
+    "brand": "RoMa Craft",
+    "line": "Intemperance",
+    "vitola": "EC XVIII Wharf Rat",
+    "tier": "C"
+  },
+  {
+    "brand": "Brick House",
+    "line": "Mighty Mighty",
+    "vitola": "Toro",
+    "tier": "B"
+  },
+  {
+    "brand": "Nub",
+    "line": "Cameroon",
+    "vitola": "460",
+    "tier": "B"
+  },
+  {
+    "brand": "Avo",
+    "line": "Classic",
+    "vitola": "No. 2",
+    "tier": "B"
+  },
+  {
+    "brand": "Camacho",
+    "line": "Corojo",
+    "vitola": "Robusto",
+    "tier": "B"
+  },
+  {
+    "brand": "H. Upmann",
+    "line": "The Banker",
+    "vitola": "Currency",
+    "tier": "B"
+  },
+  {
+    "brand": "Aging Room",
+    "line": "Quattro Nicaragua",
+    "vitola": "Espressivo",
+    "tier": "B"
+  },
+  {
+    "brand": "San Cristobal",
+    "line": "Quintessence",
+    "vitola": "Robusto",
+    "tier": "B"
+  },
+  {
+    "brand": "My Father",
+    "line": "Flor de las Antillas",
+    "vitola": "Toro",
+    "tier": "A"
+  },
+  {
+    "brand": "Oliva",
+    "line": "Connecticut Reserve",
+    "vitola": "Robusto",
+    "tier": "B"
+  },
+  {
+    "brand": "Padron",
+    "line": "Damaso",
+    "vitola": "No. 12",
+    "tier": "A"
+  },
+  {
+    "brand": "Arturo Fuente",
+    "line": "Chateau Fuente",
+    "vitola": "King T",
+    "tier": "B"
+  },
+  {
+    "brand": "Drew Estate",
+    "line": "Deadwood",
+    "vitola": "Sweet Jane",
+    "tier": "B"
+  },
+  {
+    "brand": "Cohiba",
+    "line": "Blue",
+    "vitola": "Robusto",
+    "tier": "A"
+  },
+  {
+    "brand": "Montecristo",
+    "line": "Espada",
+    "vitola": "Guard",
+    "tier": "A"
+  },
+  {
+    "brand": "Jose L. Piedra",
+    "line": "Cazadores",
+    "vitola": "Cazadores",
+    "tier": "C"
+  },
+  {
+    "brand": "Diamond Crown",
+    "line": "Maximus",
+    "vitola": "No. 4",
+    "tier": "C"
+  },
+  {
+    "brand": "Kristoff",
+    "line": "San Andres",
+    "vitola": "Robusto",
+    "tier": "C"
+  },
+  {
+    "brand": "Room101",
+    "line": "Farce",
+    "vitola": "Robusto",
+    "tier": "C"
+  },
+  {
+    "brand": "Joya de Nicaragua",
+    "line": "Antaño 1970",
+    "vitola": "Gran Consul",
+    "tier": "B"
+  },
+  {
+    "brand": "Joya de Nicaragua",
+    "line": "Cuatro Cinco",
+    "vitola": "Edición Suprema",
+    "tier": "C"
+  },
+  {
+    "brand": "Tatuaje",
+    "line": "Fausto FT140",
+    "vitola": "Toro",
+    "tier": "B"
+  },
+  {
+    "brand": "Crowned Heads",
+    "line": "Four Kicks",
+    "vitola": "Corona Gorda",
+    "tier": "B"
+  },
+  {
+    "brand": "Foundation",
+    "line": "El Gueguense",
+    "vitola": "Toro",
+    "tier": "B"
+  },
+  {
+    "brand": "E.P. Carrillo",
+    "line": "La Historia",
+    "vitola": "El Senador",
+    "tier": "B"
+  },
+  {
+    "brand": "Arturo Fuente",
+    "line": "Añejo",
+    "vitola": "No. 48",
+    "tier": "A"
+  },
+  {
+    "brand": "Arturo Fuente",
+    "line": "Gran Reserva",
+    "vitola": "Cuban Belicoso",
+    "tier": "A"
+  },
+  {
+    "brand": "Arturo Fuente",
+    "line": "Rosado Sungrown",
+    "vitola": "Magnum R",
+    "tier": "A"
+  },
+  {
+    "brand": "Arturo Fuente",
+    "line": "Casa Cuba",
+    "vitola": "Divine Inspiration",
+    "tier": "B"
+  },
+  {
+    "brand": "Arturo Fuente",
+    "line": "OpusX",
+    "vitola": "Super Fly",
+    "tier": "S"
+  },
+  {
+    "brand": "Arturo Fuente",
+    "line": "Hemingway",
+    "vitola": "Classic",
+    "tier": "S"
+  },
+  {
+    "brand": "Arturo Fuente",
+    "line": "Don Carlos",
+    "vitola": "Eye of the Shark",
+    "tier": "S"
+  },
+  {
+    "brand": "Arturo Fuente",
+    "line": "Fuente Fuente",
+    "vitola": "OpusX Angel's Share Robusto",
+    "tier": "A"
+  },
+  {
+    "brand": "Arturo Fuente",
+    "line": "Double Chateau",
+    "vitola": "Fuente",
+    "tier": "B"
+  },
+  {
+    "brand": "Arturo Fuente",
+    "line": "Hungaros",
+    "vitola": "Pyramid",
+    "tier": "B"
+  },
+  {
+    "brand": "Davidoff",
+    "line": "Nicaragua",
+    "vitola": "Robusto",
+    "tier": "A"
+  },
+  {
+    "brand": "Davidoff",
+    "line": "Escurio",
+    "vitola": "Robusto",
+    "tier": "A"
+  },
+  {
+    "brand": "Davidoff",
+    "line": "Yamasa",
+    "vitola": "Robusto",
+    "tier": "A"
+  },
+  {
+    "brand": "Davidoff",
+    "line": "Millennium Blend",
+    "vitola": "Robusto",
+    "tier": "A"
+  },
+  {
+    "brand": "Davidoff",
+    "line": "Winston Churchill",
+    "vitola": "The Raconteur Toro",
+    "tier": "S"
+  },
+  {
+    "brand": "Davidoff",
+    "line": "Aniversario",
+    "vitola": "Special T",
+    "tier": "S"
+  },
+  {
+    "brand": "Davidoff",
+    "line": "Grand Cru",
+    "vitola": "Robusto",
+    "tier": "A"
+  },
+  {
+    "brand": "Davidoff",
+    "line": "Signature",
+    "vitola": "No. 2",
+    "tier": "B"
+  },
+  {
+    "brand": "Davidoff",
+    "line": "Primeros",
+    "vitola": "Dominican Maduro",
+    "tier": "B"
+  },
+  {
+    "brand": "Cohiba",
+    "line": "Esplendidos",
+    "vitola": "Churchill",
+    "tier": "S"
+  },
+  {
+    "brand": "Cohiba",
+    "line": "Lanceros",
+    "vitola": "Lancero",
+    "tier": "S"
+  },
+  {
+    "brand": "Cohiba",
+    "line": "Siglo II",
+    "vitola": "Siglo II",
+    "tier": "A"
+  },
+  {
+    "brand": "Cohiba",
+    "line": "Siglo IV",
+    "vitola": "Siglo IV",
+    "tier": "A"
+  },
+  {
+    "brand": "Cohiba",
+    "line": "Medio Siglo",
+    "vitola": "Robusto",
+    "tier": "A"
+  },
+  {
+    "brand": "Cohiba",
+    "line": "Maduro 5",
+    "vitola": "Secretos",
+    "tier": "A"
+  },
+  {
+    "brand": "Cohiba",
+    "line": "Behike",
+    "vitola": "BHK 54",
+    "tier": "S"
+  },
+  {
+    "brand": "Cohiba",
+    "line": "Red Dot",
+    "vitola": "Robusto",
+    "tier": "A"
+  },
+  {
+    "brand": "Cohiba",
+    "line": "Black",
+    "vitola": "Robusto",
+    "tier": "B"
+  },
+  {
+    "brand": "Cohiba",
+    "line": "Connecticut",
+    "vitola": "Robusto",
+    "tier": "B"
+  },
+  {
+    "brand": "Padron",
+    "line": "1964 Anniversary",
+    "vitola": "Exclusivo",
+    "tier": "S"
+  },
+  {
+    "brand": "Padron",
+    "line": "1926 Serie",
+    "vitola": "No. 6",
+    "tier": "S"
+  },
+  {
+    "brand": "Padron",
+    "line": "Family Reserve",
+    "vitola": "No. 50",
+    "tier": "A"
+  },
+  {
+    "brand": "Padron",
+    "line": "Serie 3000",
+    "vitola": "Robusto",
+    "tier": "B"
+  },
+  {
+    "brand": "Padron",
+    "line": "Serie 2000",
+    "vitola": "Robusto",
+    "tier": "B"
+  },
+  {
+    "brand": "Montecristo",
+    "line": "No. 4",
+    "vitola": "Corona",
+    "tier": "A"
+  },
+  {
+    "brand": "Montecristo",
+    "line": "Edmundo",
+    "vitola": "Edmundo",
+    "tier": "A"
+  },
+  {
+    "brand": "Montecristo",
+    "line": "Open Eagle",
+    "vitola": "Robusto",
+    "tier": "B"
+  },
+  {
+    "brand": "Montecristo",
+    "line": "Classic",
+    "vitola": "Robusto",
+    "tier": "B"
+  },
+  {
+    "brand": "Oliva",
+    "line": "Serie V Melanio",
+    "vitola": "Robusto",
+    "tier": "S"
+  },
+  {
+    "brand": "Oliva",
+    "line": "Serie O",
+    "vitola": "Robusto",
+    "tier": "B"
+  },
+  {
+    "brand": "Oliva",
+    "line": "Serie G",
+    "vitola": "Robusto",
+    "tier": "B"
+  },
+  {
+    "brand": "Oliva",
+    "line": "Master Blends 3",
+    "vitola": "Robusto",
+    "tier": "A"
+  },
+  {
+    "brand": "My Father",
+    "line": "Le Bijou 1922",
+    "vitola": "Grand Robusto",
+    "tier": "S"
+  },
+  {
+    "brand": "My Father",
+    "line": "Connecticut",
+    "vitola": "Robusto",
+    "tier": "B"
+  },
+  {
+    "brand": "My Father",
+    "line": "La Opulencia",
+    "vitola": "Toro",
+    "tier": "A"
+  },
+  {
+    "brand": "Liga Privada",
+    "line": "No. 9",
+    "vitola": "Corona Viva",
+    "tier": "S"
+  },
+  {
+    "brand": "Liga Privada",
+    "line": "Único Serie",
+    "vitola": "Dirty Rat",
+    "tier": "A"
+  },
+  {
+    "brand": "Liga Privada",
+    "line": "H99",
+    "vitola": "Toro",
+    "tier": "A"
+  },
+  {
+    "brand": "Romeo y Julieta",
+    "line": "Wide Churchill",
+    "vitola": "Wide Churchill",
+    "tier": "A"
+  },
+  {
+    "brand": "Partagas",
+    "line": "Lusitanias",
+    "vitola": "Double Corona",
+    "tier": "A"
+  },
+  {
+    "brand": "Partagas",
+    "line": "Serie P No. 2",
+    "vitola": "Pirámide",
+    "tier": "A"
+  },
+  {
+    "brand": "Hoyo de Monterrey",
+    "line": "Double Coronas",
+    "vitola": "Double Corona",
+    "tier": "B"
+  },
+  {
+    "brand": "Hoyo de Monterrey",
+    "line": "Epicure No. 1",
+    "vitola": "Corona Gorda",
+    "tier": "A"
+  },
+  {
+    "brand": "Ashton",
+    "line": "Cabinet",
+    "vitola": "No. 7",
+    "tier": "B"
+  },
+  {
+    "brand": "Ashton",
+    "line": "Classic",
+    "vitola": "8-9-8",
+    "tier": "B"
+  },
+  {
+    "brand": "Ashton",
+    "line": "Magnum",
+    "vitola": "Robusto",
+    "tier": "B"
+  },
+  {
+    "brand": "Drew Estate",
+    "line": "Undercrown Shade",
+    "vitola": "Gran Toro",
+    "tier": "A"
+  },
+  {
+    "brand": "Drew Estate",
+    "line": "Herrera Esteli",
+    "vitola": "Robusto Deluxe",
+    "tier": "A"
+  },
+  {
+    "brand": "Drew Estate",
+    "line": "Kentucky Fire Cured",
+    "vitola": "Just a Friend",
+    "tier": "B"
+  },
+  {
+    "brand": "Plasencia",
+    "line": "Alma del Campo",
+    "vitola": "Tribu",
+    "tier": "A"
+  },
+  {
+    "brand": "Plasencia",
+    "line": "Reserva Original",
+    "vitola": "Robusto",
+    "tier": "B"
+  },
+  {
+    "brand": "Plasencia",
+    "line": "Sixto I",
+    "vitola": "Hexagono",
+    "tier": "A"
+  }
+]

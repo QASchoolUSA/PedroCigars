@@ -1,0 +1,1084 @@
+{
+  "cigars": [
+    {
+      "name": "Cohiba Behike 56",
+      "origin": "Cuba",
+      "intensity": 6,
+      "body": 7,
+      "tags": [
+        "cream",
+        "cedar",
+        "cocoa",
+        "leather",
+        "pepper"
+      ],
+      "notes": "Cremoso, balance, pimienta fina, cacao y cuero."
+    },
+    {
+      "name": "Cohiba Behike 52",
+      "origin": "Cuba",
+      "intensity": 6,
+      "body": 6,
+      "tags": [
+        "cream",
+        "cedar",
+        "cocoa",
+        "pepper"
+      ],
+      "notes": "Complejidad creciente en segundo tercio; retrohale exquisito."
+    },
+    {
+      "name": "Cohiba Behike 54",
+      "origin": "Cuba",
+      "intensity": 7,
+      "body": 7,
+      "tags": [
+        "cream",
+        "cocoa",
+        "wood",
+        "pepper"
+      ],
+      "notes": "Potencia delicada; más intenso que BHK 52."
+    },
+    {
+      "name": "Cohiba Siglo VI",
+      "origin": "Cuba",
+      "intensity": 6,
+      "body": 7,
+      "tags": [
+        "cream",
+        "cedar",
+        "nuts",
+        "honey"
+      ],
+      "notes": "2010/2011 más redondos; confirmar añada del ejemplar."
+    },
+    {
+      "name": "Cohiba Robusto",
+      "origin": "Cuba",
+      "intensity": 7,
+      "body": 7,
+      "tags": [
+        "cream",
+        "cocoa",
+        "wood"
+      ],
+      "notes": "Más intenso que Behike."
+    },
+    {
+      "name": "Cohiba Espléndidos",
+      "origin": "Cuba",
+      "intensity": 6,
+      "body": 7,
+      "tags": [
+        "cedar",
+        "honey",
+        "coffee",
+        "cocoa",
+        "earth",
+        "spice"
+      ],
+      "notes": "Cedro y miel; final oscuro con especias."
+    },
+    {
+      "name": "Cohiba Sublimes",
+      "origin": "Cuba",
+      "intensity": 6,
+      "body": 7,
+      "tags": [
+        "cream",
+        "spice",
+        "wood"
+      ],
+      "notes": "Cremosidad sostenida; especia fina final."
+    },
+    {
+      "name": "Cohiba Majestuoso",
+      "origin": "Cuba",
+      "intensity": null,
+      "body": null,
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "name": "Trinidad Topes",
+      "origin": "Cuba",
+      "intensity": 6,
+      "body": 7,
+      "tags": [
+        "cream",
+        "cedar",
+        "spice"
+      ],
+      "notes": "Transiciones elegantes; carácter al final."
+    },
+    {
+      "name": "Trinidad Fundadores",
+      "origin": "Cuba",
+      "intensity": null,
+      "body": null,
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "name": "Trinidad Robusto Extra 2008",
+      "origin": "Cuba",
+      "intensity": 6,
+      "body": 7,
+      "tags": [
+        "wood",
+        "spice",
+        "cream"
+      ],
+      "notes": "Consolidación de notas; picor en retrohale."
+    },
+    {
+      "name": "Bolívar Libertador",
+      "origin": "Cuba",
+      "intensity": 8,
+      "body": 8,
+      "tags": [
+        "earth",
+        "cream",
+        "pepper"
+      ],
+      "notes": "Terroso y cremoso; pimienta marcada, no agresiva."
+    },
+    {
+      "name": "Romeo y Julieta Churchill",
+      "origin": "Cuba",
+      "intensity": 6,
+      "body": 6,
+      "tags": [
+        "wood",
+        "earth",
+        "spice"
+      ],
+      "notes": ""
+    },
+    {
+      "name": "Romeo y Julieta Wide Churchill",
+      "origin": "Cuba",
+      "intensity": 6,
+      "body": 6,
+      "tags": [
+        "wood",
+        "earth",
+        "spice"
+      ],
+      "notes": "Tiro más ajustado."
+    },
+    {
+      "name": "Ramón Allones Specially Selected",
+      "origin": "Cuba",
+      "intensity": 7,
+      "body": 7,
+      "tags": [
+        "cocoa",
+        "earth",
+        "sweet",
+        "pepper"
+      ],
+      "notes": "Dulzor y notas oscuras; pimienta blanca sutil."
+    },
+    {
+      "name": "Montecristo C",
+      "origin": "Cuba",
+      "intensity": null,
+      "body": null,
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "name": "H. Upmann Magnum 56",
+      "origin": "Cuba",
+      "intensity": null,
+      "body": null,
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "name": "Hoyo de Monterrey Epicure de Luxe",
+      "origin": "Cuba",
+      "intensity": null,
+      "body": null,
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "name": "Partagás Serie D Tubos",
+      "origin": "Cuba",
+      "intensity": null,
+      "body": null,
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "name": "Arturo Fuente Don Carlos 80 Aniversario",
+      "origin": "",
+      "intensity": null,
+      "body": null,
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "name": "Arturo Fuente Opus X",
+      "origin": "",
+      "intensity": 8,
+      "body": 8,
+      "tags": [
+        "cedar",
+        "spice",
+        "cocoa",
+        "leather"
+      ],
+      "notes": ""
+    },
+    {
+      "name": "Arturo Fuente Don Carlos",
+      "origin": "",
+      "intensity": 6,
+      "body": 7,
+      "tags": [
+        "cedar",
+        "cocoa",
+        "nuts",
+        "spice"
+      ],
+      "notes": ""
+    },
+    {
+      "name": "Arturo Fuente Hemingway Short Story",
+      "origin": "",
+      "intensity": 5,
+      "body": 5,
+      "tags": [
+        "cedar",
+        "nuts",
+        "spice"
+      ],
+      "notes": ""
+    },
+    {
+      "name": "Padrón 1964",
+      "origin": "",
+      "intensity": 8,
+      "body": 8,
+      "tags": [
+        "cocoa",
+        "coffee",
+        "earth",
+        "nuts"
+      ],
+      "notes": ""
+    },
+    {
+      "name": "Padrón 1926",
+      "origin": "",
+      "intensity": 8,
+      "body": 9,
+      "tags": [
+        "cocoa",
+        "coffee",
+        "earth",
+        "spice"
+      ],
+      "notes": ""
+    },
+    {
+      "name": "Davidoff Signature",
+      "origin": "",
+      "intensity": 4,
+      "body": 4,
+      "tags": [
+        "cream",
+        "cedar",
+        "nuts"
+      ],
+      "notes": ""
+    },
+    {
+      "name": "Davidoff Late Hour",
+      "origin": "",
+      "intensity": 7,
+      "body": 8,
+      "tags": [
+        "coffee",
+        "wood",
+        "cocoa",
+        "spice"
+      ],
+      "notes": ""
+    },
+    {
+      "name": "Davidoff Winston Churchill",
+      "origin": "",
+      "intensity": 6,
+      "body": 7,
+      "tags": [
+        "cedar",
+        "cream",
+        "nuts"
+      ],
+      "notes": ""
+    },
+    {
+      "name": "Atabey Delirios Black",
+      "origin": "",
+      "intensity": null,
+      "body": null,
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "name": "Byron Oscuro 25 Anniversary Corona",
+      "origin": "",
+      "intensity": null,
+      "body": null,
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "name": "Plasencia Alma Fuerte",
+      "origin": "",
+      "intensity": 8,
+      "body": 8,
+      "tags": [
+        "cocoa",
+        "earth",
+        "coffee",
+        "spice"
+      ],
+      "notes": ""
+    },
+    {
+      "name": "Plasencia Alma del Campo",
+      "origin": "",
+      "intensity": 5,
+      "body": 6,
+      "tags": [
+        "cream",
+        "nuts",
+        "coffee"
+      ],
+      "notes": ""
+    },
+    {
+      "name": "La Aurora 107",
+      "origin": "",
+      "intensity": 6,
+      "body": 6,
+      "tags": [
+        "cocoa",
+        "spice",
+        "wood"
+      ],
+      "notes": ""
+    },
+    {
+      "name": "León Jimenes Connecticut No. 25",
+      "origin": "",
+      "intensity": 4,
+      "body": 4,
+      "tags": [
+        "cream",
+        "cedar",
+        "nuts",
+        "sweet"
+      ],
+      "notes": "Primer cigarro de Pedro, 1991."
+    },
+    {
+      "name": "Eladio Díaz LXXI",
+      "origin": "",
+      "intensity": null,
+      "body": null,
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "name": "Eladio Díaz LXXII",
+      "origin": "",
+      "intensity": null,
+      "body": null,
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "name": "Eladio Díaz LXXIII",
+      "origin": "",
+      "intensity": 6,
+      "body": 7,
+      "tags": [
+        "cream",
+        "leather",
+        "coffee",
+        "earth"
+      ],
+      "notes": "Crema → cuero y café con leche → tierra."
+    },
+    {
+      "name": "LFD Andalusian Bull",
+      "origin": "",
+      "intensity": null,
+      "body": null,
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "name": "The T3ST Robusto",
+      "origin": "",
+      "intensity": null,
+      "body": null,
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "name": "Kelner 80 Aniversario",
+      "origin": "",
+      "intensity": null,
+      "body": null,
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "name": "El Septimo Short Dream Topaz",
+      "origin": "",
+      "intensity": null,
+      "body": null,
+      "tags": [
+        "spice"
+      ],
+      "notes": "Especia protagonista desde la primera calada."
+    },
+    {
+      "name": "Powstanie Wojtek Gran Perfecto",
+      "origin": "",
+      "intensity": 9,
+      "body": 9,
+      "tags": [
+        "pepper",
+        "earth",
+        "spice"
+      ],
+      "notes": "Experiencia personal: pierde balance a mitad; no repetir."
+    },
+    {
+      "name": "Oliva Melanio",
+      "origin": "",
+      "intensity": 7,
+      "body": 7,
+      "tags": [
+        "cocoa",
+        "nuts",
+        "coffee"
+      ],
+      "notes": ""
+    },
+    {
+      "name": "My Father The Judge",
+      "origin": "",
+      "intensity": 8,
+      "body": 8,
+      "tags": [
+        "cocoa",
+        "pepper",
+        "earth"
+      ],
+      "notes": ""
+    },
+    {
+      "name": "Cohiba no cubano",
+      "origin": "",
+      "intensity": null,
+      "body": null,
+      "tags": [],
+      "notes": ""
+    }
+  ],
+  "drinks": [
+    {
+      "name": "Dalmore 15",
+      "category": "Single Malt",
+      "intensity": 6,
+      "body": 7,
+      "tags": [
+        "citrus",
+        "cocoa",
+        "wood",
+        "fruit"
+      ]
+    },
+    {
+      "name": "Dalmore Cigar Malt",
+      "category": "Single Malt",
+      "intensity": 7,
+      "body": 8,
+      "tags": [
+        "cocoa",
+        "fruit",
+        "spice",
+        "wood"
+      ]
+    },
+    {
+      "name": "Lagavulin 16",
+      "category": "Single Malt",
+      "intensity": 8,
+      "body": 8,
+      "tags": [
+        "smoke",
+        "peat",
+        "wood",
+        "spice"
+      ]
+    },
+    {
+      "name": "Lagavulin 12",
+      "category": "Single Malt",
+      "intensity": 9,
+      "body": 8,
+      "tags": [
+        "smoke",
+        "peat",
+        "citrus",
+        "spice"
+      ]
+    },
+    {
+      "name": "Glenmorangie 18",
+      "category": "Single Malt",
+      "intensity": 5,
+      "body": 6,
+      "tags": [
+        "honey",
+        "citrus",
+        "nuts",
+        "fruit"
+      ]
+    },
+    {
+      "name": "Glenlivet 15",
+      "category": "Single Malt",
+      "intensity": 5,
+      "body": 6,
+      "tags": [
+        "fruit",
+        "wood",
+        "spice"
+      ]
+    },
+    {
+      "name": "Macallan 15 Double Cask",
+      "category": "Single Malt",
+      "intensity": 6,
+      "body": 7,
+      "tags": [
+        "vanilla",
+        "caramel",
+        "fruit"
+      ]
+    },
+    {
+      "name": "Macallan 12 Sherry Oak",
+      "category": "Single Malt",
+      "intensity": 6,
+      "body": 7,
+      "tags": [
+        "fruit",
+        "spice",
+        "wood"
+      ]
+    },
+    {
+      "name": "Macallan Rare Cask 2023",
+      "category": "Single Malt",
+      "intensity": 7,
+      "body": 8,
+      "tags": [
+        "fruit",
+        "cocoa",
+        "spice",
+        "wood"
+      ]
+    },
+    {
+      "name": "Gordon & MacPhail Speymalt",
+      "category": "Single Malt",
+      "intensity": null,
+      "body": null,
+      "tags": []
+    },
+    {
+      "name": "Oban 14",
+      "category": "Single Malt",
+      "intensity": 6,
+      "body": 6,
+      "tags": [
+        "fruit",
+        "citrus",
+        "smoke"
+      ]
+    },
+    {
+      "name": "Talisker 10",
+      "category": "Single Malt",
+      "intensity": 7,
+      "body": 7,
+      "tags": [
+        "pepper",
+        "smoke",
+        "peat"
+      ]
+    },
+    {
+      "name": "Glengoyne 15",
+      "category": "Single Malt",
+      "intensity": 5,
+      "body": 6,
+      "tags": [
+        "fruit",
+        "honey",
+        "nuts"
+      ]
+    },
+    {
+      "name": "Aberlour 12",
+      "category": "Single Malt",
+      "intensity": 6,
+      "body": 7,
+      "tags": [
+        "fruit",
+        "cocoa",
+        "spice"
+      ]
+    },
+    {
+      "name": "Aberfeldy 12",
+      "category": "Single Malt",
+      "intensity": 5,
+      "body": 5,
+      "tags": [
+        "honey",
+        "vanilla",
+        "nuts"
+      ]
+    },
+    {
+      "name": "The Balvenie DoubleWood 12",
+      "category": "Single Malt",
+      "intensity": 5,
+      "body": 6,
+      "tags": [
+        "honey",
+        "vanilla",
+        "wood"
+      ]
+    },
+    {
+      "name": "Yamazaki 12",
+      "category": "Single Malt",
+      "intensity": 6,
+      "body": 6,
+      "tags": [
+        "fruit",
+        "wood",
+        "spice"
+      ]
+    },
+    {
+      "name": "Alexander Murray 18",
+      "category": "Single Malt",
+      "intensity": null,
+      "body": null,
+      "tags": []
+    },
+    {
+      "name": "Redbreast 15",
+      "category": "Irish Whiskey",
+      "intensity": 7,
+      "body": 7,
+      "tags": [
+        "fruit",
+        "spice",
+        "wood",
+        "nuts"
+      ]
+    },
+    {
+      "name": "Johnnie Walker Blue Label",
+      "category": "Blended Scotch",
+      "intensity": 6,
+      "body": 7,
+      "tags": [
+        "honey",
+        "smoke",
+        "wood",
+        "nuts"
+      ]
+    },
+    {
+      "name": "Johnnie Walker 18",
+      "category": "Blended Scotch",
+      "intensity": 6,
+      "body": 7,
+      "tags": [
+        "fruit",
+        "honey",
+        "wood"
+      ]
+    },
+    {
+      "name": "Johnnie Walker Gold Label",
+      "category": "Blended Scotch",
+      "intensity": 5,
+      "body": 6,
+      "tags": [
+        "honey",
+        "fruit",
+        "vanilla"
+      ]
+    },
+    {
+      "name": "Johnnie Walker Green Label",
+      "category": "Blended Scotch",
+      "intensity": 6,
+      "body": 6,
+      "tags": [
+        "wood",
+        "smoke",
+        "spice"
+      ]
+    },
+    {
+      "name": "Johnnie Walker Black Label",
+      "category": "Blended Scotch",
+      "intensity": 6,
+      "body": 6,
+      "tags": [
+        "smoke",
+        "vanilla",
+        "fruit"
+      ]
+    },
+    {
+      "name": "Dewar’s 18",
+      "category": "Blended Scotch",
+      "intensity": 5,
+      "body": 6,
+      "tags": [
+        "honey",
+        "vanilla",
+        "wood"
+      ]
+    },
+    {
+      "name": "Isle of Skye 25",
+      "category": "Blended Scotch",
+      "intensity": null,
+      "body": null,
+      "tags": []
+    },
+    {
+      "name": "Chivas 18",
+      "category": "Blended Scotch",
+      "intensity": 6,
+      "body": 7,
+      "tags": [
+        "cocoa",
+        "fruit",
+        "wood"
+      ]
+    },
+    {
+      "name": "Buchanan’s 18",
+      "category": "Blended Scotch",
+      "intensity": 5,
+      "body": 6,
+      "tags": [
+        "fruit",
+        "wood",
+        "honey"
+      ]
+    },
+    {
+      "name": "Jack Daniel’s Single Barrel Select",
+      "category": "Tennessee Whiskey",
+      "intensity": 7,
+      "body": 7,
+      "tags": [
+        "caramel",
+        "wood",
+        "vanilla",
+        "spice"
+      ]
+    },
+    {
+      "name": "Blackened Limited Edition",
+      "category": "American Whiskey",
+      "intensity": null,
+      "body": null,
+      "tags": []
+    },
+    {
+      "name": "Lazy River Bourbon",
+      "category": "Bourbon",
+      "intensity": 6,
+      "body": 6,
+      "tags": [
+        "caramel",
+        "wood",
+        "sweet"
+      ]
+    },
+    {
+      "name": "Weller Special Reserve",
+      "category": "Bourbon",
+      "intensity": 5,
+      "body": 6,
+      "tags": [
+        "vanilla",
+        "honey",
+        "caramel"
+      ]
+    },
+    {
+      "name": "Russell’s Reserve Single Barrel",
+      "category": "Bourbon",
+      "intensity": 8,
+      "body": 8,
+      "tags": [
+        "caramel",
+        "wood",
+        "spice"
+      ]
+    },
+    {
+      "name": "Wild Turkey Kentucky Spirit",
+      "category": "Bourbon",
+      "intensity": 7,
+      "body": 7,
+      "tags": [
+        "caramel",
+        "spice",
+        "wood"
+      ]
+    },
+    {
+      "name": "Four Roses Single Barrel",
+      "category": "Bourbon",
+      "intensity": 7,
+      "body": 7,
+      "tags": [
+        "fruit",
+        "spice",
+        "vanilla"
+      ]
+    },
+    {
+      "name": "Elijah Craig Barrel Proof",
+      "category": "Bourbon",
+      "intensity": 9,
+      "body": 9,
+      "tags": [
+        "caramel",
+        "wood",
+        "spice",
+        "vanilla"
+      ]
+    },
+    {
+      "name": "1792 Single Barrel",
+      "category": "Bourbon",
+      "intensity": 8,
+      "body": 8,
+      "tags": [
+        "caramel",
+        "wood",
+        "spice"
+      ]
+    },
+    {
+      "name": "Zacapa XO",
+      "category": "Rum",
+      "intensity": 6,
+      "body": 8,
+      "tags": [
+        "caramel",
+        "fruit",
+        "wood",
+        "cocoa"
+      ]
+    },
+    {
+      "name": "Zacapa 23",
+      "category": "Rum",
+      "intensity": 5,
+      "body": 7,
+      "tags": [
+        "vanilla",
+        "caramel",
+        "fruit"
+      ]
+    },
+    {
+      "name": "Santa Teresa 1796",
+      "category": "Rum",
+      "intensity": 6,
+      "body": 6,
+      "tags": [
+        "wood",
+        "vanilla",
+        "spice"
+      ]
+    },
+    {
+      "name": "Pasador de Oro XO",
+      "category": "Rum",
+      "intensity": 6,
+      "body": 7,
+      "tags": [
+        "honey",
+        "cocoa",
+        "fruit"
+      ]
+    },
+    {
+      "name": "Ron León Jimenes 110 Aniversario",
+      "category": "Rum",
+      "intensity": 6,
+      "body": 7,
+      "tags": [
+        "wood",
+        "caramel",
+        "spice"
+      ]
+    },
+    {
+      "name": "Brugal 1888",
+      "category": "Rum",
+      "intensity": 6,
+      "body": 6,
+      "tags": [
+        "cocoa",
+        "vanilla",
+        "wood"
+      ]
+    },
+    {
+      "name": "Brugal Leyenda",
+      "category": "Rum",
+      "intensity": 5,
+      "body": 7,
+      "tags": [
+        "honey",
+        "caramel",
+        "fruit"
+      ]
+    },
+    {
+      "name": "Brugal Blanco",
+      "category": "Rum",
+      "intensity": 4,
+      "body": 4,
+      "tags": [
+        "sweet",
+        "citrus"
+      ]
+    },
+    {
+      "name": "Relicario Supremo",
+      "category": "Rum",
+      "intensity": 6,
+      "body": 7,
+      "tags": [
+        "wood",
+        "caramel",
+        "fruit"
+      ]
+    },
+    {
+      "name": "Ron Allegro XO",
+      "category": "Rum",
+      "intensity": 6,
+      "body": 7,
+      "tags": [
+        "sweet",
+        "cocoa",
+        "wood"
+      ]
+    },
+    {
+      "name": "Abuelo 12",
+      "category": "Rum",
+      "intensity": 5,
+      "body": 6,
+      "tags": [
+        "vanilla",
+        "caramel",
+        "wood"
+      ]
+    },
+    {
+      "name": "Flor de Caña 18",
+      "category": "Rum",
+      "intensity": 6,
+      "body": 7,
+      "tags": [
+        "wood",
+        "cocoa",
+        "nuts"
+      ]
+    },
+    {
+      "name": "Rémy Martin XO",
+      "category": "Cognac",
+      "intensity": 7,
+      "body": 8,
+      "tags": [
+        "fruit",
+        "spice",
+        "cocoa",
+        "wood"
+      ]
+    },
+    {
+      "name": "Herradura Ultra",
+      "category": "Tequila",
+      "intensity": 4,
+      "body": 5,
+      "tags": [
+        "vanilla",
+        "wood",
+        "sweet"
+      ]
+    },
+    {
+      "name": "1800",
+      "category": "Tequila",
+      "intensity": null,
+      "body": null,
+      "tags": []
+    },
+    {
+      "name": "Gran Coramino",
+      "category": "Tequila",
+      "intensity": 5,
+      "body": 6,
+      "tags": [
+        "sweet",
+        "wood",
+        "vanilla"
+      ]
+    }
+  ],
+  "philosophy": {
+    "weights": {
+      "balance": 0.4,
+      "flavors": 0.3,
+      "intensity": 0.2,
+      "finish": 0.1
+    },
+    "threshold": 8.5
+  }
+}

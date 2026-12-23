@@ -19,7 +19,7 @@ struct SensorPairingView: View {
             ZStack {
                 HumidorBackground()
                 VStack(alignment: .leading, spacing: HumidorTheme.groupGap) {
-                    Text("Stand near your humidor with Bluetooth on. Compatible Govee H5074 / H5100 sensors will appear below.")
+                    Text("Stand near your humidor with Bluetooth on. Nearby Govee hygrometers (H5074, H5075, H5100 and similar) appear below even if the Govee app already sees them.")
                         .font(HumidorFont.body(.subheadline))
                         .foregroundStyle(HumidorTheme.mist)
 

@@ -156,6 +156,9 @@ struct HumidorRow: View {
         if humidor.hasLinkedSensor, let rh = humidor.adjustedRH {
             parts.append("\(Int(rh.rounded()))% RH")
         }
+        if humidor.hasLinkedSensor, let temp = humidor.adjustedTempF {
+            parts.append(String(format: "%.0f°F", temp))
+        }
         return parts.joined(separator: " · ")
     }
 }

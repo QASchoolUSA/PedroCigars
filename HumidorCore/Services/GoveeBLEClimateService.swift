@@ -9,19 +9,22 @@ public struct DiscoveredGoveeSensor: Identifiable, Hashable, Sendable {
     public var rssi: Int
     public var sample: GoveeClimateSample?
     public var lastSeen: Date
+    public var isSimulated: Bool
 
     public init(
         peripheralId: String,
         name: String,
         rssi: Int,
         sample: GoveeClimateSample? = nil,
-        lastSeen: Date = .now
+        lastSeen: Date = .now,
+        isSimulated: Bool = false
     ) {
         self.peripheralId = peripheralId
         self.name = name
         self.rssi = rssi
         self.sample = sample
         self.lastSeen = lastSeen
+        self.isSimulated = isSimulated
     }
 }
 
@@ -39,7 +42,7 @@ public struct LinkedClimateUpdate: Equatable, Hashable, Sendable {
     }
 }
 
-/// Scans for Govee H5074/H5100 advertisements and publishes climate samples.
+/// Scans for Govee hygrometer advertisements and publishes climate samples.
 @MainActor
 public final class GoveeBLEClimateService: NSObject, ObservableObject {
     public enum AuthorizationState: Equatable {
@@ -49,6 +52,9 @@ public final class GoveeBLEClimateService: NSObject, ObservableObject {
         case ready
         case unsupported
     }
+
+    /// Stable id used only on the simulator so climate UI can be exercised without hardware.
+    public static let simulatorPeripheralId = "A1B2C3D4-E5F6-7890-ABCD-EF1234567890"
 
     @Published public private(set) var authorization: AuthorizationState = .unknown
     @Published public private(set) var isScanning = false
@@ -60,6 +66,13 @@ public final class GoveeBLEClimateService: NSObject, ObservableObject {
     private var peripheralsById: [String: CBPeripheral] = [:]
     private var watchedIds: Set<String> = []
     private var shouldScan = false
+    private var simulatorTimer: Timer?
+    private var simulatorTick = 0
+
+    private let goveeServiceUUIDs: [CBUUID] = [
+        CBUUID(string: "EC88"),
+        CBUUID(string: "0000EC88-0000-1000-8000-00805F9B34FB")
+    ]
 
     public override init() {
         super.init()
@@ -69,23 +82,33 @@ public final class GoveeBLEClimateService: NSObject, ObservableObject {
     }
 
     public func watch(peripheralIds: [String]) {
-        watchedIds = Set(peripheralIds)
+        watchedIds = Set(peripheralIds.map(GoveeH5074Parser.normalizedPeripheralId))
         if authorization == .ready, !watchedIds.isEmpty {
             startScanning(pairingMode: false)
+        } else if authorization == .unsupported {
+            startSimulatorFeedIfNeeded()
         }
     }
 
     public func startScanning(pairingMode: Bool) {
         shouldScan = true
-        discovered = pairingMode ? [] : discovered
+        if pairingMode {
+            discovered = discovered.filter(\.isSimulated)
+        }
         statusMessage = nil
+        if authorization == .unsupported {
+            startSimulatorFeedIfNeeded()
+            isScanning = true
+            return
+        }
         guard authorization == .ready else {
             statusMessage = bluetoothHint
             return
         }
+        retrieveAlreadyConnectedSensors()
         guard !isScanning else { return }
         isScanning = true
-        // Scan broadly; filter in didDiscover. Service UUID filtering misses many Govee ads.
+        // Scan broadly; service UUID filters miss many Govee advertisements.
         central.scanForPeripherals(withServices: nil, options: [
             CBCentralManagerScanOptionAllowDuplicatesKey: true
         ])
@@ -93,15 +116,18 @@ public final class GoveeBLEClimateService: NSObject, ObservableObject {
 
     public func stopScanning() {
         shouldScan = false
-        if isScanning {
+        if isScanning, authorization == .ready {
             central.stopScan()
-            isScanning = false
+        }
+        isScanning = false
+        if watchedIds.isEmpty {
+            stopSimulatorFeed()
         }
     }
 
     public func reading(for peripheralId: String?) -> LinkedClimateUpdate? {
         guard let peripheralId else { return nil }
-        return latestByPeripheral[peripheralId]
+        return latestByPeripheral[GoveeH5074Parser.normalizedPeripheralId(peripheralId)]
     }
 
     private var bluetoothHint: String {
@@ -114,14 +140,32 @@ public final class GoveeBLEClimateService: NSObject, ObservableObject {
         }
     }
 
+    private func retrieveAlreadyConnectedSensors() {
+        let connected = central.retrieveConnectedPeripherals(withServices: goveeServiceUUIDs)
+        for peripheral in connected {
+            let name = peripheral.name ?? "Govee Sensor"
+            upsertDiscovery(
+                peripheralId: peripheral.identifier.uuidString,
+                name: name,
+                rssi: -50,
+                sample: latestByPeripheral[GoveeH5074Parser.normalizedPeripheralId(peripheral.identifier.uuidString)]?.sample,
+                peripheral: peripheral
+            )
+        }
+    }
+
     private func upsertDiscovery(
-        peripheral: CBPeripheral,
+        peripheralId: String,
         name: String,
         rssi: Int,
-        sample: GoveeClimateSample?
+        sample: GoveeClimateSample?,
+        peripheral: CBPeripheral? = nil,
+        isSimulated: Bool = false
     ) {
-        let id = peripheral.identifier.uuidString
-        peripheralsById[id] = peripheral
+        let id = GoveeH5074Parser.normalizedPeripheralId(peripheralId)
+        if let peripheral {
+            peripheralsById[id] = peripheral
+        }
         if let sample {
             latestByPeripheral[id] = LinkedClimateUpdate(
                 peripheralId: id,
@@ -137,17 +181,60 @@ public final class GoveeBLEClimateService: NSObject, ObservableObject {
             item.lastSeen = .now
             if let sample { item.sample = sample }
             discovered[index] = item
-        } else if GoveeH5074Parser.isSupportedDeviceName(name) || sample != nil {
+        } else if isSimulated || GoveeH5074Parser.isSupportedDeviceName(name) || sample != nil || watchedIds.contains(id) {
             discovered.append(
                 DiscoveredGoveeSensor(
                     peripheralId: id,
                     name: name,
                     rssi: rssi,
-                    sample: sample
+                    sample: sample,
+                    isSimulated: isSimulated
                 )
             )
             discovered.sort { $0.rssi > $1.rssi }
         }
+    }
+
+    // MARK: - Simulator feed
+
+    private func startSimulatorFeedIfNeeded() {
+        #if targetEnvironment(simulator)
+        authorization = .unsupported
+        statusMessage = "Simulator has no Bluetooth radio. Showing a simulated Govee H5075 so climate can be linked and displayed."
+        publishSimulatorSample()
+        guard simulatorTimer == nil else { return }
+        simulatorTimer = Timer.scheduledTimer(withTimeInterval: 4, repeats: true) { [weak self] _ in
+            Task { @MainActor in
+                self?.publishSimulatorSample()
+            }
+        }
+        #endif
+    }
+
+    private func stopSimulatorFeed() {
+        simulatorTimer?.invalidate()
+        simulatorTimer = nil
+    }
+
+    private func publishSimulatorSample() {
+        #if targetEnvironment(simulator)
+        simulatorTick += 1
+        let humidity = 68.0 + Double(simulatorTick % 5) * 0.4
+        let tempC = 20.4 + Double(simulatorTick % 3) * 0.2
+        let sample = GoveeClimateSample(
+            temperatureC: tempC,
+            humidityPercent: humidity,
+            batteryPercent: 86
+        )
+        upsertDiscovery(
+            peripheralId: Self.simulatorPeripheralId,
+            name: "GVH5075_SIM",
+            rssi: -48,
+            sample: sample,
+            isSimulated: true
+        )
+        isScanning = shouldScan || !watchedIds.isEmpty
+        #endif
     }
 }
 
@@ -158,6 +245,7 @@ extension GoveeBLEClimateService: CBCentralManagerDelegate {
             case .poweredOn:
                 authorization = .ready
                 statusMessage = nil
+                retrieveAlreadyConnectedSensors()
                 if shouldScan || !watchedIds.isEmpty {
                     startScanning(pairingMode: shouldScan && discovered.isEmpty)
                 }
@@ -172,7 +260,10 @@ extension GoveeBLEClimateService: CBCentralManagerDelegate {
             case .unsupported:
                 authorization = .unsupported
                 isScanning = false
-                statusMessage = bluetoothHint
+                startSimulatorFeedIfNeeded()
+                if statusMessage == nil || statusMessage?.isEmpty == true {
+                    statusMessage = bluetoothHint
+                }
             default:
                 authorization = .unknown
             }
@@ -191,20 +282,37 @@ extension GoveeBLEClimateService: CBCentralManagerDelegate {
         let rssi = RSSI.intValue
         guard rssi > -100 else { return }
 
-        var sample: GoveeClimateSample?
-        if let mfg = advertisementData[CBAdvertisementDataManufacturerDataKey] as? Data {
-            sample = GoveeH5074Parser.parseManufacturerData(mfg)
-                ?? GoveeH5074Parser.parsePayloadBytes(mfg)
+        let manufacturer = advertisementData[CBAdvertisementDataManufacturerDataKey] as? Data
+        var servicePayload: Data?
+        if let serviceMap = advertisementData[CBAdvertisementDataServiceDataKey] as? [CBUUID: Data] {
+            servicePayload = serviceMap[CBUUID(string: "EC88")]
+                ?? serviceMap[CBUUID(string: "0000EC88-0000-1000-8000-00805F9B34FB")]
         }
+        let serviceUUIDs = (advertisementData[CBAdvertisementDataServiceUUIDsKey] as? [CBUUID]) ?? []
+        let advertisesGoveeService = serviceUUIDs.contains(CBUUID(string: "EC88"))
+            || servicePayload != nil
+
+        let sample = GoveeH5074Parser.parseAdvertisement(
+            manufacturerData: manufacturer,
+            serviceData: servicePayload,
+            deviceName: localName
+        )
 
         let supportedName = GoveeH5074Parser.isSupportedDeviceName(localName)
         let id = peripheral.identifier.uuidString
 
         Task { @MainActor in
-            let isWatched = watchedIds.contains(id)
-            guard supportedName || sample != nil || isWatched else { return }
+            let normalized = GoveeH5074Parser.normalizedPeripheralId(id)
+            let isWatched = watchedIds.contains(normalized)
+            guard supportedName || sample != nil || isWatched || advertisesGoveeService else { return }
             let displayName = localName.isEmpty ? "Govee Sensor" : localName
-            upsertDiscovery(peripheral: peripheral, name: displayName, rssi: rssi, sample: sample)
+            upsertDiscovery(
+                peripheralId: id,
+                name: displayName,
+                rssi: rssi,
+                sample: sample,
+                peripheral: peripheral
+            )
         }
     }
 }

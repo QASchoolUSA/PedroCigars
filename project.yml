@@ -28,13 +28,31 @@ targets:
       MARKETING_VERSION: "1.0.0"
       CURRENT_PROJECT_VERSION: 1
       SWIFT_VERSION: "5.10"
+      ENABLE_TESTABILITY: YES
+
+  HumidorTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - HumidorTests
+    dependencies:
+      - target: Humidor
+    settings:
+      GENERATE_INFOPLIST_FILE: YES
+      PRODUCT_BUNDLE_IDENTIFIER: com.pedrocigars.app.tests
+      TEST_HOST: "$(BUILT_PRODUCTS_DIR)/PedroCigars.app/PedroCigars"
+      BUNDLE_LOADER: "$(TEST_HOST)"
 
 schemes:
   Humidor:
     build:
       targets:
         Humidor: all
+        HumidorTests: [test]
     run:
       config: Debug
+    test:
+      targets:
+        - HumidorTests
     archive:
       config: Release

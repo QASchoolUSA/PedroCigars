@@ -103,10 +103,12 @@ struct ProfileView: View {
         ) {
             VStack(spacing: 0) {
                 toggleRow("Join leaderboard", isOn: $optIn)
+                    .onChange(of: optIn) { _, _ in persistPrivacy() }
                 Divider().background(HumidorTheme.hairline)
                 toggleRow("Appear as anonymous", isOn: $anonymized)
                     .disabled(!optIn)
                     .opacity(optIn ? 1 : 0.45)
+                    .onChange(of: anonymized) { _, _ in persistPrivacy() }
             }
             .padding(.horizontal, 4)
         }
@@ -254,6 +256,41 @@ struct ProfileView: View {
         }
     }
 
+    private func persistPrivacy() {
+        var profile = auth.profile ?? Profile(displayName: displayName.isEmpty ? "Collector" : displayName)
+        profile.leaderboardOptIn = optIn
+        profile.showAnonymizedRank = anonymized
+        auth.updateProfile(profile)
+        saveProfileEntity(profile)
+        Task {
+            await appState.sync.pushProfile(profile)
+            if optIn {
+                await LeaderboardService.shared.publishSnapshot(
+                    userId: profile.id,
+                    displayName: anonymized ? "Anonymous Collector" : profile.displayName,
+                    totalValueCents: appState.portfolioValueCents(humidors: humidors),
+                    stickCount: appState.stickCount(humidors: humidors),
+                    optIn: true,
+                    anonymized: anonymized
+                )
+            }
+        }
+    }
+
+    private func saveProfileEntity(_ profile: Profile) {
+        let descriptor = FetchDescriptor<ProfileEntity>()
+        if let existing = try? modelContext.fetch(descriptor).first(where: { $0.id == profile.id }) {
+            existing.displayName = profile.displayName
+            existing.avatarURL = profile.avatarURL
+            existing.leaderboardOptIn = profile.leaderboardOptIn
+            existing.showAnonymizedRank = profile.showAnonymizedRank
+            existing.city = profile.city
+        } else {
+            modelContext.insert(ProfileEntity(from: profile))
+        }
+        try? modelContext.save()
+    }
+
     private func save() {
         var profile = auth.profile ?? Profile(displayName: displayName)
         profile.displayName = displayName.trimmingCharacters(in: .whitespacesAndNewlines)
@@ -262,9 +299,7 @@ struct ProfileView: View {
         profile.showAnonymizedRank = anonymized
         auth.updateProfile(profile)
 
-        let entity = ProfileEntity(from: profile)
-        modelContext.insert(entity)
-        try? modelContext.save()
+        saveProfileEntity(profile)
 
         Task {
             await appState.sync.pushProfile(profile)

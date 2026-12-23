@@ -86,11 +86,11 @@ public actor LeaderboardService {
         currentDisplayName: String
     ) -> [LeaderboardEntry] {
         var entries: [LeaderboardEntry] = [
-            .init(rank: 1, displayName: "Cedar & Smoke", totalValueCents: 184_500, stickCount: 312),
-            .init(rank: 2, displayName: "Habano Harry", totalValueCents: 142_200, stickCount: 240),
-            .init(rank: 3, displayName: "Anonymous Collector", totalValueCents: 118_750, stickCount: 198, isAnonymous: true),
-            .init(rank: 4, displayName: "Box-Pressed Ben", totalValueCents: 96_400, stickCount: 165),
-            .init(rank: 5, displayName: "Vitola Vince", totalValueCents: 78_900, stickCount: 140)
+            .init(id: StableUUID.from("leaderboard.demo.cedar"), rank: 1, displayName: "Cedar & Smoke", totalValueCents: 184_500, stickCount: 312),
+            .init(id: StableUUID.from("leaderboard.demo.harry"), rank: 2, displayName: "Habano Harry", totalValueCents: 142_200, stickCount: 240),
+            .init(id: StableUUID.from("leaderboard.demo.anon"), rank: 3, displayName: "Anonymous Collector", totalValueCents: 118_750, stickCount: 198, isAnonymous: true),
+            .init(id: StableUUID.from("leaderboard.demo.ben"), rank: 4, displayName: "Box-Pressed Ben", totalValueCents: 96_400, stickCount: 165),
+            .init(id: StableUUID.from("leaderboard.demo.vince"), rank: 5, displayName: "Vitola Vince", totalValueCents: 78_900, stickCount: 140)
         ]
 
         let you = LeaderboardEntry(

@@ -9,6 +9,7 @@ struct HumidorDetailView: View {
     @Bindable var humidor: HumidorEntity
     @State private var showEdit = false
     @State private var showSensorSettings = false
+    @State private var showSensorPairing = false
     @State private var selectedItem: InventoryItemEntity?
     @State private var appear = false
     @State private var confirmDeleteItem: InventoryItemEntity?
@@ -38,6 +39,33 @@ struct HumidorDetailView: View {
                     ))
                     .listRowBackground(Color.clear)
                     .listRowSeparator(.hidden)
+
+                    if !humidor.hasLinkedSensor {
+                        VStack(alignment: .leading, spacing: 12) {
+                            Text("Climate")
+                                .font(HumidorFont.body(.subheadline, weight: .medium))
+                                .foregroundStyle(HumidorTheme.muted)
+                            Text("Link a nearby Govee sensor to show temperature and humidity here.")
+                                .font(HumidorFont.body(.subheadline))
+                                .foregroundStyle(HumidorTheme.mist)
+                            Button("Link sensor") {
+                                HumidorHaptics.light()
+                                showSensorPairing = true
+                            }
+                            .buttonStyle(SecondaryButtonStyle())
+                        }
+                        .padding(HumidorTheme.cardPadding)
+                        .frame(maxWidth: .infinity, alignment: .leading)
+                        .background(HumidorCardBackground(radius: HumidorTheme.panelRadius, material: true))
+                        .listRowInsets(EdgeInsets(
+                            top: HumidorTheme.sectionGap / 2,
+                            leading: HumidorTheme.pagePadding,
+                            bottom: HumidorTheme.sectionGap / 2,
+                            trailing: HumidorTheme.pagePadding
+                        ))
+                        .listRowBackground(Color.clear)
+                        .listRowSeparator(.hidden)
+                    }
 
                     if humidor.hasLinkedSensor {
                         ClimateCard(
@@ -154,6 +182,10 @@ struct HumidorDetailView: View {
         }
         .sheet(isPresented: $showSensorSettings) {
             SensorSettingsView(humidor: humidor)
+                .environmentObject(appState)
+        }
+        .sheet(isPresented: $showSensorPairing) {
+            SensorPairingView(humidor: humidor)
                 .environmentObject(appState)
         }
         .sheet(item: $selectedItem) { item in

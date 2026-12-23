@@ -212,7 +212,7 @@ struct HumidorEditorView: View {
                 .foregroundStyle(HumidorTheme.brass)
                 .frame(minHeight: 44)
 
-                Text("Only needed if you own a Govee H5074 / H5100. Humidors work fine without one.")
+                Text("Optional. Works with common Govee hygrometers such as H5074, H5075, and H5100.")
                     .font(HumidorFont.body(.caption))
                     .foregroundStyle(HumidorTheme.muted)
             }

@@ -92,6 +92,8 @@ struct CigarDetailView: View {
                         .frame(maxWidth: .infinity, alignment: .leading)
                         .background(HumidorCardBackground(radius: HumidorTheme.panelRadius, material: true))
 
+                        pairingsBlock
+
                         VStack(alignment: .leading, spacing: 12) {
                             HStack {
                                 Text("On hand")
@@ -222,6 +224,61 @@ struct CigarDetailView: View {
                 }
             }
         }
+    }
+
+    private var pairingsBlock: some View {
+        let catalog = CatalogService.shared.cigar(id: item.cigarId)
+        let pairings = CigarPairingService.shared.pairings(
+            brand: item.brand,
+            line: item.line,
+            vitola: item.vitola,
+            wrapper: item.wrapper,
+            country: item.country,
+            strength: catalog?.strength
+        )
+        return VStack(alignment: .leading, spacing: 12) {
+            Text("Pairings")
+                .font(HumidorFont.body(.caption, weight: .medium))
+                .foregroundStyle(HumidorTheme.muted)
+            Text("Drinks that sit with this cigar — scotch, cognac, rum, and similar.")
+                .font(HumidorFont.body(.subheadline))
+                .foregroundStyle(HumidorTheme.mist)
+
+            ForEach(pairings) { pairing in
+                VStack(alignment: .leading, spacing: 6) {
+                    HStack(alignment: .firstTextBaseline) {
+                        Text(pairing.drink)
+                            .font(HumidorFont.body(.subheadline, weight: .medium))
+                            .foregroundStyle(HumidorTheme.ash)
+                        Spacer(minLength: 8)
+                        Text(pairing.category)
+                            .font(HumidorFont.body(.caption))
+                            .foregroundStyle(HumidorTheme.brass)
+                    }
+                    Text(pairing.note)
+                        .font(HumidorFont.body(.caption))
+                        .foregroundStyle(HumidorTheme.mist)
+                        .fixedSize(horizontal: false, vertical: true)
+                    HStack(spacing: 8) {
+                        Text(pairing.sourceLabel)
+                        if let score = pairing.score, let scale = pairing.scale {
+                            Text(String(format: "%.1f / %.0f", score, scale))
+                                .monospacedDigit()
+                        }
+                        if let format = pairing.format, !format.isEmpty {
+                            Text(format)
+                        }
+                    }
+                    .font(HumidorFont.body(.caption2))
+                    .foregroundStyle(HumidorTheme.muted)
+                }
+                .padding(.vertical, 4)
+            }
+        }
+        .padding(HumidorTheme.cardPadding)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .background(HumidorCardBackground(radius: HumidorTheme.panelRadius))
+        .accessibilityElement(children: .combine)
     }
 
     private func save() {

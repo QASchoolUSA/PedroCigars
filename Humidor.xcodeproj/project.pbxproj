@@ -15,6 +15,7 @@
 		194ABD83144E0FB18BE3E90F /* WorthDisplaySettingsSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = E54E7DC86A7E0C48837F7DC8 /* WorthDisplaySettingsSheet.swift */; };
 		297170D751A33F1997436FDA /* SmokePlateA.png in Resources */ = {isa = PBXBuildFile; fileRef = EA64B46EBAAE5036A50C530D /* SmokePlateA.png */; };
 		2E95D5A3B29D32A9E3C38804 /* SensorPairingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FADD1B74E7AA59C792A927D3 /* SensorPairingView.swift */; };
+		3047221D06A29C4887F1F788 /* chc_pairing_seeds.json in Resources */ = {isa = PBXBuildFile; fileRef = 80180B67A30CBED527DFA6EE /* chc_pairing_seeds.json */; };
 		3A4AB9175E8C29C0D6C72382 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7329AC91FA13CAF61AF19307 /* RootView.swift */; };
 		3AC3EDBBCF2B4C7EEDF406B2 /* SmokePlateB.png in Resources */ = {isa = PBXBuildFile; fileRef = E8CD534E10A233E1629B6BBE /* SmokePlateB.png */; };
 		3CA9B8B9E4426664026FECE7 /* HumidorMotion.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DA6CBF82747C6660978BEE3 /* HumidorMotion.swift */; };
@@ -31,6 +32,7 @@
 		5DBD6EBCA16297A43CEA2A56 /* StableUUID.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5381D705CFF192CC8A026D89 /* StableUUID.swift */; };
 		5DD98EF7C0AD3B72DDAC36AC /* HumidorApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 765912D49B667EF3B6A1A096 /* HumidorApp.swift */; };
 		5FEBFF3C26EF65BB47847D27 /* CabinetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2501A453C2B5BAD82B14528F /* CabinetView.swift */; };
+		63161C0306F03BC293A345D7 /* HumidorCoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 144772E1245593764A3BACD0 /* HumidorCoreTests.swift */; };
 		647411D6803F9D2492F5D307 /* CatalogService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A79C2C439FE2E2F592F36F3 /* CatalogService.swift */; };
 		729D429F01B5D8570B405CE8 /* CigarCutoutService.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB6AEBD42E836D065FF2DDF1 /* CigarCutoutService.swift */; };
 		75E1C1EE44E14DAE84E20A6A /* SupabaseREST.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01A7998FF6BBEF6C01543DB7 /* SupabaseREST.swift */; };
@@ -50,12 +52,14 @@
 		BAB1C96D195F4F54368361CF /* Formatters.swift in Sources */ = {isa = PBXBuildFile; fileRef = FEC5A040798A1B5E0F61EEA6 /* Formatters.swift */; };
 		BC19FBE84A5F6F0628E6D6D7 /* CigarBandGallery.json in Resources */ = {isa = PBXBuildFile; fileRef = 7AF30526AC9F5A222C764289 /* CigarBandGallery.json */; };
 		C1C7C6D9B15A3550FA132561 /* BarcodeScannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE07E1275342B803CC3EE8C2 /* BarcodeScannerView.swift */; };
+		C7A37646AE99C6123AC658D2 /* chc_pairing_archive.json in Resources */ = {isa = PBXBuildFile; fileRef = F5B03698B978AE08DEB9D85B /* chc_pairing_archive.json */; };
 		C8621705D47F0B74FC7D5556 /* CigarIdentityPipeline.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E0E9781B6B0BFA83E43781E /* CigarIdentityPipeline.swift */; };
 		CDBED0939945BFFC7A28E848 /* SmokePlumeMetalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43820941C13273C79DFA2E79 /* SmokePlumeMetalView.swift */; };
 		D01E44784C3A5E6F6E6CF084 /* AddCigarFlowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F409D2705234FC5ACD3C148 /* AddCigarFlowView.swift */; };
 		D5C77125BF47104FFB613795 /* catalog_note.txt in Resources */ = {isa = PBXBuildFile; fileRef = F4FAD466AAE1C9E0C54C953D /* catalog_note.txt */; };
 		D6CE4E402D06034711C96C80 /* HumidorEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DEE631403E17CF2E8D9BA928 /* HumidorEditorView.swift */; };
 		D9DE03FE8F879FED617D17E7 /* WelcomeTourPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1D9622795AAD611E5A1FE92 /* WelcomeTourPage.swift */; };
+		E1EF869A6D3FE79BBFB69FF3 /* CigarPairingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D20F942FD18F463977C428B6 /* CigarPairingService.swift */; };
 		E772A07F6E333FA806E1FD88 /* HumidorIcons.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55BB532BAC826884BD464FE4 /* HumidorIcons.swift */; };
 		EAB010081B9CA7BC06A39216 /* SmokePlumeMetalResources.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C58F5D4168997FD60B8BC63 /* SmokePlumeMetalResources.swift */; };
 		ED8C91F3134CEE3CD9BBB851 /* GoveeBLEClimateService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 492CA2A9C3F1A27B7A0D29D7 /* GoveeBLEClimateService.swift */; };
@@ -64,11 +68,22 @@
 		F9784099EC5220127E5E1598 /* BandPhotoCaptureView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 969EB31ACFB2C52A6BF2546A /* BandPhotoCaptureView.swift */; };
 /* End PBXBuildFile section */
 
+/* Begin PBXContainerItemProxy section */
+		E84129C79EE824ABDADAE494 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A921E221B246CAF7896D6783 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1AB4400C0DCD704E67465C73;
+			remoteInfo = Humidor;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
 		01A7998FF6BBEF6C01543DB7 /* SupabaseREST.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupabaseREST.swift; sourceTree = "<group>"; };
 		08459CF93EA0BDC039906A58 /* SmokePlume.metal */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.metal; path = SmokePlume.metal; sourceTree = "<group>"; };
 		0C58F5D4168997FD60B8BC63 /* SmokePlumeMetalResources.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmokePlumeMetalResources.swift; sourceTree = "<group>"; };
 		13F31642C609A5D175C1CAC7 /* LeaderboardService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LeaderboardService.swift; sourceTree = "<group>"; };
+		144772E1245593764A3BACD0 /* HumidorCoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HumidorCoreTests.swift; sourceTree = "<group>"; };
 		1A558BD1C331C6AF9C06CF9B /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
 		2501A453C2B5BAD82B14528F /* CabinetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CabinetView.swift; sourceTree = "<group>"; };
 		2D51E108E57C6F18598AEE25 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
@@ -79,12 +94,14 @@
 		5381D705CFF192CC8A026D89 /* StableUUID.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StableUUID.swift; sourceTree = "<group>"; };
 		53E6376C1EB629FEFA98F987 /* WorthAnalytics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorthAnalytics.swift; sourceTree = "<group>"; };
 		55BB532BAC826884BD464FE4 /* HumidorIcons.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HumidorIcons.swift; sourceTree = "<group>"; };
+		5EA5FB3717D15FDB6FCC7925 /* HumidorTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = HumidorTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		6A2D2345C9F503FA4F42385C /* CigarDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CigarDetailView.swift; sourceTree = "<group>"; };
 		6E0E9781B6B0BFA83E43781E /* CigarIdentityPipeline.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CigarIdentityPipeline.swift; sourceTree = "<group>"; };
 		7329AC91FA13CAF61AF19307 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
 		74FB042ECE0EC713B801A983 /* WorthView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorthView.swift; sourceTree = "<group>"; };
 		765912D49B667EF3B6A1A096 /* HumidorApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HumidorApp.swift; sourceTree = "<group>"; };
 		7AF30526AC9F5A222C764289 /* CigarBandGallery.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = CigarBandGallery.json; sourceTree = "<group>"; };
+		80180B67A30CBED527DFA6EE /* chc_pairing_seeds.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = chc_pairing_seeds.json; sourceTree = "<group>"; };
 		82E4DFCB3FD373ACE0FADE26 /* HumidorDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HumidorDetailView.swift; sourceTree = "<group>"; };
 		846655C07A7B1F873DE8F4A3 /* SyncService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SyncService.swift; sourceTree = "<group>"; };
 		8CD932DF84DF6FB4D89438F3 /* DomainModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DomainModels.swift; sourceTree = "<group>"; };
@@ -109,6 +126,7 @@
 		C7CFAD2C6AD806C81FA85D39 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
 		CB6AEBD42E836D065FF2DDF1 /* CigarCutoutService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CigarCutoutService.swift; sourceTree = "<group>"; };
 		D163A7FA31AA4301FE2AE5C0 /* AccessibilityHelpers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccessibilityHelpers.swift; sourceTree = "<group>"; };
+		D20F942FD18F463977C428B6 /* CigarPairingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CigarPairingService.swift; sourceTree = "<group>"; };
 		D2E59D32C3A53E169FDAD4D1 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
 		D688DA2C5EF16A25CFAC7E24 /* RanksView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RanksView.swift; sourceTree = "<group>"; };
 		DE07E1275342B803CC3EE8C2 /* BarcodeScannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BarcodeScannerView.swift; sourceTree = "<group>"; };
@@ -118,6 +136,7 @@
 		EA64B46EBAAE5036A50C530D /* SmokePlateA.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = SmokePlateA.png; sourceTree = "<group>"; };
 		EFBCF584872F66F89375A2EA /* GoveeH5074Parser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoveeH5074Parser.swift; sourceTree = "<group>"; };
 		F4FAD466AAE1C9E0C54C953D /* catalog_note.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = catalog_note.txt; sourceTree = "<group>"; };
+		F5B03698B978AE08DEB9D85B /* chc_pairing_archive.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = chc_pairing_archive.json; sourceTree = "<group>"; };
 		FA6CB0BA1875977471713FD2 /* Secrets.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Secrets.plist; sourceTree = "<group>"; };
 		FADD1B74E7AA59C792A927D3 /* SensorPairingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SensorPairingView.swift; sourceTree = "<group>"; };
 		FEC5A040798A1B5E0F61EEA6 /* Formatters.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Formatters.swift; sourceTree = "<group>"; };
@@ -174,6 +193,14 @@
 				D688DA2C5EF16A25CFAC7E24 /* RanksView.swift */,
 			);
 			path = Ranks;
+			sourceTree = "<group>";
+		};
+		262CF146D62B109E9E66A1CC /* HumidorTests */ = {
+			isa = PBXGroup;
+			children = (
+				144772E1245593764A3BACD0 /* HumidorCoreTests.swift */,
+			);
+			path = HumidorTests;
 			sourceTree = "<group>";
 		};
 		311B51E1D89025D67F75FBC0 /* Main */ = {
@@ -249,6 +276,7 @@
 			children = (
 				B1487616FF0A1106701230F2 /* Humidor */,
 				148A4066A2BA828CCDFDA8F2 /* HumidorCore */,
+				262CF146D62B109E9E66A1CC /* HumidorTests */,
 				F8AED12EC194E3370A2D62C2 /* Resources */,
 				9EE22099360F9C7C8C2AF9A1 /* Products */,
 			);
@@ -267,6 +295,7 @@
 			isa = PBXGroup;
 			children = (
 				934B06073E73C3BBD276A7BF /* Humidor.app */,
+				5EA5FB3717D15FDB6FCC7925 /* HumidorTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -299,6 +328,7 @@
 				3A79C2C439FE2E2F592F36F3 /* CatalogService.swift */,
 				CB6AEBD42E836D065FF2DDF1 /* CigarCutoutService.swift */,
 				6E0E9781B6B0BFA83E43781E /* CigarIdentityPipeline.swift */,
+				D20F942FD18F463977C428B6 /* CigarPairingService.swift */,
 				492CA2A9C3F1A27B7A0D29D7 /* GoveeBLEClimateService.swift */,
 				EFBCF584872F66F89375A2EA /* GoveeH5074Parser.swift */,
 				13F31642C609A5D175C1CAC7 /* LeaderboardService.swift */,
@@ -346,6 +376,8 @@
 			isa = PBXGroup;
 			children = (
 				F4FAD466AAE1C9E0C54C953D /* catalog_note.txt */,
+				F5B03698B978AE08DEB9D85B /* chc_pairing_archive.json */,
+				80180B67A30CBED527DFA6EE /* chc_pairing_seeds.json */,
 			);
 			path = Seed;
 			sourceTree = "<group>";
@@ -392,6 +424,24 @@
 			productReference = 934B06073E73C3BBD276A7BF /* Humidor.app */;
 			productType = "com.apple.product-type.application";
 		};
+		57E542E9F51EDC420F46B625 /* HumidorTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 91632F80840201355075FCAD /* Build configuration list for PBXNativeTarget "HumidorTests" */;
+			buildPhases = (
+				DF27E83B47522D83CD450FEB /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				8D36B74C9613392530FA982D /* PBXTargetDependency */,
+			);
+			name = HumidorTests;
+			packageProductDependencies = (
+			);
+			productName = HumidorTests;
+			productReference = 5EA5FB3717D15FDB6FCC7925 /* HumidorTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -418,6 +468,7 @@
 			projectRoot = "";
 			targets = (
 				1AB4400C0DCD704E67465C73 /* Humidor */,
+				57E542E9F51EDC420F46B625 /* HumidorTests */,
 			);
 		};
 /* End PBXProject section */
@@ -435,12 +486,22 @@
 				297170D751A33F1997436FDA /* SmokePlateA.png in Resources */,
 				3AC3EDBBCF2B4C7EEDF406B2 /* SmokePlateB.png in Resources */,
 				D5C77125BF47104FFB613795 /* catalog_note.txt in Resources */,
+				C7A37646AE99C6123AC658D2 /* chc_pairing_archive.json in Resources */,
+				3047221D06A29C4887F1F788 /* chc_pairing_seeds.json in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		DF27E83B47522D83CD450FEB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				63161C0306F03BC293A345D7 /* HumidorCoreTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		FF8F9AA1051338A9F257A272 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -457,6 +518,7 @@
 				729D429F01B5D8570B405CE8 /* CigarCutoutService.swift in Sources */,
 				887ECB29396E27693DC83FAB /* CigarDetailView.swift in Sources */,
 				C8621705D47F0B74FC7D5556 /* CigarIdentityPipeline.swift in Sources */,
+				E1EF869A6D3FE79BBFB69FF3 /* CigarPairingService.swift in Sources */,
 				4E65174C17C83C60D344028A /* CigarPhoto.swift in Sources */,
 				96C9A0E3691DA13E7F1AAE76 /* ClimateCard.swift in Sources */,
 				0F0C4AF25058869CC2973D4E /* DomainModels.swift in Sources */,
@@ -497,7 +559,32 @@
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		8D36B74C9613392530FA982D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 1AB4400C0DCD704E67465C73 /* Humidor */;
+			targetProxy = E84129C79EE824ABDADAE494 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin XCBuildConfiguration section */
+		335201C34658C9B99968D0AC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.pedrocigars.app.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PedroCigars.app/PedroCigars";
+			};
+			name = Release;
+		};
 		4AEC7217AA7D23AB6FE9E2AA /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -560,8 +647,10 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_TESTABILITY = YES;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = Humidor/Info.plist;
+				CODE_SIGN_ENTITLEMENTS = Humidor/Humidor.entitlements;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -581,8 +670,10 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_TESTABILITY = YES;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = Humidor/Info.plist;
+				CODE_SIGN_ENTITLEMENTS = Humidor/Humidor.entitlements;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -593,6 +684,23 @@
 				SDKROOT = iphoneos;
 				SWIFT_VERSION = 5.10;
 				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		BAC48D8DE962BA199ADB1660 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.pedrocigars.app.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PedroCigars.app/PedroCigars";
 			};
 			name = Debug;
 		};
@@ -667,6 +775,15 @@
 			buildConfigurations = (
 				D9A1DEE940B093EBEEE468DA /* Debug */,
 				4AEC7217AA7D23AB6FE9E2AA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		91632F80840201355075FCAD /* Build configuration list for PBXNativeTarget "HumidorTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BAC48D8DE962BA199ADB1660 /* Debug */,
+				335201C34658C9B99968D0AC /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;

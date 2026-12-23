@@ -90,7 +90,7 @@ public actor SupabaseREST {
             throw URLError(.badServerResponse)
         }
         let decoder = JSONDecoder()
-        decoder.dateDecodingStrategy = .iso8601
+        decoder.dateDecodingStrategy = .custom(Self.decodeFlexibleDate)
         return try decoder.decode(T.self, from: data)
     }
 
@@ -122,5 +122,18 @@ public actor SupabaseREST {
             throw URLError(.badServerResponse)
         }
         return data
+    }
+
+    /// Postgres timestamptz often includes fractional seconds, which `.iso8601` rejects.
+    private static func decodeFlexibleDate(_ decoder: Decoder) throws -> Date {
+        let container = try decoder.singleValueContainer()
+        let raw = try container.decode(String.self)
+        let fractional = ISO8601DateFormatter()
+        fractional.formatOptions = [.withInternetDateTime, .withFractionalSeconds]
+        if let date = fractional.date(from: raw) { return date }
+        let plain = ISO8601DateFormatter()
+        plain.formatOptions = [.withInternetDateTime]
+        if let date = plain.date(from: raw) { return date }
+        throw DecodingError.dataCorruptedError(in: container, debugDescription: "Unrecognized date \(raw)")
     }
 }

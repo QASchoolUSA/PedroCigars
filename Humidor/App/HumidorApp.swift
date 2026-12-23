@@ -104,7 +104,7 @@ final class AppState: ObservableObject {
     }
 
     func refreshBLEWatchList(from humidors: [HumidorEntity], stopIfEmpty: Bool = true) {
-        let ids = humidors.compactMap(\.sensorPeripheralId)
+        let ids = humidors.compactMap(\.sensorPeripheralId).map(GoveeH5074Parser.normalizedPeripheralId)
         bleClimate.watch(peripheralIds: ids)
         // Only scan when at least one humidor has a linked sensor (or pairing sheet starts its own scan).
         if !ids.isEmpty {
@@ -119,7 +119,7 @@ final class AppState: ObservableObject {
         var didChange = false
         for humidor in humidors {
             guard let peripheralId = humidor.sensorPeripheralId,
-                  let update = bleClimate.latestByPeripheral[peripheralId]
+                  let update = bleClimate.reading(for: peripheralId)
             else { continue }
 
             let rh = update.sample.humidityPercent

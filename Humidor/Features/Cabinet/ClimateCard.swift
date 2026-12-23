@@ -30,31 +30,37 @@ struct ClimateCard: View {
                 .buttonStyle(.plain)
             }
 
-            if let rh = humidor.adjustedRH, let temp = humidor.adjustedTempF {
+            if humidor.adjustedRH != nil || humidor.adjustedTempF != nil {
                 HStack(alignment: .center, spacing: 20) {
-                    RHArcGauge(rh: rh, target: humidor.targetRH)
-                        .frame(width: 72, height: 72)
+                    if let rh = humidor.adjustedRH {
+                        RHArcGauge(rh: rh, target: humidor.targetRH)
+                            .frame(width: 72, height: 72)
+                    }
 
                     HStack(alignment: .firstTextBaseline, spacing: 24) {
-                        VStack(alignment: .leading, spacing: 4) {
-                            Text("\(Int(rh.rounded()))%")
-                                .font(HumidorFont.display(.title, weight: .medium))
-                                .foregroundStyle(HumidorTheme.ash)
-                                .monospacedDigit()
-                                .contentTransition(.numericText())
-                            Text("RH")
-                                .font(HumidorFont.body(.caption))
-                                .foregroundStyle(HumidorTheme.muted)
+                        if let rh = humidor.adjustedRH {
+                            VStack(alignment: .leading, spacing: 4) {
+                                Text("\(Int(rh.rounded()))%")
+                                    .font(HumidorFont.display(.title, weight: .medium))
+                                    .foregroundStyle(HumidorTheme.ash)
+                                    .monospacedDigit()
+                                    .contentTransition(.numericText())
+                                Text("RH")
+                                    .font(HumidorFont.body(.caption))
+                                    .foregroundStyle(HumidorTheme.muted)
+                            }
                         }
-                        VStack(alignment: .leading, spacing: 4) {
-                            Text(String(format: "%.0f°F", temp))
-                                .font(HumidorFont.display(.title, weight: .medium))
-                                .foregroundStyle(HumidorTheme.ash)
-                                .monospacedDigit()
-                                .contentTransition(.numericText())
-                            Text("Temp")
-                                .font(HumidorFont.body(.caption))
-                                .foregroundStyle(HumidorTheme.muted)
+                        if let temp = humidor.adjustedTempF {
+                            VStack(alignment: .leading, spacing: 4) {
+                                Text(String(format: "%.0f°F", temp))
+                                    .font(HumidorFont.display(.title, weight: .medium))
+                                    .foregroundStyle(HumidorTheme.ash)
+                                    .monospacedDigit()
+                                    .contentTransition(.numericText())
+                                Text("Temp")
+                                    .font(HumidorFont.body(.caption))
+                                    .foregroundStyle(HumidorTheme.muted)
+                            }
                         }
                     }
                     Spacer(minLength: 0)

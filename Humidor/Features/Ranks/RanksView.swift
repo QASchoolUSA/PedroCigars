@@ -24,10 +24,10 @@ struct RanksView: View {
                     VStack(alignment: .leading, spacing: HumidorTheme.sectionGap) {
                         if !isOptedIn {
                             VStack(alignment: .leading, spacing: 12) {
-                                Text("Ranks stay private")
+                                Text("Your rank stays private")
                                     .font(HumidorFont.display(.title3, weight: .medium))
                                     .foregroundStyle(HumidorTheme.ash)
-                                Text("Opt in under You to appear on the board. Value stays private until then.")
+                                Text("The board is visible to everyone. Join under You if you want your collection listed.")
                                     .font(HumidorFont.body(.subheadline))
                                     .foregroundStyle(HumidorTheme.mist)
                                 Button("Open You") {
@@ -37,50 +37,50 @@ struct RanksView: View {
                             }
                             .padding(HumidorTheme.cardPadding)
                             .background(HumidorCardBackground(radius: HumidorTheme.panelRadius, material: true))
-                        } else {
-                            VStack(alignment: .leading, spacing: HumidorTheme.groupGap) {
-                                HumidorSegmentedControl(
-                                    options: [(true, "Market value"), (false, "Stick count")],
-                                    selection: $sortByValue
-                                )
+                        }
 
-                                if isLoading && entries.isEmpty {
+                        VStack(alignment: .leading, spacing: HumidorTheme.groupGap) {
+                            HumidorSegmentedControl(
+                                options: [(true, "Market value"), (false, "Stick count")],
+                                selection: $sortByValue
+                            )
+
+                            if isLoading && entries.isEmpty {
+                                ProgressView()
+                                    .tint(HumidorTheme.brass)
+                                    .frame(maxWidth: .infinity)
+                                    .padding()
+                            } else if loadFailed && entries.isEmpty {
+                                EmptyStateView(
+                                    title: "Couldn’t load ranks",
+                                    message: "Pull to refresh, or try again in a moment.",
+                                    glyph: .empty,
+                                    actionTitle: "Retry"
+                                ) {
+                                    Task { await reload() }
+                                }
+                            } else if sortedEntries.isEmpty {
+                                EmptyStateView(
+                                    title: "No collectors yet",
+                                    message: "Be the first on the board — your collection is ready.",
+                                    glyph: .empty
+                                )
+                            } else {
+                                if isLoading {
                                     ProgressView()
                                         .tint(HumidorTheme.brass)
                                         .frame(maxWidth: .infinity)
-                                        .padding()
-                                } else if loadFailed && entries.isEmpty {
-                                    EmptyStateView(
-                                        title: "Couldn’t load ranks",
-                                        message: "Pull to refresh, or try again in a moment.",
-                                        glyph: .empty,
-                                        actionTitle: "Retry"
-                                    ) {
-                                        Task { await reload() }
-                                    }
-                                } else if sortedEntries.isEmpty {
-                                    EmptyStateView(
-                                        title: "No collectors yet",
-                                        message: "Be the first on the board — your collection is ready.",
-                                        glyph: .empty
-                                    )
-                                } else {
-                                    if isLoading {
-                                        ProgressView()
-                                            .tint(HumidorTheme.brass)
-                                            .frame(maxWidth: .infinity)
-                                    }
+                                }
 
-                                    if let podium = podiumEntries, !podium.isEmpty {
-                                        podiumStrip(podium)
-                                            .humidorStaggerAppear(index: 0, appear: appear, reduceMotion: reduceMotion)
-                                    }
+                                if let podium = podiumEntries, !podium.isEmpty {
+                                    podiumStrip(podium)
+                                        .humidorStaggerAppear(index: 0, appear: appear, reduceMotion: reduceMotion)
+                                }
 
-                                    VStack(spacing: HumidorTheme.rowGap) {
-                                        ForEach(Array(listEntries.enumerated()), id: \.element.id) { index, entry in
-                                            rankRow(entry)
-                                                .humidorStaggerAppear(index: index + 1, appear: appear, reduceMotion: reduceMotion)
-                                        }
+                                VStack(spacing: HumidorTheme.rowGap) {
+                                    ForEach(Array(listEntries.enumerated()), id: \.element.id) { index, entry in
+                                        rankRow(entry)
+                                            .humidorStaggerAppear(index: index + 1, appear: appear, reduceMotion: reduceMotion)
                                     }
                                 }
                             }
@@ -94,22 +94,14 @@ struct RanksView: View {
             .humidorPrincipalTitle("Ranks")
             .humidorNavigationChrome()
             .task {
-                if isOptedIn {
-                    await reload()
-                }
+                await reload()
                 withAnimation(HumidorMotion.appear(reduceMotion: reduceMotion)) { appear = true }
             }
             .refreshable {
-                if isOptedIn {
-                    await reload()
-                }
+                await reload()
             }
-            .onChange(of: isOptedIn) { _, optedIn in
-                if optedIn {
-                    Task { await reload() }
-                } else {
-                    entries = []
-                }
+            .onChange(of: isOptedIn) { _, _ in
+                Task { await reload() }
             }
         }
     }
@@ -238,11 +230,25 @@ struct RanksView: View {
         let sticks = appState.stickCount(humidors: humidors)
         let profile = auth.profile
         entries = await LeaderboardService.shared.fetchLeaderboard(
-            currentUserId: profile?.id,
-            currentUserValueCents: value,
-            currentUserStickCount: sticks,
+            currentUserId: isOptedIn ? profile?.id : nil,
+            currentUserValueCents: isOptedIn ? value : 0,
+            currentUserStickCount: isOptedIn ? sticks : 0,
             currentDisplayName: profile?.displayName ?? "You"
         )
+        if !isOptedIn {
+            entries.removeAll { $0.isCurrentUser }
+            entries = entries.enumerated().map { index, entry in
+                LeaderboardEntry(
+                    id: entry.id,
+                    rank: index + 1,
+                    displayName: entry.displayName,
+                    totalValueCents: entry.totalValueCents,
+                    stickCount: entry.stickCount,
+                    isCurrentUser: false,
+                    isAnonymous: entry.isAnonymous
+                )
+            }
+        }
 
         if let profile, profile.leaderboardOptIn {
             await LeaderboardService.shared.publishSnapshot(

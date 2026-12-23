@@ -24,6 +24,10 @@
 	<true/>
 	<key>NSBluetoothAlwaysUsageDescription</key>
 	<string>PedroCigars uses Bluetooth to read temperature and humidity from your Govee hygrometer when you are nearby.</string>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>bluetooth-central</string>
+	</array>
 	<key>NSCameraUsageDescription</key>
 	<string>PedroCigars uses the camera to scan cigar barcodes and photograph cigar bands for identification.</string>
 	<key>NSPhotoLibraryUsageDescription</key>

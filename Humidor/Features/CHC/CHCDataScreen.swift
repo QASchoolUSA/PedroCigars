@@ -25,6 +25,14 @@ struct CHCDataScreen: View {
                         .font(HumidorFont.display(23, weight: .regular))
                         .foregroundStyle(CHCTheme.text)
                     Text(CHCCopy.t(
+                        "Los cambios se guardan de forma permanente en el almacenamiento de este navegador mientras no se borre. No se sincronizan automáticamente entre iPhone y MacBook. Usa un archivo JSON para moverlos y conservar una copia.",
+                        "Changes persist in this browser’s storage until cleared. They do not automatically sync between iPhone and MacBook. Use a JSON file to transfer and back up your data.",
+                        english: english
+                    ))
+                    .font(HumidorFont.body(15))
+                    .foregroundStyle(CHCTheme.muted)
+                    .fixedSize(horizontal: false, vertical: true)
+                    Text(CHCCopy.t(
                         "Los cambios se guardan en este iPhone. Usa un archivo JSON para moverlos y conservar una copia. El maridaje todavía vive en la app; el traslado a una base de datos queda para más adelante.",
                         "Changes stay on this iPhone. Use a JSON file to move them and keep a copy. Pairing data still lives in the app; a database move comes later.",
                         english: english
@@ -107,7 +115,7 @@ struct CHCDataScreen: View {
             }
         }
         .alert(
-            CHCCopy.t("Importar reemplazará los datos actuales. ¿Continuar?", "Import replaces current data. Continue?", english: english),
+            CHCCopy.t("Importar reemplazará los datos actuales del navegador. ¿Continuar?", "Import replaces current browser data. Continue?", english: english),
             isPresented: $confirmImport
         ) {
             Button(CHCCopy.t("Importar", "Import", english: english)) {

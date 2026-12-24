@@ -74,6 +74,9 @@ final class HumidorCoreTests: XCTestCase {
         XCTAssertEqual(records.filter { $0.status == "book" }.count, 17)
         XCTAssertEqual(records.filter { $0.status == "planned" }.count, 172)
         XCTAssertTrue(records.contains { $0.season == "Primavera" && ($0.source?.isEmpty == false) })
+        XCTAssertEqual(records.filter { $0.rating == "Indiscutible / Undisputed" }.count, 17)
+        XCTAssertEqual(records.filter { ($0.noteEN?.isEmpty == false) }.count, 21)
+        XCTAssertEqual(records.filter { ($0.abv?.isEmpty == false) }.count, 17)
     }
 
     @MainActor

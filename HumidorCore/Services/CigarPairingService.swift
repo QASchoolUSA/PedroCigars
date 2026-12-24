@@ -87,6 +87,7 @@ public struct CHCArchiveRecord: Identifiable, Hashable, Sendable {
     public var scale: Double?
     public var note: String
     public var noteEN: String?
+    public var rating: String?
     public var abv: String?
     public var source: String?
 }
@@ -216,6 +217,7 @@ public final class CigarPairingService: @unchecked Sendable {
                 scale: record.scale,
                 note: record.note,
                 noteEN: record.noteEN,
+                rating: record.rating,
                 abv: record.abv,
                 source: record.source
             )

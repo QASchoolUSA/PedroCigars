@@ -9,6 +9,7 @@ struct CHCInventoryScreen: View {
     @State private var filter = "all"
     @State private var editing: CHCNotebookItem?
     @State private var creating = false
+    @State private var savedToast = false
 
     private var english: Bool { store.isEnglish }
     private var cigars: Bool { kind == .cigars }
@@ -79,13 +80,39 @@ struct CHCInventoryScreen: View {
             }
         }
         .sheet(isPresented: $creating) {
-            CHCItemEditor(store: store, kind: kind, item: nil) {
+            CHCItemEditor(store: store, kind: kind, item: nil, onSaved: {
+                savedToast = true
+            }) {
                 creating = false
             }
         }
         .sheet(item: $editing) { item in
-            CHCItemEditor(store: store, kind: kind, item: item) {
+            CHCItemEditor(store: store, kind: kind, item: item, onSaved: {
+                savedToast = true
+            }) {
                 editing = nil
+            }
+        }
+        .overlay(alignment: .bottom) {
+            if savedToast {
+                Text(CHCCopy.t("Referencia guardada", "Reference saved", english: english))
+                    .font(HumidorFont.body(14, weight: .medium))
+                    .foregroundStyle(CHCTheme.text)
+                    .padding(.horizontal, 16)
+                    .padding(.vertical, 12)
+                    .background(CHCTheme.navActive)
+                    .overlay(
+                        RoundedRectangle(cornerRadius: 8, style: .continuous)
+                            .stroke(CHCTheme.gold, lineWidth: 1)
+                    )
+                    .clipShape(RoundedRectangle(cornerRadius: 8, style: .continuous))
+                    .padding(.bottom, 12)
+                    .onAppear {
+                        Task {
+                            try? await Task.sleep(nanoseconds: 2_000_000_000)
+                            savedToast = false
+                        }
+                    }
             }
         }
     }
@@ -149,6 +176,7 @@ struct CHCItemEditor: View {
     @ObservedObject var store: CHCNotebookStore
     let kind: CHCInventoryKind
     let item: CHCNotebookItem?
+    var onSaved: () -> Void = {}
     var onClose: () -> Void
 
     @State private var name = ""
@@ -245,7 +273,7 @@ struct CHCItemEditor: View {
                 }
                 Button(CHCCopy.t("Cancelar", "Cancel", english: english), role: .cancel) {}
             } message: {
-                Text(CHCCopy.t("El diario conservará el nombre.", "Journal names will be retained.", english: english))
+                Text(CHCCopy.t("¿Eliminar esta referencia? El diario conservará el nombre.", "Delete this entry? Journal names will be retained.", english: english))
             }
         }
         .onAppear(perform: load)
@@ -283,6 +311,7 @@ struct CHCItemEditor: View {
             abv: kind == .drinks ? abv : nil
         )
         store.upsert(next, kind: kind)
+        onSaved()
         onClose()
     }
 

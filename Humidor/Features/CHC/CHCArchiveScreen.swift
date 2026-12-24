@@ -17,7 +17,7 @@ struct CHCArchiveScreen: View {
         return records.filter { record in
             let originOK = origin == "all" || record.status == origin
             let seasonOK = season == "all" || record.season == season
-            let haystack = [record.cigar, record.drink, record.note, record.noteEN ?? "", record.source ?? "", record.week ?? ""]
+            let haystack = [record.cigar, record.drink, record.note, record.noteEN ?? "", record.rating ?? "", record.source ?? "", record.week ?? "", record.season ?? "", record.format ?? "", record.abv ?? ""]
                 .joined(separator: " ")
                 .lowercased()
             return originOK && seasonOK && (needle.isEmpty || haystack.contains(needle))
@@ -111,7 +111,7 @@ struct CHCArchiveScreen: View {
                     Text(note + (english && (record.noteEN == nil || record.noteEN?.isEmpty == true) ? " (ES original)" : ""))
                         .font(HumidorFont.body(15))
                         .foregroundStyle(CHCTheme.muted)
-                    Text([record.source, record.week, record.format, record.abv].compactMap { $0 }.filter { !$0.isEmpty }.joined(separator: " · "))
+                    Text(archiveDetail(record))
                         .font(HumidorFont.body(13))
                         .foregroundStyle(CHCTheme.muted)
                     CHCButton(title: CHCCopy.t("Registrar mi experiencia", "Log my tasting", english: english)) {
@@ -134,6 +134,19 @@ struct CHCArchiveScreen: View {
             Rectangle().fill(CHCTheme.line).frame(height: 1)
         }
         .padding(.vertical, 12)
+    }
+
+    private func archiveDetail(_ record: CHCArchiveRecord) -> String {
+        var parts: [String] = []
+        if let source = record.source, !source.isEmpty { parts.append(source) }
+        if let season = record.season, !season.isEmpty, record.week?.contains(season) != true {
+            parts.append(season)
+        }
+        if let week = record.week, !week.isEmpty { parts.append(week) }
+        if let format = record.format, !format.isEmpty { parts.append(format) }
+        if let abv = record.abv, !abv.isEmpty { parts.append(abv) }
+        if let rating = record.rating, !rating.isEmpty { parts.append(rating) }
+        return parts.joined(separator: " · ")
     }
 
     private func formatScale(_ value: Double) -> String {

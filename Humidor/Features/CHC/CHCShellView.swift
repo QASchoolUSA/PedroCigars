@@ -18,6 +18,14 @@ struct CHCShellView: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 16) {
                     pageContent
+                    Text("\(CHCCopy.t("Mi colección personal", "My personal collection", english: english)) / \(page.label(english: english))")
+                        .font(HumidorFont.body(12))
+                        .foregroundStyle(CHCTheme.muted)
+                        .frame(maxWidth: .infinity)
+                    Text(CHCCopy.t("Cuaderno personal privado", "Private personal notebook", english: english))
+                        .font(HumidorFont.body(12))
+                        .foregroundStyle(CHCTheme.muted)
+                        .frame(maxWidth: .infinity)
                     Text("© CHC Cigarros Humos & Cenizas · Since 1991 · All rights reserved. \(CHCCopy.t("Solo adultos.", "Adults only.", english: english))")
                         .font(HumidorFont.body(12))
                         .foregroundStyle(CHCTheme.muted)

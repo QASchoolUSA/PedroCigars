@@ -75,6 +75,22 @@ public struct CHCArchivePairing: Identifiable, Hashable, Sendable {
     public var sourceLabel: String
 }
 
+public struct CHCArchiveRecord: Identifiable, Hashable, Sendable {
+    public var id: String
+    public var cigar: String
+    public var drink: String
+    public var format: String?
+    public var season: String?
+    public var week: String?
+    public var status: String
+    public var score: Double?
+    public var scale: Double?
+    public var note: String
+    public var noteEN: String?
+    public var abv: String?
+    public var source: String?
+}
+
 public struct DrinkCigarMatch: Identifiable, Hashable, Sendable {
     public var id: String
     public var cigar: String
@@ -183,6 +199,27 @@ public final class CigarPairingService: @unchecked Sendable {
 
     public var archivePairings: [CHCArchivePairing] {
         records.map(archivePairing(from:))
+    }
+
+    /// Original CHC rows, including the Spanish season, week, source, and untranslated note.
+    public var archiveRecords: [CHCArchiveRecord] {
+        records.enumerated().map { index, record in
+            CHCArchiveRecord(
+                id: "record-\(index)",
+                cigar: record.cigar,
+                drink: record.drink,
+                format: record.format,
+                season: record.season,
+                week: record.week,
+                status: record.status,
+                score: record.score,
+                scale: record.scale,
+                note: record.note,
+                noteEN: record.noteEN,
+                abv: record.abv,
+                source: record.source
+            )
+        }
     }
 
     public var bookPairings: [CHCArchivePairing] {

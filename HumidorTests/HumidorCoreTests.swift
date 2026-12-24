@@ -68,6 +68,41 @@ final class HumidorCoreTests: XCTestCase {
         XCTAssertTrue(service.bookPairings.contains { $0.cigar.localizedCaseInsensitiveContains("Opus") && $0.drink.localizedCaseInsensitiveContains("Remy") })
     }
 
+    func testCHCArchiveKeepsOriginalSeasonAndSource() {
+        let records = CigarPairingService.shared.archiveRecords
+        XCTAssertEqual(records.count, 189)
+        XCTAssertEqual(records.filter { $0.status == "book" }.count, 17)
+        XCTAssertEqual(records.filter { $0.status == "planned" }.count, 172)
+        XCTAssertTrue(records.contains { $0.season == "Primavera" && ($0.source?.isEmpty == false) })
+    }
+
+    @MainActor
+    func testCHCNotebookSeedsStayInTheAppAndScorePairings() throws {
+        let directory = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString, isDirectory: true)
+        let store = CHCNotebookStore(directory: directory)
+        XCTAssertEqual(store.notebook.cigars.count, 45)
+        XCTAssertEqual(store.notebook.drinks.count, 53)
+        XCTAssertTrue(store.notebook.drinks.contains { $0.name.localizedCaseInsensitiveContains("Rémy") && $0.category == "Cognac" })
+        let cigar = try XCTUnwrap(store.notebook.cigars.first { $0.name == "Cohiba Behike 56" })
+        let drink = try XCTUnwrap(store.notebook.drinks.first { $0.isScorable })
+        let estimate = try XCTUnwrap(CHCPairingEngine.estimate(cigar, drink))
+        XCTAssertEqual(estimate.ratings.count, 4)
+        XCTAssertGreaterThan(estimate.score, 1)
+        XCTAssertLessThanOrEqual(estimate.score, 10)
+        XCTAssertEqual(CHCPairingEngine.weightedScore([8, 8, 8, 8]), 8, accuracy: 0.001)
+
+        store.setLanguage("es")
+        let reloaded = CHCNotebookStore(directory: directory)
+        XCTAssertEqual(reloaded.notebook.lang, "es")
+        XCTAssertEqual(reloaded.notebook.cigars.count, 45)
+
+        let exported = try store.exportData()
+        let other = CHCNotebookStore(directory: FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString, isDirectory: true))
+        try other.importData(exported)
+        XCTAssertEqual(other.notebook.drinks.count, 53)
+        XCTAssertThrowsError(try other.importData(Data("{}".utf8)))
+    }
+
     func testRemyMartinSuggestsOpusOrPadron() {
         let matches = CigarPairingService.shared.cigars(forDrink: "Rémy Martin XO", limit: 8)
         XCTAssertFalse(matches.isEmpty)

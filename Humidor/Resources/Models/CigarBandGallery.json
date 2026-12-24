@@ -2,7 +2,7 @@
   "version": 1,
   "modelName": "CigarBandEmbedding",
   "embeddingDim": 0,
-  "note": "Class labels from Create ML map to these catalog IDs. Fill embeddings after an embedding-model export; classifier path uses labels.",
+  "note": "Class labels from Create ML map to these catalog IDs. CHC names without band photos are listed with imageCount 0 until a retrain. Fill embeddings after an embedding-model export; classifier path uses labels.",
   "entries": [
     {
       "cigarId": "4db4a9d9-ae4c-370c-9e96-825c7c380b2f",
@@ -88,7 +88,7 @@
       "cigarId": "e76ae114-1536-356d-b72b-46f4395e9bfd",
       "brand": "Montecristo",
       "line": "No. 2",
-      "vitola": "Pir\u00e1mide",
+      "vitola": "Pirámide",
       "imageCount": 25,
       "embeddings": []
     },
@@ -543,7 +543,7 @@
     {
       "cigarId": "754d8f8e-7fee-340c-9b1e-f2d9f7195fd1",
       "brand": "Dunbarton Tobacco & Trust",
-      "line": "Sobremesa Br\u00fbl\u00e9e",
+      "line": "Sobremesa Brûlée",
       "vitola": "Blue",
       "imageCount": 10,
       "embeddings": []
@@ -727,7 +727,7 @@
     {
       "cigarId": "87caff17-35f9-3484-82bf-40d26051b594",
       "brand": "Joya de Nicaragua",
-      "line": "Anta\u00f1o 1970",
+      "line": "Antaño 1970",
       "vitola": "Gran Consul",
       "imageCount": 10,
       "embeddings": []
@@ -736,7 +736,7 @@
       "cigarId": "5fd6e692-2005-3a28-8c24-9c1fdbe10ad6",
       "brand": "Joya de Nicaragua",
       "line": "Cuatro Cinco",
-      "vitola": "Edici\u00f3n Suprema",
+      "vitola": "Edición Suprema",
       "imageCount": 10,
       "embeddings": []
     },
@@ -775,7 +775,7 @@
     {
       "cigarId": "991a2752-b340-31be-8707-4cd460d73f4b",
       "brand": "Arturo Fuente",
-      "line": "A\u00f1ejo",
+      "line": "Añejo",
       "vitola": "No. 48",
       "imageCount": 12,
       "embeddings": []
@@ -1151,7 +1151,7 @@
     {
       "cigarId": "effb01d0-5dc4-3eaa-b967-2c3e4b879c46",
       "brand": "Liga Privada",
-      "line": "\u00danico Serie",
+      "line": "Único Serie",
       "vitola": "Dirty Rat",
       "imageCount": 10,
       "embeddings": []
@@ -1168,7 +1168,7 @@
       "cigarId": "8daede5d-2cdc-3b37-8dce-baad119a7045",
       "brand": "Partagas",
       "line": "Serie P No. 2",
-      "vitola": "Pir\u00e1mide",
+      "vitola": "Pirámide",
       "imageCount": 10,
       "embeddings": []
     },
@@ -1266,6 +1266,1478 @@
       "line": "Sixto I",
       "vitola": "Hexagono",
       "imageCount": 10,
+      "embeddings": []
+    },
+    {
+      "cigarId": "0d859ec0-2377-3145-9805-d11708d90563",
+      "brand": "Aging Room",
+      "line": "Quattro Nicaragua",
+      "vitola": "Belicoso",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "0d342486-360b-365b-89a6-134751d1fe66",
+      "brand": "Aging Room",
+      "line": "Quattro Nicaragua",
+      "vitola": "Gran Toro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "586d29dc-fcad-3dec-93ab-88d7bd7285ff",
+      "brand": "Aging Room",
+      "line": "Quattro Nicaragua",
+      "vitola": "Robusto",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "3c17f036-fb0a-3930-9341-5814fb561bba",
+      "brand": "Aging Room",
+      "line": "Quattro Nicaragua",
+      "vitola": "Toro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "46a9dbee-24e1-344a-b669-71c75c499f3d",
+      "brand": "AJ Fernandez",
+      "line": "Belicoso",
+      "vitola": "Belicoso",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "3cf23d7e-0006-33c8-be55-464fe13b3327",
+      "brand": "AJ Fernandez",
+      "line": "Robusto",
+      "vitola": "Robusto",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "cc8821b2-99d1-38bd-8e82-70d38e3548f1",
+      "brand": "AJ Fernandez",
+      "line": "Toro",
+      "vitola": "Toro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "fec1f90d-6dd6-345c-bbd0-6f71094059bf",
+      "brand": "AJ Fernandez",
+      "line": "Toro Gordo",
+      "vitola": "Toro Gordo",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "ef8306ff-4314-3062-ba07-747f470e27d3",
+      "brand": "Alfonso",
+      "line": "Clásico",
+      "vitola": "Corona Gorda",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "7d68b5a0-1a9b-3cf9-9e1a-292a1c2af4ba",
+      "brand": "Alfonso",
+      "line": "Clásico",
+      "vitola": "Robusto",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "f5260c54-34ce-3369-a508-e3ed45c79f48",
+      "brand": "Alfonso",
+      "line": "Clásico",
+      "vitola": "Toro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "79821f0f-3634-3b38-8ec9-4d8a4c63c740",
+      "brand": "Alfonso",
+      "line": "Gran Selección",
+      "vitola": "Double Robusto",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "c99b3c31-95c0-364d-ae6d-dd322befa426",
+      "brand": "Alfonso",
+      "line": "Gran Selección",
+      "vitola": "Toro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "d257946b-8d6c-386e-8147-99d3b3c3fdc0",
+      "brand": "Arturo Fuente",
+      "line": "Don Carlos 80 Aniversario",
+      "vitola": "Don Carlos 80 Aniversario",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "f3353471-abc6-3355-a972-93fa9af5856e",
+      "brand": "Arturo Fuente",
+      "line": "Hemingway",
+      "vitola": "Corona Gorda",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "67f37294-e33b-3c99-bff8-58f8fa77147a",
+      "brand": "Arturo Fuente",
+      "line": "Hemingway",
+      "vitola": "Robusto",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "1d2f37ac-c000-3978-b961-135a22a6de84",
+      "brand": "Arturo Fuente",
+      "line": "Hemingway",
+      "vitola": "Toro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "fa6a198a-b7b9-351f-901e-3156fe1a39c0",
+      "brand": "Arturo Fuente",
+      "line": "OpusX",
+      "vitola": "Double Robusto",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "41d9bde1-3ec7-335e-bba2-89271666fe41",
+      "brand": "Arturo Fuente",
+      "line": "OpusX",
+      "vitola": "Toro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "c701f18c-4c5c-3e8a-b5d2-593eb177cd68",
+      "brand": "Arturo Fuente",
+      "line": "Rosado Sungrown",
+      "vitola": "Corona Gorda",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "5153d828-cc5c-3156-bedf-0050d775a0c2",
+      "brand": "Arturo Fuente",
+      "line": "Rosado Sungrown",
+      "vitola": "Robusto",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "20f0bcfe-1655-39b2-982f-92a977a61f3f",
+      "brand": "Arturo Fuente",
+      "line": "Rosado Sungrown",
+      "vitola": "Toro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "5b60c791-39a4-3257-96f2-ab65d74e1fc2",
+      "brand": "Atabey",
+      "line": "Corona Gorda",
+      "vitola": "Corona Gorda",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "4e512715-c88e-3482-a549-7506b7dfd30d",
+      "brand": "Atabey",
+      "line": "Delirios Black",
+      "vitola": "Delirios Black",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "18e0a156-2aee-3946-b308-9c1d588ea311",
+      "brand": "Atabey",
+      "line": "Robusto",
+      "vitola": "Robusto",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "104bb45c-adb5-36dc-b6ce-0b1b4aba081d",
+      "brand": "Atabey",
+      "line": "Toro",
+      "vitola": "Toro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "f33f5d32-8c39-3f2b-92f7-66a9ddffaa22",
+      "brand": "Avo",
+      "line": "Classic",
+      "vitola": "Corona Gorda",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "a91b1fec-a3e2-347b-a76c-5fd5d50b890c",
+      "brand": "Avo",
+      "line": "Classic",
+      "vitola": "Robusto",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "46421b91-cd41-3692-93d4-8f295a7924e9",
+      "brand": "Avo",
+      "line": "Classic",
+      "vitola": "Toro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "63866f49-336d-3cf3-93c0-1a3f10d8cc8a",
+      "brand": "Avo",
+      "line": "Syncro",
+      "vitola": "Toro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "2a62c7c6-dc3b-311a-9208-a5ebc1accddc",
+      "brand": "Avo",
+      "line": "XO",
+      "vitola": "Belicoso",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "7a146bda-03e2-3639-baf0-2eed30b4fdff",
+      "brand": "Avo",
+      "line": "XO",
+      "vitola": "Gran Toro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "c375ddef-584c-3b49-a6c2-0afc01561244",
+      "brand": "Avo",
+      "line": "XO",
+      "vitola": "Robusto",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "9423f899-a76c-3919-8f8d-715629634c48",
+      "brand": "Avo",
+      "line": "XO",
+      "vitola": "Toro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "4d39f80e-7b61-31d4-80b2-20baa6b82f00",
+      "brand": "Bandolero",
+      "line": "Corona Gorda",
+      "vitola": "Corona Gorda",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "b1cec729-6493-300a-848c-62686b39db9e",
+      "brand": "Bandolero",
+      "line": "Robusto",
+      "vitola": "Robusto",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "0e7bfb97-103a-3c64-91d1-61cc43a25882",
+      "brand": "Bandolero",
+      "line": "Toro",
+      "vitola": "Toro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "7e1cbb9d-ff4c-390b-aa7f-c842eec98615",
+      "brand": "Bolivar",
+      "line": "Libertador",
+      "vitola": "Libertador",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "c552d2a5-c289-3d6d-ba15-3014b58dbb1c",
+      "brand": "Byron",
+      "line": "1850",
+      "vitola": "Corona Gorda",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "f6580c2b-5baa-3230-a453-bf3e02571e83",
+      "brand": "Byron",
+      "line": "1850",
+      "vitola": "Robusto",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "0ee0b875-ce04-3bef-a677-aa788139e29e",
+      "brand": "Byron",
+      "line": "1850",
+      "vitola": "Toro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "19a2aaf8-49b4-3e1b-a502-3dde3de4fbaa",
+      "brand": "Byron",
+      "line": "Gran Selección",
+      "vitola": "Double Robusto",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "665d39b7-f2a4-379e-a9e3-b196a59272f0",
+      "brand": "Byron",
+      "line": "Gran Selección",
+      "vitola": "Toro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "5ae48461-d5af-3ae6-8b89-c4902c8c2f68",
+      "brand": "Byron",
+      "line": "Oscuro 25 Anniversary",
+      "vitola": "Corona",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "ecaf84c9-6650-38ca-b1f2-1c96b96b359d",
+      "brand": "Camacho",
+      "line": "Connecticut",
+      "vitola": "Belicoso",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "e93a6717-e6cf-38af-9fe9-803dff918d2e",
+      "brand": "Camacho",
+      "line": "Connecticut",
+      "vitola": "Gran Toro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "891c1a7c-3ef3-32e7-8e1e-2b5306cfc8c1",
+      "brand": "Camacho",
+      "line": "Connecticut",
+      "vitola": "Robusto",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "fe782e1d-7505-383b-97ff-b72118e8aa1c",
+      "brand": "Camacho",
+      "line": "Connecticut",
+      "vitola": "Toro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "133bef20-f320-3a6b-a2d1-7541753b9ece",
+      "brand": "Cohiba",
+      "line": "Behike",
+      "vitola": "BHK 56",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "0bf63e2d-e104-3e0c-99c9-909c330d70bf",
+      "brand": "Cohiba",
+      "line": "Majestuoso",
+      "vitola": "Majestuoso",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "a9f817d8-db2d-3c32-a8e0-d35dddbb1b35",
+      "brand": "Cohiba",
+      "line": "Non-Cuban",
+      "vitola": "Non-Cuban",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "c34edc6a-4a4d-3d93-a64b-96381e96531f",
+      "brand": "Cohiba",
+      "line": "Royale",
+      "vitola": "Belicoso",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "04f48822-3e43-3281-acaf-addeb34824cb",
+      "brand": "Cohiba",
+      "line": "Royale",
+      "vitola": "Robusto",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "29208f17-7c75-346c-805f-610ab1e17764",
+      "brand": "Cohiba",
+      "line": "Royale",
+      "vitola": "Toro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "e14418e8-4fa6-3d16-a2b6-eb731fc74cca",
+      "brand": "Cohiba",
+      "line": "Royale",
+      "vitola": "Toro Gordo",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "78a9f42a-d49c-30f7-9f61-f1eb47698fe4",
+      "brand": "Cohiba",
+      "line": "Sublimes",
+      "vitola": "Sublimes",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "6838076d-527d-3ae1-ad8c-d045137eafd6",
+      "brand": "Davidoff",
+      "line": "Aniversario",
+      "vitola": "Corona Gorda",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "5f196afa-23f4-3e76-bdd0-4c89edc348ce",
+      "brand": "Davidoff",
+      "line": "Aniversario",
+      "vitola": "Robusto",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "956065e8-070e-3d02-b0f6-8d47e7d346a2",
+      "brand": "Davidoff",
+      "line": "Aniversario",
+      "vitola": "Toro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "bb7d9a80-cff4-3962-8d7d-4858451676e6",
+      "brand": "Davidoff",
+      "line": "Escurio",
+      "vitola": "Belicoso",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "4e38bb6c-e585-3bda-961f-c5087d2a0eb2",
+      "brand": "Davidoff",
+      "line": "Escurio",
+      "vitola": "Gran Toro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "377097a3-328e-35ad-8d5f-9a546a28ea33",
+      "brand": "Davidoff",
+      "line": "Escurio",
+      "vitola": "Toro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "17732cd5-2018-364a-a325-64c1b3f3a05b",
+      "brand": "Davidoff",
+      "line": "Signature",
+      "vitola": "Corona Gorda",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "fb08a2d6-58fc-347b-a86c-f4387fa73cfa",
+      "brand": "Davidoff",
+      "line": "Signature",
+      "vitola": "Robusto",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "7cd8232e-72fa-3ffd-b0fb-141b6cbf008b",
+      "brand": "Davidoff",
+      "line": "Signature",
+      "vitola": "Toro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "68bb9714-4d66-30a4-9d84-6f2308346235",
+      "brand": "Davidoff",
+      "line": "Yamasa",
+      "vitola": "Belicoso",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "118d0f89-4c07-3d61-8acd-2c90add6f047",
+      "brand": "Davidoff",
+      "line": "Yamasa",
+      "vitola": "Gran Toro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "7925e827-f643-3d16-bbc4-87539060a45f",
+      "brand": "Davidoff",
+      "line": "Yamasa",
+      "vitola": "Toro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "634a4759-7c6e-3865-aab4-8cb0c5b3ab48",
+      "brand": "Dunbarton Tobacco & Trust",
+      "line": "Sobremesa",
+      "vitola": "Belicoso",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "fa1ad1ed-625a-3ed3-8e60-26872a947164",
+      "brand": "Dunbarton Tobacco & Trust",
+      "line": "Sobremesa",
+      "vitola": "Robusto",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "5844dad0-a24d-355b-ad9b-d52bb8f01956",
+      "brand": "Dunbarton Tobacco & Trust",
+      "line": "Sobremesa",
+      "vitola": "Toro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "6d4b86dd-3270-39bb-aa91-d9f96d426280",
+      "brand": "Dunbarton Tobacco & Trust",
+      "line": "Sobremesa",
+      "vitola": "Toro Gordo",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "eb841930-3fd3-338f-96b8-42a6ea75af99",
+      "brand": "E.P. Carrillo",
+      "line": "Pledge",
+      "vitola": "Belicoso",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "0a79ac24-1ed1-3dac-938c-4d7bb43879dd",
+      "brand": "E.P. Carrillo",
+      "line": "Pledge",
+      "vitola": "Robusto",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "5265149f-2d67-38ea-850f-9069ac835e34",
+      "brand": "E.P. Carrillo",
+      "line": "Pledge",
+      "vitola": "Toro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "73f01711-db11-31a0-8cce-8489d1a957dc",
+      "brand": "E.P. Carrillo",
+      "line": "Pledge",
+      "vitola": "Toro Gordo",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "70c440f9-5ee8-3d3d-aedc-4730ee040768",
+      "brand": "El Septimo",
+      "line": "Short Dream Topaz",
+      "vitola": "Short Dream Topaz",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "ee2794de-4d77-3d39-b010-eb6ca7067f89",
+      "brand": "Eladio Díaz",
+      "line": "Before & After",
+      "vitola": "Belicoso",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "b4bf8258-ebf2-3971-b015-dd9b9709a5d9",
+      "brand": "Eladio Díaz",
+      "line": "Before & After",
+      "vitola": "Robusto",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "f52a2201-5671-363c-9874-578ea4248e04",
+      "brand": "Eladio Díaz",
+      "line": "Before & After",
+      "vitola": "Toro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "18996d1b-bd1b-343e-aaa1-dd008d7a9c35",
+      "brand": "Eladio Díaz",
+      "line": "Before & After",
+      "vitola": "Toro Gordo",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "5cb41082-7c7b-3c43-b9c7-4456b56951d6",
+      "brand": "Eladio Díaz",
+      "line": "LXXI",
+      "vitola": "LXXI",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "b959a1e1-85e4-3c87-ad24-bfb5f04da9a1",
+      "brand": "Eladio Díaz",
+      "line": "LXXII",
+      "vitola": "LXXII",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "ff3ea42c-6a1f-38c4-859e-58ba8beb9018",
+      "brand": "Eladio Díaz",
+      "line": "LXXIII",
+      "vitola": "LXXIII",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "0dcb569b-f169-3505-a7a0-bbc58c71bada",
+      "brand": "Ferio Tego",
+      "line": "Timeless",
+      "vitola": "Corona Gorda",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "7cdae48b-95d1-33d9-a8d8-513724b900e5",
+      "brand": "Ferio Tego",
+      "line": "Timeless",
+      "vitola": "Robusto",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "05eb576d-c250-3a60-be96-6d96be510058",
+      "brand": "Ferio Tego",
+      "line": "Timeless",
+      "vitola": "Toro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "0e0bbe97-3ece-38d5-b087-615585a87953",
+      "brand": "Foundation",
+      "line": "Olmec",
+      "vitola": "Belicoso",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "64fa2c80-6912-3bd6-b67d-09b2456c93ae",
+      "brand": "Foundation",
+      "line": "Olmec",
+      "vitola": "Robusto",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "bbcc5602-b0ba-3276-9db0-eaeb7d22c3c7",
+      "brand": "Foundation",
+      "line": "Olmec",
+      "vitola": "Toro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "35c8242a-c890-3bae-9158-1b1d65c84a57",
+      "brand": "Foundation",
+      "line": "Olmec",
+      "vitola": "Toro Gordo",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "26d662b5-2492-3372-ac6a-7e5e39e68db7",
+      "brand": "Fratello",
+      "line": "Oro",
+      "vitola": "Belicoso",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "2c9195fe-2bf1-32d6-acd0-daf373176045",
+      "brand": "Fratello",
+      "line": "Oro",
+      "vitola": "Gran Toro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "bd768bd8-14f7-36fd-aaee-1a764ed6c35d",
+      "brand": "Fratello",
+      "line": "Oro",
+      "vitola": "Robusto",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "d1e41fe2-c361-38c1-b6cd-94dca7c46e40",
+      "brand": "Fratello",
+      "line": "Oro",
+      "vitola": "Toro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "23a279c1-8822-350a-a075-e1e1e3ae2362",
+      "brand": "God of Fire",
+      "line": "Carlito",
+      "vitola": "Double Robusto",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "6e156345-b14c-3aaf-a398-8c6a53268cfe",
+      "brand": "God of Fire",
+      "line": "Carlito",
+      "vitola": "Toro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "5a348014-4302-33b1-a4f2-34f81f84b62c",
+      "brand": "H. Upmann",
+      "line": "Magnum 56",
+      "vitola": "Magnum 56",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "75cf1a86-4f0d-3b6e-ba36-1bb243da1d77",
+      "brand": "Hoyo de Monterrey",
+      "line": "Epicure de Luxe",
+      "vitola": "Epicure de Luxe",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "be27f8a6-2108-3b1b-9d5f-33ee98fc87f3",
+      "brand": "JC Newman",
+      "line": "Belicoso",
+      "vitola": "Belicoso",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "62227934-4379-3bc7-bdc3-95497b2c6469",
+      "brand": "JC Newman",
+      "line": "Gran Toro",
+      "vitola": "Gran Toro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "082acc5f-b193-3013-87d8-c826db4a75b7",
+      "brand": "JC Newman",
+      "line": "Robusto",
+      "vitola": "Robusto",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "03e2eac8-57e6-3b63-9fb5-2dafde82129f",
+      "brand": "JC Newman",
+      "line": "Toro",
+      "vitola": "Toro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "f85b2c4d-cf09-3d92-8df4-109ced252603",
+      "brand": "Kelner",
+      "line": "80 Aniversario",
+      "vitola": "80 Aniversario",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "ec5037e7-1ef8-3f82-8571-64176a063d5e",
+      "brand": "La Aurora",
+      "line": "107",
+      "vitola": "107",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "ccabe30a-6024-3b94-bb45-37f96cdac752",
+      "brand": "La Aurora",
+      "line": "107",
+      "vitola": "Toro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "791e9fbe-3770-36d5-8153-6e8ac5d40303",
+      "brand": "La Aurora",
+      "line": "1903 Cameroon",
+      "vitola": "Corona Gorda",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "cea672be-dc4e-30d8-a6e4-b0ee891ecbf0",
+      "brand": "La Aurora",
+      "line": "1903 Cameroon",
+      "vitola": "Robusto",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "dadea006-e81a-37fe-ac4d-0a86fe9fd882",
+      "brand": "La Aurora",
+      "line": "1903 Cameroon",
+      "vitola": "Toro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "00186fe7-a838-37e0-bfa7-9f7a6cff5683",
+      "brand": "La Aurora",
+      "line": "Preferidos",
+      "vitola": "Belicoso",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "46a4633d-dad1-3055-9bb0-9267a00ba846",
+      "brand": "La Aurora",
+      "line": "Preferidos",
+      "vitola": "Gran Toro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "60a338d0-1c47-33a1-832e-2f309086ff79",
+      "brand": "La Aurora",
+      "line": "Preferidos",
+      "vitola": "Robusto",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "fb440f75-f722-3494-84b3-a98319377ec8",
+      "brand": "La Aurora",
+      "line": "Preferidos",
+      "vitola": "Toro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "8f85d0ce-6017-304a-ab22-74c6df391fcb",
+      "brand": "León Jimenes",
+      "line": "Connecticut No. 25",
+      "vitola": "Connecticut No. 25",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "8f9a34b8-dbee-3393-a541-ea2c27bfb987",
+      "brand": "León Jimenes",
+      "line": "Connecticut No. 25",
+      "vitola": "Corona Gorda",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "1bdda9ce-beb3-3514-b9d6-990dc19a7f8b",
+      "brand": "León Jimenes",
+      "line": "Connecticut No. 25",
+      "vitola": "Robusto",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "cb3f1a47-2885-3b57-ae1c-56e3e279635b",
+      "brand": "León Jimenes",
+      "line": "Connecticut No. 25",
+      "vitola": "Toro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "9e85db00-988f-3c01-8eeb-a3064dc05daa",
+      "brand": "La Flor Dominicana",
+      "line": "Andalusian Bull",
+      "vitola": "Andalusian Bull",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "e94925ec-f45d-3463-aecd-0f71d2c03fa7",
+      "brand": "Liga Privada",
+      "line": "No. 9",
+      "vitola": "Belicoso",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "1fb3c42a-b7f3-3e6c-a260-830a30c77b5b",
+      "brand": "Liga Privada",
+      "line": "No. 9",
+      "vitola": "Toro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "4e36f53c-6932-33e5-a70f-64db843b8835",
+      "brand": "Liga Privada",
+      "line": "No. 9",
+      "vitola": "Toro Gordo",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "0018cb2e-0d4f-34d3-a125-1c79d2c4e2a7",
+      "brand": "Liga Privada",
+      "line": "T52",
+      "vitola": "Robusto",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "ae60fddb-38a9-3a82-bdda-85b75cf3c3a3",
+      "brand": "Liga Privada",
+      "line": "T52",
+      "vitola": "Toro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "47c0ffaa-3745-399a-ad7b-978b5135fed9",
+      "brand": "Liga Privada",
+      "line": "T52",
+      "vitola": "Toro Gordo",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "31da9c15-6bd6-3e62-972c-4e118efe22ab",
+      "brand": "Montecristo",
+      "line": "C",
+      "vitola": "C",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "276fb8bf-4114-3fb0-9a1c-4a24fe2cae85",
+      "brand": "Montecristo",
+      "line": "Corona Gorda",
+      "vitola": "Corona Gorda",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "2fb385fe-d24b-33e3-84a5-f018310ea820",
+      "brand": "Montecristo",
+      "line": "Robusto",
+      "vitola": "Robusto",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "33a046aa-e100-3723-ba86-6c4f85470902",
+      "brand": "Montecristo",
+      "line": "Toro",
+      "vitola": "Toro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "eaec8b9a-efd8-30b5-88b5-87f37ec3757c",
+      "brand": "My Father",
+      "line": "The Judge",
+      "vitola": "Belicoso",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "17d875a7-24bd-3c0d-a888-9840f2c46f93",
+      "brand": "My Father",
+      "line": "The Judge",
+      "vitola": "Robusto",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "9ade8ac2-a4eb-36d4-9c97-5cbbab6308c5",
+      "brand": "My Father",
+      "line": "The Judge",
+      "vitola": "Toro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "90a9d8a9-369a-36fb-8d19-3b55cbee74e8",
+      "brand": "My Father",
+      "line": "The Judge",
+      "vitola": "Toro Gordo",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "ca0f096d-92ac-31d4-b9bd-218cf0d8af9c",
+      "brand": "Oliva",
+      "line": "Monticello",
+      "vitola": "Belicoso",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "62996738-e828-34ce-aac4-e7b76d64245a",
+      "brand": "Oliva",
+      "line": "Monticello",
+      "vitola": "Gran Toro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "17ca6d0e-20fd-3eed-bcd0-7b4577a33025",
+      "brand": "Oliva",
+      "line": "Monticello",
+      "vitola": "Robusto",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "b91da06b-f7ea-31ee-9a02-c062a9267d3a",
+      "brand": "Oliva",
+      "line": "Monticello",
+      "vitola": "Toro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "5984c68e-f9b6-3d8f-8b75-234ac8b1f2fb",
+      "brand": "Padron",
+      "line": "Maduro",
+      "vitola": "Maduro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "ad8e7492-3e6c-3503-a4c1-f6c401ac482e",
+      "brand": "Padron",
+      "line": "1926",
+      "vitola": "Belicoso",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "32efd1fc-a5d7-373c-8f34-20a2d67bb15f",
+      "brand": "Padron",
+      "line": "1926",
+      "vitola": "Robusto",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "2e0029af-2d45-34e2-a448-d416c70625da",
+      "brand": "Padron",
+      "line": "1926",
+      "vitola": "Toro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "67fd1689-95ff-3dae-b800-8cc22a249511",
+      "brand": "Padron",
+      "line": "1926",
+      "vitola": "Toro Gordo",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "78dfa875-7393-343f-9f4e-63b2d1dbb40d",
+      "brand": "Padron",
+      "line": "1964",
+      "vitola": "Torpedo",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "e353902e-67b7-348f-bad6-07e385c79531",
+      "brand": "Padron",
+      "line": "1964 Anniversary",
+      "vitola": "Belicoso",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "0f80609a-e4a0-3591-aa22-9d5d24b74b99",
+      "brand": "Padron",
+      "line": "1964 Anniversary",
+      "vitola": "Robusto",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "a24b801b-ce6b-30be-abde-45599ce9201a",
+      "brand": "Padron",
+      "line": "1964 Anniversary",
+      "vitola": "Toro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "41184f04-f22d-3e24-b2d4-f7f20a396f41",
+      "brand": "Padron",
+      "line": "1964 Anniversary",
+      "vitola": "Toro Gordo",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "8001747f-d57a-39a2-8124-ca625e86be55",
+      "brand": "Partagas",
+      "line": "Serie D Tubos",
+      "vitola": "Serie D Tubos",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "27475ff8-60c1-3b89-92b4-d0925990563f",
+      "brand": "Powstanie",
+      "line": "Wojtek",
+      "vitola": "Gran Perfecto",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "593324df-530f-3ad3-adbc-8bb369fce31c",
+      "brand": "Quesada",
+      "line": "Corona Gorda",
+      "vitola": "Corona Gorda",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "42051c09-7f58-3330-ab3f-026f43181594",
+      "brand": "Quesada",
+      "line": "Robusto",
+      "vitola": "Robusto",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "09e451ac-9ab9-309f-8ff3-a16ce2ed9075",
+      "brand": "Quesada",
+      "line": "Toro",
+      "vitola": "Toro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "733929a3-3e8c-3417-a8cd-fa5bcb745051",
+      "brand": "Romeo y Julieta",
+      "line": "Corona Gorda",
+      "vitola": "Corona Gorda",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "2e8ffa9e-4db1-3ce2-bab0-e812aebb009a",
+      "brand": "Romeo y Julieta",
+      "line": "Robusto",
+      "vitola": "Robusto",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "98bad11f-7bd5-3fa5-8189-c754728938bc",
+      "brand": "Romeo y Julieta",
+      "line": "Toro",
+      "vitola": "Toro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "ae7fff75-554d-3185-a38d-07f5536c23d7",
+      "brand": "Room101",
+      "line": "Farce Connecticut",
+      "vitola": "Belicoso",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "2e1b8998-6576-3334-9b07-bbacda7f1539",
+      "brand": "Room101",
+      "line": "Farce Connecticut",
+      "vitola": "Gran Toro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "9bb71642-b9d7-3c43-b68e-1fd896519d7f",
+      "brand": "Room101",
+      "line": "Farce Connecticut",
+      "vitola": "Robusto",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "24db8719-c3ab-354b-9dc1-92bbd3d0c819",
+      "brand": "Room101",
+      "line": "Farce Connecticut",
+      "vitola": "Toro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "cfbf19b2-e0f6-365c-8643-2f8e7b35d535",
+      "brand": "San Cristobal",
+      "line": "Belicoso",
+      "vitola": "Belicoso",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "829ad63d-066d-3eb8-b6ca-7ae217516b74",
+      "brand": "San Cristobal",
+      "line": "Gran Toro",
+      "vitola": "Gran Toro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "13e53fc3-1c04-384b-811b-b4dd3515b16e",
+      "brand": "San Cristobal",
+      "line": "Robusto",
+      "vitola": "Robusto",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "1cd90565-88a0-3a1f-834e-46275b9e4160",
+      "brand": "San Cristobal",
+      "line": "Toro",
+      "vitola": "Toro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "adbfcd59-d216-3893-a7c3-0f918239df39",
+      "brand": "Sin Compromiso",
+      "line": "Belicoso",
+      "vitola": "Belicoso",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "8f7debf5-810d-3784-b67b-7525197303e2",
+      "brand": "Sin Compromiso",
+      "line": "Robusto",
+      "vitola": "Robusto",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "e960ff20-f635-3c92-9e47-f190586eda0d",
+      "brand": "Sin Compromiso",
+      "line": "Toro",
+      "vitola": "Toro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "ec522acd-4186-36b2-9945-995f21945206",
+      "brand": "Sin Compromiso",
+      "line": "Toro Gordo",
+      "vitola": "Toro Gordo",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "78034123-aeab-3c83-9135-1e54e11aa61f",
+      "brand": "The T3ST",
+      "line": "Robusto",
+      "vitola": "Robusto",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "fa2cf46f-f4f2-3a5d-ac5c-81fd69946903",
+      "brand": "Trinidad",
+      "line": "Belicoso",
+      "vitola": "Belicoso",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "d097aefa-311d-3881-913e-64ae130b4508",
+      "brand": "Trinidad",
+      "line": "Gran Toro",
+      "vitola": "Gran Toro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "343a841f-9349-3df8-a263-357bb71a378d",
+      "brand": "Trinidad",
+      "line": "Robusto",
+      "vitola": "Robusto",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "0f696f0f-86ce-3157-bdb4-33475453737b",
+      "brand": "Trinidad",
+      "line": "Robusto Extra 2008",
+      "vitola": "Robusto Extra 2008",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "1fc61fa5-3e55-384e-a8aa-8eb34dd6ef30",
+      "brand": "Trinidad",
+      "line": "Topes",
+      "vitola": "Topes",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "eb699322-9889-34e8-a4a9-659231531f01",
+      "brand": "Trinidad",
+      "line": "Toro",
+      "vitola": "Toro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "9c5a2e79-38be-3e2f-8375-bcab25d8347f",
+      "brand": "West Tampa",
+      "line": "White",
+      "vitola": "Belicoso",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "5683f914-157a-3af7-afe7-7f3cd766800e",
+      "brand": "West Tampa",
+      "line": "White",
+      "vitola": "Gran Toro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "ac55a395-ef5f-332b-ac28-44a4fa27ac40",
+      "brand": "West Tampa",
+      "line": "White",
+      "vitola": "Robusto",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "87092b44-c8b0-3629-a472-d0da7ef0d64c",
+      "brand": "West Tampa",
+      "line": "White",
+      "vitola": "Toro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "2c185a23-a357-3eda-9b0c-04e24e4b32d4",
+      "brand": "Zino",
+      "line": "Nicaragua",
+      "vitola": "Belicoso",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "9bfa072c-fad2-398f-9ebc-3b4b819a15b2",
+      "brand": "Zino",
+      "line": "Nicaragua",
+      "vitola": "Gran Toro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "ac4c5239-51ab-3282-8c5d-a40675e97b05",
+      "brand": "Zino",
+      "line": "Nicaragua",
+      "vitola": "Robusto",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "114648cc-ac61-3ca6-bdce-245be9cf8e77",
+      "brand": "Zino",
+      "line": "Nicaragua",
+      "vitola": "Toro",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "3773a963-2dfc-3138-a269-263d3a081f5b",
+      "brand": "Zino",
+      "line": "Platinum",
+      "vitola": "Corona Gorda",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "ec6b818c-3162-317d-86eb-11dc6a3953e5",
+      "brand": "Zino",
+      "line": "Platinum",
+      "vitola": "Robusto",
+      "imageCount": 0,
+      "embeddings": []
+    },
+    {
+      "cigarId": "215ac7c1-4dfc-3755-89b5-59d888b17a60",
+      "brand": "Zino",
+      "line": "Platinum",
+      "vitola": "Toro",
+      "imageCount": 0,
       "embeddings": []
     }
   ]

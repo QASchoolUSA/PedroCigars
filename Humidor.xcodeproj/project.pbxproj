@@ -14,6 +14,7 @@
 		142CE4B02F893897E69F943A /* PairingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF927CC4A93587B73D32F5C2 /* PairingsView.swift */; };
 		14961302D3DE4D2BE6967E6C /* HumidorDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82E4DFCB3FD373ACE0FADE26 /* HumidorDetailView.swift */; };
 		194ABD83144E0FB18BE3E90F /* WorthDisplaySettingsSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = E54E7DC86A7E0C48837F7DC8 /* WorthDisplaySettingsSheet.swift */; };
+		26BE9857C4434C7E5E328E6A /* chc_cigar_identity.json in Resources */ = {isa = PBXBuildFile; fileRef = 022C77DD0BB5FBC670095709 /* chc_cigar_identity.json */; };
 		297170D751A33F1997436FDA /* SmokePlateA.png in Resources */ = {isa = PBXBuildFile; fileRef = EA64B46EBAAE5036A50C530D /* SmokePlateA.png */; };
 		2E95D5A3B29D32A9E3C38804 /* SensorPairingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FADD1B74E7AA59C792A927D3 /* SensorPairingView.swift */; };
 		3047221D06A29C4887F1F788 /* chc_pairing_seeds.json in Resources */ = {isa = PBXBuildFile; fileRef = 80180B67A30CBED527DFA6EE /* chc_pairing_seeds.json */; };
@@ -81,6 +82,7 @@
 
 /* Begin PBXFileReference section */
 		01A7998FF6BBEF6C01543DB7 /* SupabaseREST.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupabaseREST.swift; sourceTree = "<group>"; };
+		022C77DD0BB5FBC670095709 /* chc_cigar_identity.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = chc_cigar_identity.json; sourceTree = "<group>"; };
 		08459CF93EA0BDC039906A58 /* SmokePlume.metal */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.metal; path = SmokePlume.metal; sourceTree = "<group>"; };
 		0C58F5D4168997FD60B8BC63 /* SmokePlumeMetalResources.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmokePlumeMetalResources.swift; sourceTree = "<group>"; };
 		13F31642C609A5D175C1CAC7 /* LeaderboardService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LeaderboardService.swift; sourceTree = "<group>"; };
@@ -387,6 +389,7 @@
 			isa = PBXGroup;
 			children = (
 				F4FAD466AAE1C9E0C54C953D /* catalog_note.txt */,
+				022C77DD0BB5FBC670095709 /* chc_cigar_identity.json */,
 				F5B03698B978AE08DEB9D85B /* chc_pairing_archive.json */,
 				80180B67A30CBED527DFA6EE /* chc_pairing_seeds.json */,
 			);
@@ -497,6 +500,7 @@
 				297170D751A33F1997436FDA /* SmokePlateA.png in Resources */,
 				3AC3EDBBCF2B4C7EEDF406B2 /* SmokePlateB.png in Resources */,
 				D5C77125BF47104FFB613795 /* catalog_note.txt in Resources */,
+				26BE9857C4434C7E5E328E6A /* chc_cigar_identity.json in Resources */,
 				C7A37646AE99C6123AC658D2 /* chc_pairing_archive.json in Resources */,
 				3047221D06A29C4887F1F788 /* chc_pairing_seeds.json in Resources */,
 			);
@@ -662,7 +666,6 @@
 				ENABLE_TESTABILITY = YES;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = Humidor/Info.plist;
-				CODE_SIGN_ENTITLEMENTS = Humidor/Humidor.entitlements;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -685,7 +688,6 @@
 				ENABLE_TESTABILITY = YES;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = Humidor/Info.plist;
-				CODE_SIGN_ENTITLEMENTS = Humidor/Humidor.entitlements;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",

@@ -77,6 +77,33 @@ final class HumidorCoreTests: XCTestCase {
         )
     }
 
+    func testCHCCigarNamesResolveInLocalCatalog() {
+        let names = Self.chcCigarNames()
+        XCTAssertEqual(names.count, 223, "Expected every cigar named on the CHC pairing site")
+
+        let catalog = CatalogService.shared
+        XCTAssertGreaterThan(catalog.all.count, 158, "CHC cigars should extend the local catalog")
+
+        var misses: [String] = []
+        for name in names {
+            let ocr = catalog.resolveOCRTexts([name])
+            let search = catalog.search(name, limit: 8)
+            let hits = ocr.isEmpty ? search : ocr
+            if hits.isEmpty || !hits.contains(where: { Self.hit($0.cigar, matches: name) }) {
+                misses.append("\(name) -> \(hits.prefix(3).map { "\($0.cigar.brand) \($0.cigar.line) \($0.cigar.vitola)" }.joined(separator: ", "))")
+            }
+        }
+        XCTAssertTrue(misses.isEmpty, "CHC names the local model missed:\n\(misses.joined(separator: "\n"))")
+    }
+
+    func testAccentedCHCNameFindsPadron() {
+        let hits = CatalogService.shared.resolveOCRTexts(["Padrón 1964"])
+        XCTAssertTrue(
+            hits.contains { $0.cigar.brand == "Padron" && $0.cigar.line.localizedCaseInsensitiveContains("1964") },
+            "Got: \(hits.map { "\($0.cigar.brand) \($0.cigar.line)" }.joined(separator: ", "))"
+        )
+    }
+
     func testUnknownCigarStillGetsFallbackPairings() {
         let pairings = CigarPairingService.shared.pairings(
             brand: "House",
@@ -91,5 +118,54 @@ final class HumidorCoreTests: XCTestCase {
             pairings.contains { $0.category == "Cognac" || $0.drink.localizedCaseInsensitiveContains("Rémy") || $0.drink.localizedCaseInsensitiveContains("Remy") },
             "Got: \(pairings.map { "\($0.drink) [\($0.category)]" }.joined(separator: ", "))"
         )
+    }
+
+    private static func chcCigarNames() -> [String] {
+        let bundle = Bundle(for: HumidorCoreTests.self)
+        let host = Bundle.main
+        func load(_ name: String) -> Data? {
+            let url = host.url(forResource: name, withExtension: "json")
+                ?? bundle.url(forResource: name, withExtension: "json")
+            guard let url else { return nil }
+            return try? Data(contentsOf: url)
+        }
+
+        var names = Set<String>()
+        if let data = load("chc_pairing_seeds"),
+           let json = try? JSONSerialization.jsonObject(with: data) as? [String: Any],
+           let cigars = json["cigars"] as? [[String: Any]] {
+            for cigar in cigars {
+                if let name = cigar["name"] as? String { names.insert(name) }
+            }
+        }
+        if let data = load("chc_pairing_archive"),
+           let json = try? JSONSerialization.jsonObject(with: data) as? [String: Any],
+           let records = json["records"] as? [[String: Any]] {
+            for record in records {
+                if let name = record["cigar"] as? String { names.insert(name) }
+            }
+        }
+        return names.sorted()
+    }
+
+    private static func hit(_ cigar: CatalogCigar, matches name: String) -> Bool {
+        let query = Set(CatalogService.normalize(name).split(separator: " ").map(String.init).filter { $0.count > 1 })
+        let hay = Set(
+            CatalogService.normalize("\(cigar.brand) \(cigar.line) \(cigar.vitola)")
+                .split(separator: " ")
+                .map(String.init)
+        )
+        let distinctive = query.subtracting(["no", "de", "the", "y", "la", "el", "extra", "reference"])
+        guard !distinctive.isEmpty else { return false }
+        let overlap = distinctive.intersection(hay).count
+        let leading = CatalogService.normalize(name).split(separator: " ").map(String.init).first { $0.count > 1 }
+        // The CHC name "Cohiba no cubano" maps to the Non-Cuban catalog line.
+        if name.localizedCaseInsensitiveContains("no cubano") {
+            return hay.contains("cohiba") && hay.contains("cuban")
+        }
+        if let leading, hay.contains(leading) {
+            return overlap >= 1
+        }
+        return overlap >= min(2, distinctive.count)
     }
 }

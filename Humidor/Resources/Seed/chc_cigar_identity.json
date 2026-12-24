@@ -1,0 +1,3252 @@
+{
+  "version": 1,
+  "note": "CHC humidor and archive cigar names mapped onto the local identification catalog.",
+  "cigars": [
+    {
+      "brand": "Aging Room",
+      "line": "Quattro Nicaragua",
+      "vitola": "Belicoso",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Nicaragua",
+      "strength": null
+    },
+    {
+      "brand": "Aging Room",
+      "line": "Quattro Nicaragua",
+      "vitola": "Gran Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Nicaragua",
+      "strength": null
+    },
+    {
+      "brand": "Aging Room",
+      "line": "Quattro Nicaragua",
+      "vitola": "Robusto",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Nicaragua",
+      "strength": null
+    },
+    {
+      "brand": "Aging Room",
+      "line": "Quattro Nicaragua",
+      "vitola": "Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Nicaragua",
+      "strength": null
+    },
+    {
+      "brand": "AJ Fernandez",
+      "line": "Belicoso",
+      "vitola": "Belicoso",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "AJ Fernandez",
+      "line": "Robusto",
+      "vitola": "Robusto",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "AJ Fernandez",
+      "line": "Toro",
+      "vitola": "Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "AJ Fernandez",
+      "line": "Toro Gordo",
+      "vitola": "Toro Gordo",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "Alfonso",
+      "line": "Clásico",
+      "vitola": "Corona Gorda",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "Alfonso",
+      "line": "Clásico",
+      "vitola": "Robusto",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "Alfonso",
+      "line": "Clásico",
+      "vitola": "Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "Alfonso",
+      "line": "Gran Selección",
+      "vitola": "Double Robusto",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "Alfonso",
+      "line": "Gran Selección",
+      "vitola": "Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "Arturo Fuente",
+      "line": "Don Carlos 80 Aniversario",
+      "vitola": "Don Carlos 80 Aniversario",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Dominican Republic",
+      "strength": null
+    },
+    {
+      "brand": "Arturo Fuente",
+      "line": "Hemingway",
+      "vitola": "Corona Gorda",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Dominican Republic",
+      "strength": null
+    },
+    {
+      "brand": "Arturo Fuente",
+      "line": "Hemingway",
+      "vitola": "Robusto",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Dominican Republic",
+      "strength": null
+    },
+    {
+      "brand": "Arturo Fuente",
+      "line": "Hemingway",
+      "vitola": "Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Dominican Republic",
+      "strength": null
+    },
+    {
+      "brand": "Arturo Fuente",
+      "line": "OpusX",
+      "vitola": "Double Robusto",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Dominican Republic",
+      "strength": null
+    },
+    {
+      "brand": "Arturo Fuente",
+      "line": "OpusX",
+      "vitola": "Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Dominican Republic",
+      "strength": null
+    },
+    {
+      "brand": "Arturo Fuente",
+      "line": "Rosado Sungrown",
+      "vitola": "Corona Gorda",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Dominican Republic",
+      "strength": null
+    },
+    {
+      "brand": "Arturo Fuente",
+      "line": "Rosado Sungrown",
+      "vitola": "Robusto",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Dominican Republic",
+      "strength": null
+    },
+    {
+      "brand": "Arturo Fuente",
+      "line": "Rosado Sungrown",
+      "vitola": "Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Dominican Republic",
+      "strength": null
+    },
+    {
+      "brand": "Atabey",
+      "line": "Corona Gorda",
+      "vitola": "Corona Gorda",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "Atabey",
+      "line": "Delirios Black",
+      "vitola": "Delirios Black",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "Atabey",
+      "line": "Robusto",
+      "vitola": "Robusto",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "Atabey",
+      "line": "Toro",
+      "vitola": "Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "Avo",
+      "line": "Classic",
+      "vitola": "Corona Gorda",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Dominican Republic",
+      "strength": null
+    },
+    {
+      "brand": "Avo",
+      "line": "Classic",
+      "vitola": "Robusto",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Dominican Republic",
+      "strength": null
+    },
+    {
+      "brand": "Avo",
+      "line": "Classic",
+      "vitola": "Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Dominican Republic",
+      "strength": null
+    },
+    {
+      "brand": "Avo",
+      "line": "Syncro",
+      "vitola": "Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Dominican Republic",
+      "strength": null
+    },
+    {
+      "brand": "Avo",
+      "line": "XO",
+      "vitola": "Belicoso",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Dominican Republic",
+      "strength": null
+    },
+    {
+      "brand": "Avo",
+      "line": "XO",
+      "vitola": "Gran Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Dominican Republic",
+      "strength": null
+    },
+    {
+      "brand": "Avo",
+      "line": "XO",
+      "vitola": "Robusto",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Dominican Republic",
+      "strength": null
+    },
+    {
+      "brand": "Avo",
+      "line": "XO",
+      "vitola": "Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Dominican Republic",
+      "strength": null
+    },
+    {
+      "brand": "Bandolero",
+      "line": "Corona Gorda",
+      "vitola": "Corona Gorda",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "Bandolero",
+      "line": "Robusto",
+      "vitola": "Robusto",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "Bandolero",
+      "line": "Toro",
+      "vitola": "Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "Bolivar",
+      "line": "Libertador",
+      "vitola": "Libertador",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Cuba",
+      "strength": "Full"
+    },
+    {
+      "brand": "Byron",
+      "line": "1850",
+      "vitola": "Corona Gorda",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "Byron",
+      "line": "1850",
+      "vitola": "Robusto",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "Byron",
+      "line": "1850",
+      "vitola": "Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "Byron",
+      "line": "Gran Selección",
+      "vitola": "Double Robusto",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "Byron",
+      "line": "Gran Selección",
+      "vitola": "Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "Byron",
+      "line": "Oscuro 25 Anniversary",
+      "vitola": "Corona",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "Camacho",
+      "line": "Connecticut",
+      "vitola": "Belicoso",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Honduras",
+      "strength": null
+    },
+    {
+      "brand": "Camacho",
+      "line": "Connecticut",
+      "vitola": "Gran Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Honduras",
+      "strength": null
+    },
+    {
+      "brand": "Camacho",
+      "line": "Connecticut",
+      "vitola": "Robusto",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Honduras",
+      "strength": null
+    },
+    {
+      "brand": "Camacho",
+      "line": "Connecticut",
+      "vitola": "Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Honduras",
+      "strength": null
+    },
+    {
+      "brand": "Cohiba",
+      "line": "Behike",
+      "vitola": "BHK 56",
+      "lengthInches": 6.5,
+      "ringGauge": 56,
+      "wrapper": "Cuban",
+      "country": "Cuba",
+      "strength": "Medium"
+    },
+    {
+      "brand": "Cohiba",
+      "line": "Majestuoso",
+      "vitola": "Majestuoso",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Cuba",
+      "strength": null
+    },
+    {
+      "brand": "Cohiba",
+      "line": "Non-Cuban",
+      "vitola": "Non-Cuban",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Dominican Republic",
+      "strength": null
+    },
+    {
+      "brand": "Cohiba",
+      "line": "Royale",
+      "vitola": "Belicoso",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Dominican Republic",
+      "strength": null
+    },
+    {
+      "brand": "Cohiba",
+      "line": "Royale",
+      "vitola": "Robusto",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Dominican Republic",
+      "strength": null
+    },
+    {
+      "brand": "Cohiba",
+      "line": "Royale",
+      "vitola": "Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Dominican Republic",
+      "strength": null
+    },
+    {
+      "brand": "Cohiba",
+      "line": "Royale",
+      "vitola": "Toro Gordo",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Dominican Republic",
+      "strength": null
+    },
+    {
+      "brand": "Cohiba",
+      "line": "Sublimes",
+      "vitola": "Sublimes",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Cuba",
+      "strength": "Medium"
+    },
+    {
+      "brand": "Davidoff",
+      "line": "Aniversario",
+      "vitola": "Corona Gorda",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Dominican Republic",
+      "strength": null
+    },
+    {
+      "brand": "Davidoff",
+      "line": "Aniversario",
+      "vitola": "Robusto",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Dominican Republic",
+      "strength": null
+    },
+    {
+      "brand": "Davidoff",
+      "line": "Aniversario",
+      "vitola": "Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Dominican Republic",
+      "strength": null
+    },
+    {
+      "brand": "Davidoff",
+      "line": "Escurio",
+      "vitola": "Belicoso",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Dominican Republic",
+      "strength": null
+    },
+    {
+      "brand": "Davidoff",
+      "line": "Escurio",
+      "vitola": "Gran Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Dominican Republic",
+      "strength": null
+    },
+    {
+      "brand": "Davidoff",
+      "line": "Escurio",
+      "vitola": "Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Dominican Republic",
+      "strength": null
+    },
+    {
+      "brand": "Davidoff",
+      "line": "Signature",
+      "vitola": "Corona Gorda",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Dominican Republic",
+      "strength": null
+    },
+    {
+      "brand": "Davidoff",
+      "line": "Signature",
+      "vitola": "Robusto",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Dominican Republic",
+      "strength": null
+    },
+    {
+      "brand": "Davidoff",
+      "line": "Signature",
+      "vitola": "Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Dominican Republic",
+      "strength": null
+    },
+    {
+      "brand": "Davidoff",
+      "line": "Yamasa",
+      "vitola": "Belicoso",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Dominican Republic",
+      "strength": null
+    },
+    {
+      "brand": "Davidoff",
+      "line": "Yamasa",
+      "vitola": "Gran Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Dominican Republic",
+      "strength": null
+    },
+    {
+      "brand": "Davidoff",
+      "line": "Yamasa",
+      "vitola": "Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Dominican Republic",
+      "strength": null
+    },
+    {
+      "brand": "Dunbarton Tobacco & Trust",
+      "line": "Sobremesa",
+      "vitola": "Belicoso",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "Dunbarton Tobacco & Trust",
+      "line": "Sobremesa",
+      "vitola": "Robusto",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "Dunbarton Tobacco & Trust",
+      "line": "Sobremesa",
+      "vitola": "Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "Dunbarton Tobacco & Trust",
+      "line": "Sobremesa",
+      "vitola": "Toro Gordo",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "E.P. Carrillo",
+      "line": "Pledge",
+      "vitola": "Belicoso",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Dominican Republic",
+      "strength": null
+    },
+    {
+      "brand": "E.P. Carrillo",
+      "line": "Pledge",
+      "vitola": "Robusto",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Dominican Republic",
+      "strength": null
+    },
+    {
+      "brand": "E.P. Carrillo",
+      "line": "Pledge",
+      "vitola": "Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Dominican Republic",
+      "strength": null
+    },
+    {
+      "brand": "E.P. Carrillo",
+      "line": "Pledge",
+      "vitola": "Toro Gordo",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Dominican Republic",
+      "strength": null
+    },
+    {
+      "brand": "El Septimo",
+      "line": "Short Dream Topaz",
+      "vitola": "Short Dream Topaz",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "Eladio Díaz",
+      "line": "Before & After",
+      "vitola": "Belicoso",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "Eladio Díaz",
+      "line": "Before & After",
+      "vitola": "Robusto",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "Eladio Díaz",
+      "line": "Before & After",
+      "vitola": "Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "Eladio Díaz",
+      "line": "Before & After",
+      "vitola": "Toro Gordo",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "Eladio Díaz",
+      "line": "LXXI",
+      "vitola": "LXXI",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "Eladio Díaz",
+      "line": "LXXII",
+      "vitola": "LXXII",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "Eladio Díaz",
+      "line": "LXXIII",
+      "vitola": "LXXIII",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": "Medium"
+    },
+    {
+      "brand": "Ferio Tego",
+      "line": "Timeless",
+      "vitola": "Corona Gorda",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "Ferio Tego",
+      "line": "Timeless",
+      "vitola": "Robusto",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "Ferio Tego",
+      "line": "Timeless",
+      "vitola": "Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "Foundation",
+      "line": "Olmec",
+      "vitola": "Belicoso",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Nicaragua",
+      "strength": null
+    },
+    {
+      "brand": "Foundation",
+      "line": "Olmec",
+      "vitola": "Robusto",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Nicaragua",
+      "strength": null
+    },
+    {
+      "brand": "Foundation",
+      "line": "Olmec",
+      "vitola": "Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Nicaragua",
+      "strength": null
+    },
+    {
+      "brand": "Foundation",
+      "line": "Olmec",
+      "vitola": "Toro Gordo",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Nicaragua",
+      "strength": null
+    },
+    {
+      "brand": "Fratello",
+      "line": "Oro",
+      "vitola": "Belicoso",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "Fratello",
+      "line": "Oro",
+      "vitola": "Gran Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "Fratello",
+      "line": "Oro",
+      "vitola": "Robusto",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "Fratello",
+      "line": "Oro",
+      "vitola": "Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "God of Fire",
+      "line": "Carlito",
+      "vitola": "Double Robusto",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "God of Fire",
+      "line": "Carlito",
+      "vitola": "Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "H. Upmann",
+      "line": "Magnum 56",
+      "vitola": "Magnum 56",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Cuba",
+      "strength": null
+    },
+    {
+      "brand": "Hoyo de Monterrey",
+      "line": "Epicure de Luxe",
+      "vitola": "Epicure de Luxe",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Cuba",
+      "strength": null
+    },
+    {
+      "brand": "JC Newman",
+      "line": "Belicoso",
+      "vitola": "Belicoso",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "JC Newman",
+      "line": "Gran Toro",
+      "vitola": "Gran Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "JC Newman",
+      "line": "Robusto",
+      "vitola": "Robusto",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "JC Newman",
+      "line": "Toro",
+      "vitola": "Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "Kelner",
+      "line": "80 Aniversario",
+      "vitola": "80 Aniversario",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Dominican Republic",
+      "strength": null
+    },
+    {
+      "brand": "La Aurora",
+      "line": "107",
+      "vitola": "107",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Dominican Republic",
+      "strength": "Medium"
+    },
+    {
+      "brand": "La Aurora",
+      "line": "107",
+      "vitola": "Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Dominican Republic",
+      "strength": null
+    },
+    {
+      "brand": "La Aurora",
+      "line": "1903 Cameroon",
+      "vitola": "Corona Gorda",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Dominican Republic",
+      "strength": null
+    },
+    {
+      "brand": "La Aurora",
+      "line": "1903 Cameroon",
+      "vitola": "Robusto",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Dominican Republic",
+      "strength": null
+    },
+    {
+      "brand": "La Aurora",
+      "line": "1903 Cameroon",
+      "vitola": "Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Dominican Republic",
+      "strength": null
+    },
+    {
+      "brand": "La Aurora",
+      "line": "Preferidos",
+      "vitola": "Belicoso",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Dominican Republic",
+      "strength": null
+    },
+    {
+      "brand": "La Aurora",
+      "line": "Preferidos",
+      "vitola": "Gran Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Dominican Republic",
+      "strength": null
+    },
+    {
+      "brand": "La Aurora",
+      "line": "Preferidos",
+      "vitola": "Robusto",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Dominican Republic",
+      "strength": null
+    },
+    {
+      "brand": "La Aurora",
+      "line": "Preferidos",
+      "vitola": "Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Dominican Republic",
+      "strength": null
+    },
+    {
+      "brand": "León Jimenes",
+      "line": "Connecticut No. 25",
+      "vitola": "Connecticut No. 25",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Dominican Republic",
+      "strength": "Mild"
+    },
+    {
+      "brand": "León Jimenes",
+      "line": "Connecticut No. 25",
+      "vitola": "Corona Gorda",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Dominican Republic",
+      "strength": null
+    },
+    {
+      "brand": "León Jimenes",
+      "line": "Connecticut No. 25",
+      "vitola": "Robusto",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Dominican Republic",
+      "strength": null
+    },
+    {
+      "brand": "León Jimenes",
+      "line": "Connecticut No. 25",
+      "vitola": "Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Dominican Republic",
+      "strength": null
+    },
+    {
+      "brand": "La Flor Dominicana",
+      "line": "Andalusian Bull",
+      "vitola": "Andalusian Bull",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "Liga Privada",
+      "line": "No. 9",
+      "vitola": "Belicoso",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Nicaragua",
+      "strength": null
+    },
+    {
+      "brand": "Liga Privada",
+      "line": "No. 9",
+      "vitola": "Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Nicaragua",
+      "strength": null
+    },
+    {
+      "brand": "Liga Privada",
+      "line": "No. 9",
+      "vitola": "Toro Gordo",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Nicaragua",
+      "strength": null
+    },
+    {
+      "brand": "Liga Privada",
+      "line": "T52",
+      "vitola": "Robusto",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Nicaragua",
+      "strength": null
+    },
+    {
+      "brand": "Liga Privada",
+      "line": "T52",
+      "vitola": "Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Nicaragua",
+      "strength": null
+    },
+    {
+      "brand": "Liga Privada",
+      "line": "T52",
+      "vitola": "Toro Gordo",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Nicaragua",
+      "strength": null
+    },
+    {
+      "brand": "Montecristo",
+      "line": "C",
+      "vitola": "C",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Cuba",
+      "strength": null
+    },
+    {
+      "brand": "Montecristo",
+      "line": "Corona Gorda",
+      "vitola": "Corona Gorda",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Cuba",
+      "strength": null
+    },
+    {
+      "brand": "Montecristo",
+      "line": "Robusto",
+      "vitola": "Robusto",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Cuba",
+      "strength": null
+    },
+    {
+      "brand": "Montecristo",
+      "line": "Toro",
+      "vitola": "Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Cuba",
+      "strength": null
+    },
+    {
+      "brand": "My Father",
+      "line": "The Judge",
+      "vitola": "Belicoso",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Nicaragua",
+      "strength": null
+    },
+    {
+      "brand": "My Father",
+      "line": "The Judge",
+      "vitola": "Robusto",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Nicaragua",
+      "strength": null
+    },
+    {
+      "brand": "My Father",
+      "line": "The Judge",
+      "vitola": "Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Nicaragua",
+      "strength": null
+    },
+    {
+      "brand": "My Father",
+      "line": "The Judge",
+      "vitola": "Toro Gordo",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Nicaragua",
+      "strength": null
+    },
+    {
+      "brand": "Oliva",
+      "line": "Monticello",
+      "vitola": "Belicoso",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Nicaragua",
+      "strength": null
+    },
+    {
+      "brand": "Oliva",
+      "line": "Monticello",
+      "vitola": "Gran Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Nicaragua",
+      "strength": null
+    },
+    {
+      "brand": "Oliva",
+      "line": "Monticello",
+      "vitola": "Robusto",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Nicaragua",
+      "strength": null
+    },
+    {
+      "brand": "Oliva",
+      "line": "Monticello",
+      "vitola": "Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Nicaragua",
+      "strength": null
+    },
+    {
+      "brand": "Padron",
+      "line": "Maduro",
+      "vitola": "Maduro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Nicaragua",
+      "strength": null
+    },
+    {
+      "brand": "Padron",
+      "line": "1926",
+      "vitola": "Belicoso",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Nicaragua",
+      "strength": null
+    },
+    {
+      "brand": "Padron",
+      "line": "1926",
+      "vitola": "Robusto",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Nicaragua",
+      "strength": null
+    },
+    {
+      "brand": "Padron",
+      "line": "1926",
+      "vitola": "Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Nicaragua",
+      "strength": null
+    },
+    {
+      "brand": "Padron",
+      "line": "1926",
+      "vitola": "Toro Gordo",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Nicaragua",
+      "strength": null
+    },
+    {
+      "brand": "Padron",
+      "line": "1964",
+      "vitola": "Torpedo",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Nicaragua",
+      "strength": null
+    },
+    {
+      "brand": "Padron",
+      "line": "1964 Anniversary",
+      "vitola": "Belicoso",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Nicaragua",
+      "strength": null
+    },
+    {
+      "brand": "Padron",
+      "line": "1964 Anniversary",
+      "vitola": "Robusto",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Nicaragua",
+      "strength": null
+    },
+    {
+      "brand": "Padron",
+      "line": "1964 Anniversary",
+      "vitola": "Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Nicaragua",
+      "strength": null
+    },
+    {
+      "brand": "Padron",
+      "line": "1964 Anniversary",
+      "vitola": "Toro Gordo",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Nicaragua",
+      "strength": null
+    },
+    {
+      "brand": "Partagas",
+      "line": "Serie D Tubos",
+      "vitola": "Serie D Tubos",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Cuba",
+      "strength": null
+    },
+    {
+      "brand": "Powstanie",
+      "line": "Wojtek",
+      "vitola": "Gran Perfecto",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": "Full"
+    },
+    {
+      "brand": "Quesada",
+      "line": "Corona Gorda",
+      "vitola": "Corona Gorda",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "Quesada",
+      "line": "Robusto",
+      "vitola": "Robusto",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "Quesada",
+      "line": "Toro",
+      "vitola": "Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "Romeo y Julieta",
+      "line": "Corona Gorda",
+      "vitola": "Corona Gorda",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Cuba",
+      "strength": null
+    },
+    {
+      "brand": "Romeo y Julieta",
+      "line": "Robusto",
+      "vitola": "Robusto",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Cuba",
+      "strength": null
+    },
+    {
+      "brand": "Romeo y Julieta",
+      "line": "Toro",
+      "vitola": "Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Cuba",
+      "strength": null
+    },
+    {
+      "brand": "Room101",
+      "line": "Farce Connecticut",
+      "vitola": "Belicoso",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "Room101",
+      "line": "Farce Connecticut",
+      "vitola": "Gran Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "Room101",
+      "line": "Farce Connecticut",
+      "vitola": "Robusto",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "Room101",
+      "line": "Farce Connecticut",
+      "vitola": "Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "San Cristobal",
+      "line": "Belicoso",
+      "vitola": "Belicoso",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "San Cristobal",
+      "line": "Gran Toro",
+      "vitola": "Gran Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "San Cristobal",
+      "line": "Robusto",
+      "vitola": "Robusto",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "San Cristobal",
+      "line": "Toro",
+      "vitola": "Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "Sin Compromiso",
+      "line": "Belicoso",
+      "vitola": "Belicoso",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "Sin Compromiso",
+      "line": "Robusto",
+      "vitola": "Robusto",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "Sin Compromiso",
+      "line": "Toro",
+      "vitola": "Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "Sin Compromiso",
+      "line": "Toro Gordo",
+      "vitola": "Toro Gordo",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "The T3ST",
+      "line": "Robusto",
+      "vitola": "Robusto",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "Trinidad",
+      "line": "Belicoso",
+      "vitola": "Belicoso",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Cuba",
+      "strength": null
+    },
+    {
+      "brand": "Trinidad",
+      "line": "Gran Toro",
+      "vitola": "Gran Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Cuba",
+      "strength": null
+    },
+    {
+      "brand": "Trinidad",
+      "line": "Robusto",
+      "vitola": "Robusto",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Cuba",
+      "strength": null
+    },
+    {
+      "brand": "Trinidad",
+      "line": "Robusto Extra 2008",
+      "vitola": "Robusto Extra 2008",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Cuba",
+      "strength": "Medium"
+    },
+    {
+      "brand": "Trinidad",
+      "line": "Topes",
+      "vitola": "Topes",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Cuba",
+      "strength": "Medium"
+    },
+    {
+      "brand": "Trinidad",
+      "line": "Toro",
+      "vitola": "Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": "Cuba",
+      "strength": null
+    },
+    {
+      "brand": "West Tampa",
+      "line": "White",
+      "vitola": "Belicoso",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "West Tampa",
+      "line": "White",
+      "vitola": "Gran Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "West Tampa",
+      "line": "White",
+      "vitola": "Robusto",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "West Tampa",
+      "line": "White",
+      "vitola": "Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "Zino",
+      "line": "Nicaragua",
+      "vitola": "Belicoso",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "Zino",
+      "line": "Nicaragua",
+      "vitola": "Gran Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "Zino",
+      "line": "Nicaragua",
+      "vitola": "Robusto",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "Zino",
+      "line": "Nicaragua",
+      "vitola": "Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "Zino",
+      "line": "Platinum",
+      "vitola": "Corona Gorda",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "Zino",
+      "line": "Platinum",
+      "vitola": "Robusto",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    },
+    {
+      "brand": "Zino",
+      "line": "Platinum",
+      "vitola": "Toro",
+      "lengthInches": null,
+      "ringGauge": null,
+      "wrapper": null,
+      "country": null,
+      "strength": null
+    }
+  ],
+  "aliases": [
+    {
+      "name": "Aging Room Quattro Nicaragua Belicoso",
+      "brand": "Aging Room",
+      "line": "Quattro Nicaragua",
+      "vitola": "Belicoso"
+    },
+    {
+      "name": "Aging Room Quattro Nicaragua Gran Toro",
+      "brand": "Aging Room",
+      "line": "Quattro Nicaragua",
+      "vitola": "Gran Toro"
+    },
+    {
+      "name": "Aging Room Quattro Nicaragua Robusto",
+      "brand": "Aging Room",
+      "line": "Quattro Nicaragua",
+      "vitola": "Robusto"
+    },
+    {
+      "name": "Aging Room Quattro Nicaragua Toro",
+      "brand": "Aging Room",
+      "line": "Quattro Nicaragua",
+      "vitola": "Toro"
+    },
+    {
+      "name": "AJ Fernández Belicoso",
+      "brand": "AJ Fernandez",
+      "line": "Belicoso",
+      "vitola": "Belicoso"
+    },
+    {
+      "name": "AJ Fernández Robusto",
+      "brand": "AJ Fernandez",
+      "line": "Robusto",
+      "vitola": "Robusto"
+    },
+    {
+      "name": "AJ Fernández Toro",
+      "brand": "AJ Fernandez",
+      "line": "Toro",
+      "vitola": "Toro"
+    },
+    {
+      "name": "AJ Fernández Toro Gordo",
+      "brand": "AJ Fernandez",
+      "line": "Toro Gordo",
+      "vitola": "Toro Gordo"
+    },
+    {
+      "name": "Alfonso Clásico Corona Gorda",
+      "brand": "Alfonso",
+      "line": "Clásico",
+      "vitola": "Corona Gorda"
+    },
+    {
+      "name": "Alfonso Clásico Robusto",
+      "brand": "Alfonso",
+      "line": "Clásico",
+      "vitola": "Robusto"
+    },
+    {
+      "name": "Alfonso Clásico Toro",
+      "brand": "Alfonso",
+      "line": "Clásico",
+      "vitola": "Toro"
+    },
+    {
+      "name": "Alfonso Gran Selección Double Robusto",
+      "brand": "Alfonso",
+      "line": "Gran Selección",
+      "vitola": "Double Robusto"
+    },
+    {
+      "name": "Alfonso Gran Selección Toro",
+      "brand": "Alfonso",
+      "line": "Gran Selección",
+      "vitola": "Toro"
+    },
+    {
+      "name": "Arturo Fuente Don Carlos",
+      "brand": "Arturo Fuente",
+      "line": "Don Carlos",
+      "vitola": "Robusto"
+    },
+    {
+      "name": "Arturo Fuente Don Carlos",
+      "brand": "Arturo Fuente",
+      "line": "Don Carlos",
+      "vitola": "Eye of the Shark"
+    },
+    {
+      "name": "Arturo Fuente Don Carlos (Robusto)",
+      "brand": "Arturo Fuente",
+      "line": "Don Carlos",
+      "vitola": "Robusto"
+    },
+    {
+      "name": "Arturo Fuente Don Carlos 80 Aniversario",
+      "brand": "Arturo Fuente",
+      "line": "Don Carlos 80 Aniversario",
+      "vitola": "Don Carlos 80 Aniversario"
+    },
+    {
+      "name": "Arturo Fuente Hemingway Corona Gorda",
+      "brand": "Arturo Fuente",
+      "line": "Hemingway",
+      "vitola": "Corona Gorda"
+    },
+    {
+      "name": "Arturo Fuente Hemingway Robusto",
+      "brand": "Arturo Fuente",
+      "line": "Hemingway",
+      "vitola": "Robusto"
+    },
+    {
+      "name": "Arturo Fuente Hemingway Short Story",
+      "brand": "Arturo Fuente",
+      "line": "Hemingway",
+      "vitola": "Short Story"
+    },
+    {
+      "name": "Arturo Fuente Hemingway Toro",
+      "brand": "Arturo Fuente",
+      "line": "Hemingway",
+      "vitola": "Toro"
+    },
+    {
+      "name": "Arturo Fuente Opus X",
+      "brand": "Arturo Fuente",
+      "line": "OpusX",
+      "vitola": "Perfecxion X"
+    },
+    {
+      "name": "Arturo Fuente Opus X Double Robusto",
+      "brand": "Arturo Fuente",
+      "line": "OpusX",
+      "vitola": "Double Robusto"
+    },
+    {
+      "name": "Arturo Fuente Opus X Toro",
+      "brand": "Arturo Fuente",
+      "line": "OpusX",
+      "vitola": "Toro"
+    },
+    {
+      "name": "Arturo Fuente Rosado Sungrown Corona Gorda",
+      "brand": "Arturo Fuente",
+      "line": "Rosado Sungrown",
+      "vitola": "Corona Gorda"
+    },
+    {
+      "name": "Arturo Fuente Rosado Sungrown Robusto",
+      "brand": "Arturo Fuente",
+      "line": "Rosado Sungrown",
+      "vitola": "Robusto"
+    },
+    {
+      "name": "Arturo Fuente Rosado Sungrown Toro",
+      "brand": "Arturo Fuente",
+      "line": "Rosado Sungrown",
+      "vitola": "Toro"
+    },
+    {
+      "name": "Atabey Corona Gorda",
+      "brand": "Atabey",
+      "line": "Corona Gorda",
+      "vitola": "Corona Gorda"
+    },
+    {
+      "name": "Atabey Delirios Black",
+      "brand": "Atabey",
+      "line": "Delirios Black",
+      "vitola": "Delirios Black"
+    },
+    {
+      "name": "Atabey Robusto",
+      "brand": "Atabey",
+      "line": "Robusto",
+      "vitola": "Robusto"
+    },
+    {
+      "name": "Atabey Toro",
+      "brand": "Atabey",
+      "line": "Toro",
+      "vitola": "Toro"
+    },
+    {
+      "name": "AVO Classic Corona Gorda",
+      "brand": "Avo",
+      "line": "Classic",
+      "vitola": "Corona Gorda"
+    },
+    {
+      "name": "AVO Classic Robusto",
+      "brand": "Avo",
+      "line": "Classic",
+      "vitola": "Robusto"
+    },
+    {
+      "name": "AVO Classic Toro",
+      "brand": "Avo",
+      "line": "Classic",
+      "vitola": "Toro"
+    },
+    {
+      "name": "AVO Syncro Toro",
+      "brand": "Avo",
+      "line": "Syncro",
+      "vitola": "Toro"
+    },
+    {
+      "name": "AVO XO Belicoso",
+      "brand": "Avo",
+      "line": "XO",
+      "vitola": "Belicoso"
+    },
+    {
+      "name": "AVO XO Gran Toro",
+      "brand": "Avo",
+      "line": "XO",
+      "vitola": "Gran Toro"
+    },
+    {
+      "name": "AVO XO Robusto",
+      "brand": "Avo",
+      "line": "XO",
+      "vitola": "Robusto"
+    },
+    {
+      "name": "AVO XO Toro",
+      "brand": "Avo",
+      "line": "XO",
+      "vitola": "Toro"
+    },
+    {
+      "name": "Bandolero Corona Gorda",
+      "brand": "Bandolero",
+      "line": "Corona Gorda",
+      "vitola": "Corona Gorda"
+    },
+    {
+      "name": "Bandolero Robusto",
+      "brand": "Bandolero",
+      "line": "Robusto",
+      "vitola": "Robusto"
+    },
+    {
+      "name": "Bandolero Toro",
+      "brand": "Bandolero",
+      "line": "Toro",
+      "vitola": "Toro"
+    },
+    {
+      "name": "Bolívar Libertador",
+      "brand": "Bolivar",
+      "line": "Libertador",
+      "vitola": "Libertador"
+    },
+    {
+      "name": "Byron 1850 Corona Gorda",
+      "brand": "Byron",
+      "line": "1850",
+      "vitola": "Corona Gorda"
+    },
+    {
+      "name": "Byron 1850 Robusto",
+      "brand": "Byron",
+      "line": "1850",
+      "vitola": "Robusto"
+    },
+    {
+      "name": "Byron 1850 Toro",
+      "brand": "Byron",
+      "line": "1850",
+      "vitola": "Toro"
+    },
+    {
+      "name": "Byron Gran Selección Double Robusto",
+      "brand": "Byron",
+      "line": "Gran Selección",
+      "vitola": "Double Robusto"
+    },
+    {
+      "name": "Byron Gran Selección Toro",
+      "brand": "Byron",
+      "line": "Gran Selección",
+      "vitola": "Toro"
+    },
+    {
+      "name": "Byron Oscuro 25 Anniversary Corona",
+      "brand": "Byron",
+      "line": "Oscuro 25 Anniversary",
+      "vitola": "Corona"
+    },
+    {
+      "name": "Camacho Connecticut Belicoso",
+      "brand": "Camacho",
+      "line": "Connecticut",
+      "vitola": "Belicoso"
+    },
+    {
+      "name": "Camacho Connecticut Gran Toro",
+      "brand": "Camacho",
+      "line": "Connecticut",
+      "vitola": "Gran Toro"
+    },
+    {
+      "name": "Camacho Connecticut Robusto",
+      "brand": "Camacho",
+      "line": "Connecticut",
+      "vitola": "Robusto"
+    },
+    {
+      "name": "Camacho Connecticut Toro",
+      "brand": "Camacho",
+      "line": "Connecticut",
+      "vitola": "Toro"
+    },
+    {
+      "name": "Cohiba Behike 52",
+      "brand": "Cohiba",
+      "line": "Behike",
+      "vitola": "BHK 52"
+    },
+    {
+      "name": "Cohiba Behike 54",
+      "brand": "Cohiba",
+      "line": "Behike",
+      "vitola": "BHK 54"
+    },
+    {
+      "name": "Cohiba Behike 56",
+      "brand": "Cohiba",
+      "line": "Behike",
+      "vitola": "BHK 56"
+    },
+    {
+      "name": "Cohiba Espléndidos",
+      "brand": "Cohiba",
+      "line": "Esplendidos",
+      "vitola": "Churchill"
+    },
+    {
+      "name": "Cohiba Majestuoso",
+      "brand": "Cohiba",
+      "line": "Majestuoso",
+      "vitola": "Majestuoso"
+    },
+    {
+      "name": "Cohiba no cubano",
+      "brand": "Cohiba",
+      "line": "Non-Cuban",
+      "vitola": "Non-Cuban"
+    },
+    {
+      "name": "Cohiba Robusto",
+      "brand": "Cohiba",
+      "line": "Robusto",
+      "vitola": "Robusto"
+    },
+    {
+      "name": "Cohiba Royale Belicoso",
+      "brand": "Cohiba",
+      "line": "Royale",
+      "vitola": "Belicoso"
+    },
+    {
+      "name": "Cohiba Royale Robusto",
+      "brand": "Cohiba",
+      "line": "Royale",
+      "vitola": "Robusto"
+    },
+    {
+      "name": "Cohiba Royale Toro",
+      "brand": "Cohiba",
+      "line": "Royale",
+      "vitola": "Toro"
+    },
+    {
+      "name": "Cohiba Royale Toro Gordo",
+      "brand": "Cohiba",
+      "line": "Royale",
+      "vitola": "Toro Gordo"
+    },
+    {
+      "name": "Cohiba Siglo VI",
+      "brand": "Cohiba",
+      "line": "Siglo VI",
+      "vitola": "Siglo VI"
+    },
+    {
+      "name": "Cohiba Sublimes",
+      "brand": "Cohiba",
+      "line": "Sublimes",
+      "vitola": "Sublimes"
+    },
+    {
+      "name": "Davidoff Aniversario Corona Gorda",
+      "brand": "Davidoff",
+      "line": "Aniversario",
+      "vitola": "Corona Gorda"
+    },
+    {
+      "name": "Davidoff Aniversario Robusto",
+      "brand": "Davidoff",
+      "line": "Aniversario",
+      "vitola": "Robusto"
+    },
+    {
+      "name": "Davidoff Aniversario Toro",
+      "brand": "Davidoff",
+      "line": "Aniversario",
+      "vitola": "Toro"
+    },
+    {
+      "name": "Davidoff Escurio Belicoso",
+      "brand": "Davidoff",
+      "line": "Escurio",
+      "vitola": "Belicoso"
+    },
+    {
+      "name": "Davidoff Escurio Gran Toro",
+      "brand": "Davidoff",
+      "line": "Escurio",
+      "vitola": "Gran Toro"
+    },
+    {
+      "name": "Davidoff Escurio Robusto",
+      "brand": "Davidoff",
+      "line": "Escurio",
+      "vitola": "Robusto"
+    },
+    {
+      "name": "Davidoff Escurio Toro",
+      "brand": "Davidoff",
+      "line": "Escurio",
+      "vitola": "Toro"
+    },
+    {
+      "name": "Davidoff Late Hour",
+      "brand": "Davidoff",
+      "line": "Winston Churchill",
+      "vitola": "The Late Hour Robusto"
+    },
+    {
+      "name": "Davidoff Late Hour Robusto",
+      "brand": "Davidoff",
+      "line": "Winston Churchill",
+      "vitola": "The Late Hour Robusto"
+    },
+    {
+      "name": "Davidoff No.3",
+      "brand": "Davidoff",
+      "line": "Aniversario",
+      "vitola": "No. 3"
+    },
+    {
+      "name": "Davidoff Signature",
+      "brand": "Davidoff",
+      "line": "Signature",
+      "vitola": "No. 2"
+    },
+    {
+      "name": "Davidoff Signature Corona Gorda",
+      "brand": "Davidoff",
+      "line": "Signature",
+      "vitola": "Corona Gorda"
+    },
+    {
+      "name": "Davidoff Signature Robusto",
+      "brand": "Davidoff",
+      "line": "Signature",
+      "vitola": "Robusto"
+    },
+    {
+      "name": "Davidoff Signature Toro",
+      "brand": "Davidoff",
+      "line": "Signature",
+      "vitola": "Toro"
+    },
+    {
+      "name": "Davidoff Winston Churchill",
+      "brand": "Davidoff",
+      "line": "Winston Churchill",
+      "vitola": "The Late Hour Robusto"
+    },
+    {
+      "name": "Davidoff Winston Churchill",
+      "brand": "Davidoff",
+      "line": "Winston Churchill",
+      "vitola": "The Raconteur Toro"
+    },
+    {
+      "name": "Davidoff Winston Churchill Toro",
+      "brand": "Davidoff",
+      "line": "Winston Churchill",
+      "vitola": "The Raconteur Toro"
+    },
+    {
+      "name": "Davidoff Yamasa Belicoso",
+      "brand": "Davidoff",
+      "line": "Yamasa",
+      "vitola": "Belicoso"
+    },
+    {
+      "name": "Davidoff Yamasa Gran Toro",
+      "brand": "Davidoff",
+      "line": "Yamasa",
+      "vitola": "Gran Toro"
+    },
+    {
+      "name": "Davidoff Yamasa Robusto",
+      "brand": "Davidoff",
+      "line": "Yamasa",
+      "vitola": "Robusto"
+    },
+    {
+      "name": "Davidoff Yamasa Toro",
+      "brand": "Davidoff",
+      "line": "Yamasa",
+      "vitola": "Toro"
+    },
+    {
+      "name": "Dunbarton Sobremesa Belicoso",
+      "brand": "Dunbarton Tobacco & Trust",
+      "line": "Sobremesa",
+      "vitola": "Belicoso"
+    },
+    {
+      "name": "Dunbarton Sobremesa Robusto",
+      "brand": "Dunbarton Tobacco & Trust",
+      "line": "Sobremesa",
+      "vitola": "Robusto"
+    },
+    {
+      "name": "Dunbarton Sobremesa Toro",
+      "brand": "Dunbarton Tobacco & Trust",
+      "line": "Sobremesa",
+      "vitola": "Toro"
+    },
+    {
+      "name": "Dunbarton Sobremesa Toro Gordo",
+      "brand": "Dunbarton Tobacco & Trust",
+      "line": "Sobremesa",
+      "vitola": "Toro Gordo"
+    },
+    {
+      "name": "E.P. Carrillo Pledge Belicoso",
+      "brand": "E.P. Carrillo",
+      "line": "Pledge",
+      "vitola": "Belicoso"
+    },
+    {
+      "name": "E.P. Carrillo Pledge Robusto",
+      "brand": "E.P. Carrillo",
+      "line": "Pledge",
+      "vitola": "Robusto"
+    },
+    {
+      "name": "E.P. Carrillo Pledge Toro",
+      "brand": "E.P. Carrillo",
+      "line": "Pledge",
+      "vitola": "Toro"
+    },
+    {
+      "name": "E.P. Carrillo Pledge Toro Gordo",
+      "brand": "E.P. Carrillo",
+      "line": "Pledge",
+      "vitola": "Toro Gordo"
+    },
+    {
+      "name": "El Septimo Short Dream Topaz",
+      "brand": "El Septimo",
+      "line": "Short Dream Topaz",
+      "vitola": "Short Dream Topaz"
+    },
+    {
+      "name": "Eladio Díaz Before & After Belicoso",
+      "brand": "Eladio Díaz",
+      "line": "Before & After",
+      "vitola": "Belicoso"
+    },
+    {
+      "name": "Eladio Díaz Before & After Robusto",
+      "brand": "Eladio Díaz",
+      "line": "Before & After",
+      "vitola": "Robusto"
+    },
+    {
+      "name": "Eladio Díaz Before & After Toro",
+      "brand": "Eladio Díaz",
+      "line": "Before & After",
+      "vitola": "Toro"
+    },
+    {
+      "name": "Eladio Díaz Before & After Toro Gordo",
+      "brand": "Eladio Díaz",
+      "line": "Before & After",
+      "vitola": "Toro Gordo"
+    },
+    {
+      "name": "Eladio Díaz LXXI",
+      "brand": "Eladio Díaz",
+      "line": "LXXI",
+      "vitola": "LXXI"
+    },
+    {
+      "name": "Eladio Díaz LXXII",
+      "brand": "Eladio Díaz",
+      "line": "LXXII",
+      "vitola": "LXXII"
+    },
+    {
+      "name": "Eladio Díaz LXXIII",
+      "brand": "Eladio Díaz",
+      "line": "LXXIII",
+      "vitola": "LXXIII"
+    },
+    {
+      "name": "Ferio Tego Timeless Corona Gorda",
+      "brand": "Ferio Tego",
+      "line": "Timeless",
+      "vitola": "Corona Gorda"
+    },
+    {
+      "name": "Ferio Tego Timeless Robusto",
+      "brand": "Ferio Tego",
+      "line": "Timeless",
+      "vitola": "Robusto"
+    },
+    {
+      "name": "Ferio Tego Timeless Toro",
+      "brand": "Ferio Tego",
+      "line": "Timeless",
+      "vitola": "Toro"
+    },
+    {
+      "name": "Foundation Olmec Belicoso",
+      "brand": "Foundation",
+      "line": "Olmec",
+      "vitola": "Belicoso"
+    },
+    {
+      "name": "Foundation Olmec Robusto",
+      "brand": "Foundation",
+      "line": "Olmec",
+      "vitola": "Robusto"
+    },
+    {
+      "name": "Foundation Olmec Toro",
+      "brand": "Foundation",
+      "line": "Olmec",
+      "vitola": "Toro"
+    },
+    {
+      "name": "Foundation Olmec Toro Gordo",
+      "brand": "Foundation",
+      "line": "Olmec",
+      "vitola": "Toro Gordo"
+    },
+    {
+      "name": "Fratello Oro Belicoso",
+      "brand": "Fratello",
+      "line": "Oro",
+      "vitola": "Belicoso"
+    },
+    {
+      "name": "Fratello Oro Gran Toro",
+      "brand": "Fratello",
+      "line": "Oro",
+      "vitola": "Gran Toro"
+    },
+    {
+      "name": "Fratello Oro Robusto",
+      "brand": "Fratello",
+      "line": "Oro",
+      "vitola": "Robusto"
+    },
+    {
+      "name": "Fratello Oro Toro",
+      "brand": "Fratello",
+      "line": "Oro",
+      "vitola": "Toro"
+    },
+    {
+      "name": "God of Fire Carlito Double Robusto",
+      "brand": "God of Fire",
+      "line": "Carlito",
+      "vitola": "Double Robusto"
+    },
+    {
+      "name": "God of Fire Carlito Toro",
+      "brand": "God of Fire",
+      "line": "Carlito",
+      "vitola": "Toro"
+    },
+    {
+      "name": "H. Upmann Magnum 56",
+      "brand": "H. Upmann",
+      "line": "Magnum 56",
+      "vitola": "Magnum 56"
+    },
+    {
+      "name": "Hoyo de Monterrey Epicure de Luxe",
+      "brand": "Hoyo de Monterrey",
+      "line": "Epicure de Luxe",
+      "vitola": "Epicure de Luxe"
+    },
+    {
+      "name": "JC Newman Belicoso",
+      "brand": "JC Newman",
+      "line": "Belicoso",
+      "vitola": "Belicoso"
+    },
+    {
+      "name": "JC Newman Gran Toro",
+      "brand": "JC Newman",
+      "line": "Gran Toro",
+      "vitola": "Gran Toro"
+    },
+    {
+      "name": "JC Newman Robusto",
+      "brand": "JC Newman",
+      "line": "Robusto",
+      "vitola": "Robusto"
+    },
+    {
+      "name": "JC Newman Toro",
+      "brand": "JC Newman",
+      "line": "Toro",
+      "vitola": "Toro"
+    },
+    {
+      "name": "Kelner 80 Aniversario",
+      "brand": "Kelner",
+      "line": "80 Aniversario",
+      "vitola": "80 Aniversario"
+    },
+    {
+      "name": "La Aurora 107",
+      "brand": "La Aurora",
+      "line": "107",
+      "vitola": "107"
+    },
+    {
+      "name": "La Aurora 107 Toro",
+      "brand": "La Aurora",
+      "line": "107",
+      "vitola": "Toro"
+    },
+    {
+      "name": "La Aurora 1903 Cameroon Corona Gorda",
+      "brand": "La Aurora",
+      "line": "1903 Cameroon",
+      "vitola": "Corona Gorda"
+    },
+    {
+      "name": "La Aurora 1903 Cameroon Robusto",
+      "brand": "La Aurora",
+      "line": "1903 Cameroon",
+      "vitola": "Robusto"
+    },
+    {
+      "name": "La Aurora 1903 Cameroon Toro",
+      "brand": "La Aurora",
+      "line": "1903 Cameroon",
+      "vitola": "Toro"
+    },
+    {
+      "name": "La Aurora Cameroon",
+      "brand": "La Aurora",
+      "line": "1903 Cameroon",
+      "vitola": "Corona Gorda"
+    },
+    {
+      "name": "La Aurora Cameroon",
+      "brand": "La Aurora",
+      "line": "1903 Cameroon",
+      "vitola": "Robusto"
+    },
+    {
+      "name": "La Aurora Cameroon",
+      "brand": "La Aurora",
+      "line": "1903 Cameroon",
+      "vitola": "Toro"
+    },
+    {
+      "name": "La Aurora Preferidos Belicoso",
+      "brand": "La Aurora",
+      "line": "Preferidos",
+      "vitola": "Belicoso"
+    },
+    {
+      "name": "La Aurora Preferidos Gran Toro",
+      "brand": "La Aurora",
+      "line": "Preferidos",
+      "vitola": "Gran Toro"
+    },
+    {
+      "name": "La Aurora Preferidos Robusto",
+      "brand": "La Aurora",
+      "line": "Preferidos",
+      "vitola": "Robusto"
+    },
+    {
+      "name": "La Aurora Preferidos Toro",
+      "brand": "La Aurora",
+      "line": "Preferidos",
+      "vitola": "Toro"
+    },
+    {
+      "name": "León Jimenes Connecticut No. 25",
+      "brand": "León Jimenes",
+      "line": "Connecticut No. 25",
+      "vitola": "Connecticut No. 25"
+    },
+    {
+      "name": "León Jimenes Connecticut No. 25 Corona Gorda",
+      "brand": "León Jimenes",
+      "line": "Connecticut No. 25",
+      "vitola": "Corona Gorda"
+    },
+    {
+      "name": "León Jimenes Connecticut No. 25 Robusto",
+      "brand": "León Jimenes",
+      "line": "Connecticut No. 25",
+      "vitola": "Robusto"
+    },
+    {
+      "name": "León Jimenes Connecticut No. 25 Toro",
+      "brand": "León Jimenes",
+      "line": "Connecticut No. 25",
+      "vitola": "Toro"
+    },
+    {
+      "name": "LFD Andalusian Bull",
+      "brand": "La Flor Dominicana",
+      "line": "Andalusian Bull",
+      "vitola": "Andalusian Bull"
+    },
+    {
+      "name": "Liga Privada No. 9 Belicoso",
+      "brand": "Liga Privada",
+      "line": "No. 9",
+      "vitola": "Belicoso"
+    },
+    {
+      "name": "Liga Privada No. 9 Robusto",
+      "brand": "Liga Privada",
+      "line": "No. 9",
+      "vitola": "Robusto"
+    },
+    {
+      "name": "Liga Privada No. 9 Toro",
+      "brand": "Liga Privada",
+      "line": "No. 9",
+      "vitola": "Toro"
+    },
+    {
+      "name": "Liga Privada No. 9 Toro Gordo",
+      "brand": "Liga Privada",
+      "line": "No. 9",
+      "vitola": "Toro Gordo"
+    },
+    {
+      "name": "Liga Privada No.9",
+      "brand": "Liga Privada",
+      "line": "No. 9",
+      "vitola": "Robusto"
+    },
+    {
+      "name": "Liga Privada No.9",
+      "brand": "Liga Privada",
+      "line": "No. 9",
+      "vitola": "Corona Viva"
+    },
+    {
+      "name": "Liga Privada No.9",
+      "brand": "Liga Privada",
+      "line": "No. 9",
+      "vitola": "Belicoso"
+    },
+    {
+      "name": "Liga Privada No.9",
+      "brand": "Liga Privada",
+      "line": "No. 9",
+      "vitola": "Toro"
+    },
+    {
+      "name": "Liga Privada No.9",
+      "brand": "Liga Privada",
+      "line": "No. 9",
+      "vitola": "Toro Gordo"
+    },
+    {
+      "name": "Liga Privada T52 Belicoso",
+      "brand": "Liga Privada",
+      "line": "T52",
+      "vitola": "Belicoso"
+    },
+    {
+      "name": "Liga Privada T52 Robusto",
+      "brand": "Liga Privada",
+      "line": "T52",
+      "vitola": "Robusto"
+    },
+    {
+      "name": "Liga Privada T52 Toro",
+      "brand": "Liga Privada",
+      "line": "T52",
+      "vitola": "Toro"
+    },
+    {
+      "name": "Liga Privada T52 Toro Gordo",
+      "brand": "Liga Privada",
+      "line": "T52",
+      "vitola": "Toro Gordo"
+    },
+    {
+      "name": "Melanio Figurado",
+      "brand": "Oliva",
+      "line": "Serie V Melanio",
+      "vitola": "Figurado"
+    },
+    {
+      "name": "Montecristo C",
+      "brand": "Montecristo",
+      "line": "C",
+      "vitola": "C"
+    },
+    {
+      "name": "Montecristo Corona Gorda",
+      "brand": "Montecristo",
+      "line": "Corona Gorda",
+      "vitola": "Corona Gorda"
+    },
+    {
+      "name": "Montecristo Robusto",
+      "brand": "Montecristo",
+      "line": "Robusto",
+      "vitola": "Robusto"
+    },
+    {
+      "name": "Montecristo Toro",
+      "brand": "Montecristo",
+      "line": "Toro",
+      "vitola": "Toro"
+    },
+    {
+      "name": "My Father Le Bijou",
+      "brand": "My Father",
+      "line": "Le Bijou 1922",
+      "vitola": "Torpedo Box Pressed"
+    },
+    {
+      "name": "My Father Le Bijou",
+      "brand": "My Father",
+      "line": "Le Bijou 1922",
+      "vitola": "Grand Robusto"
+    },
+    {
+      "name": "My Father The Judge",
+      "brand": "My Father",
+      "line": "The Judge",
+      "vitola": "Grand Robusto"
+    },
+    {
+      "name": "My Father The Judge Belicoso",
+      "brand": "My Father",
+      "line": "The Judge",
+      "vitola": "Belicoso"
+    },
+    {
+      "name": "My Father The Judge Robusto",
+      "brand": "My Father",
+      "line": "The Judge",
+      "vitola": "Robusto"
+    },
+    {
+      "name": "My Father The Judge Toro",
+      "brand": "My Father",
+      "line": "The Judge",
+      "vitola": "Toro"
+    },
+    {
+      "name": "My Father The Judge Toro Gordo",
+      "brand": "My Father",
+      "line": "The Judge",
+      "vitola": "Toro Gordo"
+    },
+    {
+      "name": "Oliva Connecticut",
+      "brand": "Oliva",
+      "line": "Connecticut Reserve",
+      "vitola": "Robusto"
+    },
+    {
+      "name": "Oliva Melanio",
+      "brand": "Oliva",
+      "line": "Serie V Melanio",
+      "vitola": "Figurado"
+    },
+    {
+      "name": "Oliva Melanio",
+      "brand": "Oliva",
+      "line": "Serie V Melanio",
+      "vitola": "Robusto"
+    },
+    {
+      "name": "Oliva Monticello Belicoso",
+      "brand": "Oliva",
+      "line": "Monticello",
+      "vitola": "Belicoso"
+    },
+    {
+      "name": "Oliva Monticello Gran Toro",
+      "brand": "Oliva",
+      "line": "Monticello",
+      "vitola": "Gran Toro"
+    },
+    {
+      "name": "Oliva Monticello Robusto",
+      "brand": "Oliva",
+      "line": "Monticello",
+      "vitola": "Robusto"
+    },
+    {
+      "name": "Oliva Monticello Toro",
+      "brand": "Oliva",
+      "line": "Monticello",
+      "vitola": "Toro"
+    },
+    {
+      "name": "Oliva V",
+      "brand": "Oliva",
+      "line": "Serie V",
+      "vitola": "Double Robusto"
+    },
+    {
+      "name": "Opus X",
+      "brand": "Arturo Fuente",
+      "line": "OpusX",
+      "vitola": "Perfecxion X"
+    },
+    {
+      "name": "Opus X Perfecxion",
+      "brand": "Arturo Fuente",
+      "line": "OpusX",
+      "vitola": "Perfecxion X"
+    },
+    {
+      "name": "Padron 1926",
+      "brand": "Padron",
+      "line": "1926 Serie",
+      "vitola": "No. 9"
+    },
+    {
+      "name": "Padron 1926",
+      "brand": "Padron",
+      "line": "1926 Serie",
+      "vitola": "No. 6"
+    },
+    {
+      "name": "Padron Maduro",
+      "brand": "Padron",
+      "line": "Maduro",
+      "vitola": "Maduro"
+    },
+    {
+      "name": "Padrón 1926 Belicoso",
+      "brand": "Padron",
+      "line": "1926",
+      "vitola": "Belicoso"
+    },
+    {
+      "name": "Padrón 1926 Robusto",
+      "brand": "Padron",
+      "line": "1926",
+      "vitola": "Robusto"
+    },
+    {
+      "name": "Padrón 1926 Toro",
+      "brand": "Padron",
+      "line": "1926",
+      "vitola": "Toro"
+    },
+    {
+      "name": "Padrón 1926 Toro Gordo",
+      "brand": "Padron",
+      "line": "1926",
+      "vitola": "Toro Gordo"
+    },
+    {
+      "name": "Padrón 1964",
+      "brand": "Padron",
+      "line": "1964 Anniversary",
+      "vitola": "Diplomatico"
+    },
+    {
+      "name": "Padrón 1964",
+      "brand": "Padron",
+      "line": "1964 Anniversary",
+      "vitola": "Exclusivo"
+    },
+    {
+      "name": "Padrón 1964 (Torpedo)",
+      "brand": "Padron",
+      "line": "1964",
+      "vitola": "Torpedo"
+    },
+    {
+      "name": "Padrón 1964 Anniversary Belicoso",
+      "brand": "Padron",
+      "line": "1964 Anniversary",
+      "vitola": "Belicoso"
+    },
+    {
+      "name": "Padrón 1964 Anniversary Robusto",
+      "brand": "Padron",
+      "line": "1964 Anniversary",
+      "vitola": "Robusto"
+    },
+    {
+      "name": "Padrón 1964 Anniversary Toro",
+      "brand": "Padron",
+      "line": "1964 Anniversary",
+      "vitola": "Toro"
+    },
+    {
+      "name": "Padrón 1964 Anniversary Toro Gordo",
+      "brand": "Padron",
+      "line": "1964 Anniversary",
+      "vitola": "Toro Gordo"
+    },
+    {
+      "name": "Padrón 1964 Exclusivo",
+      "brand": "Padron",
+      "line": "1964 Anniversary",
+      "vitola": "Exclusivo"
+    },
+    {
+      "name": "Partagás Serie D Tubos",
+      "brand": "Partagas",
+      "line": "Serie D Tubos",
+      "vitola": "Serie D Tubos"
+    },
+    {
+      "name": "Plasencia Alma del Campo",
+      "brand": "Plasencia",
+      "line": "Alma del Campo",
+      "vitola": "Tribu"
+    },
+    {
+      "name": "Plasencia Alma Fuerte",
+      "brand": "Plasencia",
+      "line": "Alma Fuerte",
+      "vitola": "Generacion V"
+    },
+    {
+      "name": "Powstanie Wojtek Gran Perfecto",
+      "brand": "Powstanie",
+      "line": "Wojtek",
+      "vitola": "Gran Perfecto"
+    },
+    {
+      "name": "Quesada Corona Gorda",
+      "brand": "Quesada",
+      "line": "Corona Gorda",
+      "vitola": "Corona Gorda"
+    },
+    {
+      "name": "Quesada Robusto",
+      "brand": "Quesada",
+      "line": "Robusto",
+      "vitola": "Robusto"
+    },
+    {
+      "name": "Quesada Toro",
+      "brand": "Quesada",
+      "line": "Toro",
+      "vitola": "Toro"
+    },
+    {
+      "name": "Ramón Allones Specially Selected",
+      "brand": "Ramon Allones",
+      "line": "Specially Selected",
+      "vitola": "Robusto"
+    },
+    {
+      "name": "Romeo y Julieta Churchill",
+      "brand": "Romeo y Julieta",
+      "line": "Churchill",
+      "vitola": "Churchill"
+    },
+    {
+      "name": "Romeo y Julieta Corona Gorda",
+      "brand": "Romeo y Julieta",
+      "line": "Corona Gorda",
+      "vitola": "Corona Gorda"
+    },
+    {
+      "name": "Romeo y Julieta Robusto",
+      "brand": "Romeo y Julieta",
+      "line": "Robusto",
+      "vitola": "Robusto"
+    },
+    {
+      "name": "Romeo y Julieta Toro",
+      "brand": "Romeo y Julieta",
+      "line": "Toro",
+      "vitola": "Toro"
+    },
+    {
+      "name": "Romeo y Julieta Wide Churchill",
+      "brand": "Romeo y Julieta",
+      "line": "Wide Churchill",
+      "vitola": "Wide Churchill"
+    },
+    {
+      "name": "Room101 Farce Connecticut Belicoso",
+      "brand": "Room101",
+      "line": "Farce Connecticut",
+      "vitola": "Belicoso"
+    },
+    {
+      "name": "Room101 Farce Connecticut Gran Toro",
+      "brand": "Room101",
+      "line": "Farce Connecticut",
+      "vitola": "Gran Toro"
+    },
+    {
+      "name": "Room101 Farce Connecticut Robusto",
+      "brand": "Room101",
+      "line": "Farce Connecticut",
+      "vitola": "Robusto"
+    },
+    {
+      "name": "Room101 Farce Connecticut Toro",
+      "brand": "Room101",
+      "line": "Farce Connecticut",
+      "vitola": "Toro"
+    },
+    {
+      "name": "San Cristobal Belicoso",
+      "brand": "San Cristobal",
+      "line": "Belicoso",
+      "vitola": "Belicoso"
+    },
+    {
+      "name": "San Cristobal Gran Toro",
+      "brand": "San Cristobal",
+      "line": "Gran Toro",
+      "vitola": "Gran Toro"
+    },
+    {
+      "name": "San Cristobal Robusto",
+      "brand": "San Cristobal",
+      "line": "Robusto",
+      "vitola": "Robusto"
+    },
+    {
+      "name": "San Cristobal Toro",
+      "brand": "San Cristobal",
+      "line": "Toro",
+      "vitola": "Toro"
+    },
+    {
+      "name": "Sin Compromiso Belicoso",
+      "brand": "Sin Compromiso",
+      "line": "Belicoso",
+      "vitola": "Belicoso"
+    },
+    {
+      "name": "Sin Compromiso Robusto",
+      "brand": "Sin Compromiso",
+      "line": "Robusto",
+      "vitola": "Robusto"
+    },
+    {
+      "name": "Sin Compromiso Toro",
+      "brand": "Sin Compromiso",
+      "line": "Toro",
+      "vitola": "Toro"
+    },
+    {
+      "name": "Sin Compromiso Toro Gordo",
+      "brand": "Sin Compromiso",
+      "line": "Toro Gordo",
+      "vitola": "Toro Gordo"
+    },
+    {
+      "name": "The T3ST Robusto",
+      "brand": "The T3ST",
+      "line": "Robusto",
+      "vitola": "Robusto"
+    },
+    {
+      "name": "Trinidad Belicoso",
+      "brand": "Trinidad",
+      "line": "Belicoso",
+      "vitola": "Belicoso"
+    },
+    {
+      "name": "Trinidad Fundadores",
+      "brand": "Trinidad",
+      "line": "Fundadores",
+      "vitola": "Fundadores"
+    },
+    {
+      "name": "Trinidad Gran Toro",
+      "brand": "Trinidad",
+      "line": "Gran Toro",
+      "vitola": "Gran Toro"
+    },
+    {
+      "name": "Trinidad Robusto",
+      "brand": "Trinidad",
+      "line": "Robusto",
+      "vitola": "Robusto"
+    },
+    {
+      "name": "Trinidad Robusto Extra 2008",
+      "brand": "Trinidad",
+      "line": "Robusto Extra 2008",
+      "vitola": "Robusto Extra 2008"
+    },
+    {
+      "name": "Trinidad Topes",
+      "brand": "Trinidad",
+      "line": "Topes",
+      "vitola": "Topes"
+    },
+    {
+      "name": "Trinidad Toro",
+      "brand": "Trinidad",
+      "line": "Toro",
+      "vitola": "Toro"
+    },
+    {
+      "name": "West Tampa White Belicoso",
+      "brand": "West Tampa",
+      "line": "White",
+      "vitola": "Belicoso"
+    },
+    {
+      "name": "West Tampa White Gran Toro",
+      "brand": "West Tampa",
+      "line": "White",
+      "vitola": "Gran Toro"
+    },
+    {
+      "name": "West Tampa White Robusto",
+      "brand": "West Tampa",
+      "line": "White",
+      "vitola": "Robusto"
+    },
+    {
+      "name": "West Tampa White Toro",
+      "brand": "West Tampa",
+      "line": "White",
+      "vitola": "Toro"
+    },
+    {
+      "name": "Zino Nicaragua Belicoso",
+      "brand": "Zino",
+      "line": "Nicaragua",
+      "vitola": "Belicoso"
+    },
+    {
+      "name": "Zino Nicaragua Gran Toro",
+      "brand": "Zino",
+      "line": "Nicaragua",
+      "vitola": "Gran Toro"
+    },
+    {
+      "name": "Zino Nicaragua Robusto",
+      "brand": "Zino",
+      "line": "Nicaragua",
+      "vitola": "Robusto"
+    },
+    {
+      "name": "Zino Nicaragua Toro",
+      "brand": "Zino",
+      "line": "Nicaragua",
+      "vitola": "Toro"
+    },
+    {
+      "name": "Zino Platinum Corona Gorda",
+      "brand": "Zino",
+      "line": "Platinum",
+      "vitola": "Corona Gorda"
+    },
+    {
+      "name": "Zino Platinum Robusto",
+      "brand": "Zino",
+      "line": "Platinum",
+      "vitola": "Robusto"
+    },
+    {
+      "name": "Zino Platinum Toro",
+      "brand": "Zino",
+      "line": "Platinum",
+      "vitola": "Toro"
+    }
+  ]
+}

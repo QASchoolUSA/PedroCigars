@@ -20,6 +20,7 @@ open Humidor.xcodeproj
 # Configure secrets (gitignored)
 cp Humidor/Config/Secrets.example.plist Humidor/Config/Secrets.plist
 # Fill SUPABASE_URL and SUPABASE_ANON_KEY — or keep demo values and tap “Continue in demo mode”
+# Xcode Cloud and `Scripts/ensure_secrets_plist.sh` copy the example when Secrets.plist is absent.
 
 # Backend
 cd supabase

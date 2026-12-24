@@ -466,11 +466,36 @@
 		};
 /* End PBXGroup section */
 
+/* Begin PBXShellScriptBuildPhase section */
+		E5C0E7A15EC2E75F11570001 /* Ensure Secrets.plist */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"$(SRCROOT)/Humidor/Config/Secrets.example.plist",
+			);
+			name = "Ensure Secrets.plist";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(SRCROOT)/Humidor/Config/Secrets.plist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${SRCROOT}/Scripts/ensure_secrets_plist.sh\"\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
 /* Begin PBXNativeTarget section */
 		1AB4400C0DCD704E67465C73 /* Humidor */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = AE0C8B9FDA2B86847F6D03B2 /* Build configuration list for PBXNativeTarget "Humidor" */;
 			buildPhases = (
+				E5C0E7A15EC2E75F11570001 /* Ensure Secrets.plist */,
 				FF8F9AA1051338A9F257A272 /* Sources */,
 				495C3CF11A376430654387E4 /* Resources */,
 			);
@@ -724,6 +749,7 @@
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CURRENT_PROJECT_VERSION = 2;
 				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = Humidor/Info.plist;
 				CODE_SIGN_ENTITLEMENTS = Humidor/Humidor.entitlements;
@@ -747,6 +773,7 @@
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CURRENT_PROJECT_VERSION = 2;
 				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = Humidor/Info.plist;
 				CODE_SIGN_ENTITLEMENTS = Humidor/Humidor.entitlements;

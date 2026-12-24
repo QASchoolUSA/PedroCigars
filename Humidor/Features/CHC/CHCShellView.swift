@@ -18,7 +18,9 @@ struct CHCShellView: View {
             journalTab
             moreTab
         }
+        .chcBottomTabBar()
         .tint(CHCTheme.gold)
+        .humidorTabBarChrome()
         .environmentObject(store)
         .sheet(item: $journalDraft) { draft in
             CHCJournalEditor(store: store, draft: draft) {
@@ -205,6 +207,19 @@ struct CHCShellView: View {
         Task {
             try? await Task.sleep(nanoseconds: 2_400_000_000)
             if toast == message { toast = nil }
+        }
+    }
+}
+
+private extension View {
+    /// Keep the tab bar on the bottom edge. iPadOS 18 and later otherwise floats
+    /// a plain `TabView` at the top of a regular-width window.
+    @ViewBuilder
+    func chcBottomTabBar() -> some View {
+        if #available(iOS 18.0, *) {
+            tabViewStyle(.tabBarOnly)
+        } else {
+            self
         }
     }
 }

@@ -30,15 +30,12 @@ struct CHCPageHead: View {
 }
 
 extension View {
-    /// Native navigation chrome that keeps the CHC palette on grouped iOS screens.
+    /// Native navigation chrome. On iOS 26 the system Liquid Glass bars stay visible;
+    /// earlier OS versions keep the dark CHC material bars.
     func chcNavigationChrome() -> some View {
         self
-            .toolbarBackground(CHCTheme.sidebar.opacity(0.94), for: .navigationBar)
-            .toolbarBackground(.visible, for: .navigationBar)
-            .toolbarColorScheme(.dark, for: .navigationBar)
-            .toolbarBackground(.ultraThinMaterial, for: .tabBar)
-            .toolbarBackground(.visible, for: .tabBar)
-            .toolbarColorScheme(.dark, for: .tabBar)
+            .humidorNavigationChrome()
+            .humidorTabBarChrome()
             .tint(CHCTheme.gold)
     }
 }

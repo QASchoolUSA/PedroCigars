@@ -58,6 +58,25 @@ final class HumidorCoreTests: XCTestCase {
         )
     }
 
+    func testCHCBarIncludesCognacAndBookPairings() {
+        let service = CigarPairingService.shared
+        XCTAssertEqual(service.barDrinks.count, 53)
+        XCTAssertEqual(service.humidorReferences.count, 45)
+        XCTAssertEqual(service.bookPairings.count, 17)
+        XCTAssertEqual(service.calendarPairings.count, 172)
+        XCTAssertTrue(service.barDrinks.contains { $0.name.localizedCaseInsensitiveContains("Rémy") && $0.category == "Cognac" })
+        XCTAssertTrue(service.bookPairings.contains { $0.cigar.localizedCaseInsensitiveContains("Opus") && $0.drink.localizedCaseInsensitiveContains("Remy") })
+    }
+
+    func testRemyMartinSuggestsOpusOrPadron() {
+        let matches = CigarPairingService.shared.cigars(forDrink: "Rémy Martin XO", limit: 8)
+        XCTAssertFalse(matches.isEmpty)
+        XCTAssertTrue(
+            matches.contains { $0.cigar.localizedCaseInsensitiveContains("Opus") || $0.cigar.localizedCaseInsensitiveContains("Padron") || $0.cigar.localizedCaseInsensitiveContains("Padrón") },
+            "Got: \(matches.map(\.cigar).joined(separator: ", "))"
+        )
+    }
+
     func testUnknownCigarStillGetsFallbackPairings() {
         let pairings = CigarPairingService.shared.pairings(
             brand: "House",

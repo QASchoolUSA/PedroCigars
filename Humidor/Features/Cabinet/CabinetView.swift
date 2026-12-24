@@ -62,6 +62,29 @@ struct CabinetView: View {
                                 }
                             }
                         }
+
+                        NavigationLink {
+                            PairingsView()
+                        } label: {
+                            HStack(alignment: .center, spacing: 12) {
+                                VStack(alignment: .leading, spacing: 4) {
+                                    Text("Pairings")
+                                        .font(HumidorFont.body(.subheadline, weight: .medium))
+                                        .foregroundStyle(HumidorTheme.ash)
+                                    Text("CHC bar, book pairings, and calendar recommendations")
+                                        .font(HumidorFont.body(.caption))
+                                        .foregroundStyle(HumidorTheme.muted)
+                                }
+                                Spacer(minLength: 8)
+                                Image(systemName: "chevron.right")
+                                    .font(.caption.weight(.semibold))
+                                    .foregroundStyle(HumidorTheme.muted)
+                            }
+                            .padding(HumidorTheme.cardPadding)
+                            .frame(maxWidth: .infinity, alignment: .leading)
+                            .background(HumidorCardBackground(radius: HumidorTheme.panelRadius))
+                        }
+                        .buttonStyle(HumidorPressStyle())
                     }
                     .padding(HumidorTheme.pagePadding)
                 }

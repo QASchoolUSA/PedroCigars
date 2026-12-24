@@ -92,3 +92,9 @@ Unknown brand/line/vitola pairs are reported by `prepare_dataset.py`. Add them t
 2. `ml/catalog_seed.json`
 
 IDs are deterministic from `brand|line|vitola` via `StableUUID.cigarID`.
+
+## CHC pairing names
+
+`ml/scripts/build_chc_identity.py` maps every cigar named in the CHC humidor seeds and pairing archive onto the local catalog. The app loads `Humidor/Resources/Seed/chc_cigar_identity.json` so catalog search and band OCR can resolve those names, including accented spellings such as `Padrón`.
+
+The bundled `CigarBandEmbedding.mlmodel` still classifies only the original photographed SKUs. Band photos for the new CHC names are not in the repo (`ml/datasets/bands/images/` is gitignored and empty here), so the visual classifier was not retrained. After band photos exist, fetch or add them, retrain, and export again.

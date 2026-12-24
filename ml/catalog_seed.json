@@ -946,5 +946,1109 @@
     "line": "Sixto I",
     "vitola": "Hexagono",
     "tier": "A"
+  },
+  {
+    "brand": "Aging Room",
+    "line": "Quattro Nicaragua",
+    "vitola": "Belicoso",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Aging Room",
+    "line": "Quattro Nicaragua",
+    "vitola": "Gran Toro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Aging Room",
+    "line": "Quattro Nicaragua",
+    "vitola": "Robusto",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Aging Room",
+    "line": "Quattro Nicaragua",
+    "vitola": "Toro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "AJ Fernandez",
+    "line": "Belicoso",
+    "vitola": "Belicoso",
+    "tier": "CHC"
+  },
+  {
+    "brand": "AJ Fernandez",
+    "line": "Robusto",
+    "vitola": "Robusto",
+    "tier": "CHC"
+  },
+  {
+    "brand": "AJ Fernandez",
+    "line": "Toro",
+    "vitola": "Toro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "AJ Fernandez",
+    "line": "Toro Gordo",
+    "vitola": "Toro Gordo",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Alfonso",
+    "line": "Clásico",
+    "vitola": "Corona Gorda",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Alfonso",
+    "line": "Clásico",
+    "vitola": "Robusto",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Alfonso",
+    "line": "Clásico",
+    "vitola": "Toro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Alfonso",
+    "line": "Gran Selección",
+    "vitola": "Double Robusto",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Alfonso",
+    "line": "Gran Selección",
+    "vitola": "Toro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Arturo Fuente",
+    "line": "Don Carlos 80 Aniversario",
+    "vitola": "Don Carlos 80 Aniversario",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Arturo Fuente",
+    "line": "Hemingway",
+    "vitola": "Corona Gorda",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Arturo Fuente",
+    "line": "Hemingway",
+    "vitola": "Robusto",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Arturo Fuente",
+    "line": "Hemingway",
+    "vitola": "Toro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Arturo Fuente",
+    "line": "OpusX",
+    "vitola": "Double Robusto",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Arturo Fuente",
+    "line": "OpusX",
+    "vitola": "Toro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Arturo Fuente",
+    "line": "Rosado Sungrown",
+    "vitola": "Corona Gorda",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Arturo Fuente",
+    "line": "Rosado Sungrown",
+    "vitola": "Robusto",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Arturo Fuente",
+    "line": "Rosado Sungrown",
+    "vitola": "Toro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Atabey",
+    "line": "Corona Gorda",
+    "vitola": "Corona Gorda",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Atabey",
+    "line": "Delirios Black",
+    "vitola": "Delirios Black",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Atabey",
+    "line": "Robusto",
+    "vitola": "Robusto",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Atabey",
+    "line": "Toro",
+    "vitola": "Toro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Avo",
+    "line": "Classic",
+    "vitola": "Corona Gorda",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Avo",
+    "line": "Classic",
+    "vitola": "Robusto",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Avo",
+    "line": "Classic",
+    "vitola": "Toro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Avo",
+    "line": "Syncro",
+    "vitola": "Toro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Avo",
+    "line": "XO",
+    "vitola": "Belicoso",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Avo",
+    "line": "XO",
+    "vitola": "Gran Toro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Avo",
+    "line": "XO",
+    "vitola": "Robusto",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Avo",
+    "line": "XO",
+    "vitola": "Toro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Bandolero",
+    "line": "Corona Gorda",
+    "vitola": "Corona Gorda",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Bandolero",
+    "line": "Robusto",
+    "vitola": "Robusto",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Bandolero",
+    "line": "Toro",
+    "vitola": "Toro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Bolivar",
+    "line": "Libertador",
+    "vitola": "Libertador",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Byron",
+    "line": "1850",
+    "vitola": "Corona Gorda",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Byron",
+    "line": "1850",
+    "vitola": "Robusto",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Byron",
+    "line": "1850",
+    "vitola": "Toro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Byron",
+    "line": "Gran Selección",
+    "vitola": "Double Robusto",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Byron",
+    "line": "Gran Selección",
+    "vitola": "Toro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Byron",
+    "line": "Oscuro 25 Anniversary",
+    "vitola": "Corona",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Camacho",
+    "line": "Connecticut",
+    "vitola": "Belicoso",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Camacho",
+    "line": "Connecticut",
+    "vitola": "Gran Toro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Camacho",
+    "line": "Connecticut",
+    "vitola": "Robusto",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Camacho",
+    "line": "Connecticut",
+    "vitola": "Toro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Cohiba",
+    "line": "Behike",
+    "vitola": "BHK 56",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Cohiba",
+    "line": "Majestuoso",
+    "vitola": "Majestuoso",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Cohiba",
+    "line": "Non-Cuban",
+    "vitola": "Non-Cuban",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Cohiba",
+    "line": "Royale",
+    "vitola": "Belicoso",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Cohiba",
+    "line": "Royale",
+    "vitola": "Robusto",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Cohiba",
+    "line": "Royale",
+    "vitola": "Toro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Cohiba",
+    "line": "Royale",
+    "vitola": "Toro Gordo",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Cohiba",
+    "line": "Sublimes",
+    "vitola": "Sublimes",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Davidoff",
+    "line": "Aniversario",
+    "vitola": "Corona Gorda",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Davidoff",
+    "line": "Aniversario",
+    "vitola": "Robusto",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Davidoff",
+    "line": "Aniversario",
+    "vitola": "Toro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Davidoff",
+    "line": "Escurio",
+    "vitola": "Belicoso",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Davidoff",
+    "line": "Escurio",
+    "vitola": "Gran Toro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Davidoff",
+    "line": "Escurio",
+    "vitola": "Toro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Davidoff",
+    "line": "Signature",
+    "vitola": "Corona Gorda",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Davidoff",
+    "line": "Signature",
+    "vitola": "Robusto",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Davidoff",
+    "line": "Signature",
+    "vitola": "Toro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Davidoff",
+    "line": "Yamasa",
+    "vitola": "Belicoso",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Davidoff",
+    "line": "Yamasa",
+    "vitola": "Gran Toro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Davidoff",
+    "line": "Yamasa",
+    "vitola": "Toro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Dunbarton Tobacco & Trust",
+    "line": "Sobremesa",
+    "vitola": "Belicoso",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Dunbarton Tobacco & Trust",
+    "line": "Sobremesa",
+    "vitola": "Robusto",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Dunbarton Tobacco & Trust",
+    "line": "Sobremesa",
+    "vitola": "Toro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Dunbarton Tobacco & Trust",
+    "line": "Sobremesa",
+    "vitola": "Toro Gordo",
+    "tier": "CHC"
+  },
+  {
+    "brand": "E.P. Carrillo",
+    "line": "Pledge",
+    "vitola": "Belicoso",
+    "tier": "CHC"
+  },
+  {
+    "brand": "E.P. Carrillo",
+    "line": "Pledge",
+    "vitola": "Robusto",
+    "tier": "CHC"
+  },
+  {
+    "brand": "E.P. Carrillo",
+    "line": "Pledge",
+    "vitola": "Toro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "E.P. Carrillo",
+    "line": "Pledge",
+    "vitola": "Toro Gordo",
+    "tier": "CHC"
+  },
+  {
+    "brand": "El Septimo",
+    "line": "Short Dream Topaz",
+    "vitola": "Short Dream Topaz",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Eladio Díaz",
+    "line": "Before & After",
+    "vitola": "Belicoso",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Eladio Díaz",
+    "line": "Before & After",
+    "vitola": "Robusto",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Eladio Díaz",
+    "line": "Before & After",
+    "vitola": "Toro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Eladio Díaz",
+    "line": "Before & After",
+    "vitola": "Toro Gordo",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Eladio Díaz",
+    "line": "LXXI",
+    "vitola": "LXXI",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Eladio Díaz",
+    "line": "LXXII",
+    "vitola": "LXXII",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Eladio Díaz",
+    "line": "LXXIII",
+    "vitola": "LXXIII",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Ferio Tego",
+    "line": "Timeless",
+    "vitola": "Corona Gorda",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Ferio Tego",
+    "line": "Timeless",
+    "vitola": "Robusto",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Ferio Tego",
+    "line": "Timeless",
+    "vitola": "Toro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Foundation",
+    "line": "Olmec",
+    "vitola": "Belicoso",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Foundation",
+    "line": "Olmec",
+    "vitola": "Robusto",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Foundation",
+    "line": "Olmec",
+    "vitola": "Toro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Foundation",
+    "line": "Olmec",
+    "vitola": "Toro Gordo",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Fratello",
+    "line": "Oro",
+    "vitola": "Belicoso",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Fratello",
+    "line": "Oro",
+    "vitola": "Gran Toro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Fratello",
+    "line": "Oro",
+    "vitola": "Robusto",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Fratello",
+    "line": "Oro",
+    "vitola": "Toro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "God of Fire",
+    "line": "Carlito",
+    "vitola": "Double Robusto",
+    "tier": "CHC"
+  },
+  {
+    "brand": "God of Fire",
+    "line": "Carlito",
+    "vitola": "Toro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "H. Upmann",
+    "line": "Magnum 56",
+    "vitola": "Magnum 56",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Hoyo de Monterrey",
+    "line": "Epicure de Luxe",
+    "vitola": "Epicure de Luxe",
+    "tier": "CHC"
+  },
+  {
+    "brand": "JC Newman",
+    "line": "Belicoso",
+    "vitola": "Belicoso",
+    "tier": "CHC"
+  },
+  {
+    "brand": "JC Newman",
+    "line": "Gran Toro",
+    "vitola": "Gran Toro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "JC Newman",
+    "line": "Robusto",
+    "vitola": "Robusto",
+    "tier": "CHC"
+  },
+  {
+    "brand": "JC Newman",
+    "line": "Toro",
+    "vitola": "Toro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Kelner",
+    "line": "80 Aniversario",
+    "vitola": "80 Aniversario",
+    "tier": "CHC"
+  },
+  {
+    "brand": "La Aurora",
+    "line": "107",
+    "vitola": "107",
+    "tier": "CHC"
+  },
+  {
+    "brand": "La Aurora",
+    "line": "107",
+    "vitola": "Toro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "La Aurora",
+    "line": "1903 Cameroon",
+    "vitola": "Corona Gorda",
+    "tier": "CHC"
+  },
+  {
+    "brand": "La Aurora",
+    "line": "1903 Cameroon",
+    "vitola": "Robusto",
+    "tier": "CHC"
+  },
+  {
+    "brand": "La Aurora",
+    "line": "1903 Cameroon",
+    "vitola": "Toro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "La Aurora",
+    "line": "Preferidos",
+    "vitola": "Belicoso",
+    "tier": "CHC"
+  },
+  {
+    "brand": "La Aurora",
+    "line": "Preferidos",
+    "vitola": "Gran Toro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "La Aurora",
+    "line": "Preferidos",
+    "vitola": "Robusto",
+    "tier": "CHC"
+  },
+  {
+    "brand": "La Aurora",
+    "line": "Preferidos",
+    "vitola": "Toro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "León Jimenes",
+    "line": "Connecticut No. 25",
+    "vitola": "Connecticut No. 25",
+    "tier": "CHC"
+  },
+  {
+    "brand": "León Jimenes",
+    "line": "Connecticut No. 25",
+    "vitola": "Corona Gorda",
+    "tier": "CHC"
+  },
+  {
+    "brand": "León Jimenes",
+    "line": "Connecticut No. 25",
+    "vitola": "Robusto",
+    "tier": "CHC"
+  },
+  {
+    "brand": "León Jimenes",
+    "line": "Connecticut No. 25",
+    "vitola": "Toro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "La Flor Dominicana",
+    "line": "Andalusian Bull",
+    "vitola": "Andalusian Bull",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Liga Privada",
+    "line": "No. 9",
+    "vitola": "Belicoso",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Liga Privada",
+    "line": "No. 9",
+    "vitola": "Toro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Liga Privada",
+    "line": "No. 9",
+    "vitola": "Toro Gordo",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Liga Privada",
+    "line": "T52",
+    "vitola": "Robusto",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Liga Privada",
+    "line": "T52",
+    "vitola": "Toro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Liga Privada",
+    "line": "T52",
+    "vitola": "Toro Gordo",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Montecristo",
+    "line": "C",
+    "vitola": "C",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Montecristo",
+    "line": "Corona Gorda",
+    "vitola": "Corona Gorda",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Montecristo",
+    "line": "Robusto",
+    "vitola": "Robusto",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Montecristo",
+    "line": "Toro",
+    "vitola": "Toro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "My Father",
+    "line": "The Judge",
+    "vitola": "Belicoso",
+    "tier": "CHC"
+  },
+  {
+    "brand": "My Father",
+    "line": "The Judge",
+    "vitola": "Robusto",
+    "tier": "CHC"
+  },
+  {
+    "brand": "My Father",
+    "line": "The Judge",
+    "vitola": "Toro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "My Father",
+    "line": "The Judge",
+    "vitola": "Toro Gordo",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Oliva",
+    "line": "Monticello",
+    "vitola": "Belicoso",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Oliva",
+    "line": "Monticello",
+    "vitola": "Gran Toro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Oliva",
+    "line": "Monticello",
+    "vitola": "Robusto",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Oliva",
+    "line": "Monticello",
+    "vitola": "Toro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Padron",
+    "line": "Maduro",
+    "vitola": "Maduro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Padron",
+    "line": "1926",
+    "vitola": "Belicoso",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Padron",
+    "line": "1926",
+    "vitola": "Robusto",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Padron",
+    "line": "1926",
+    "vitola": "Toro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Padron",
+    "line": "1926",
+    "vitola": "Toro Gordo",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Padron",
+    "line": "1964",
+    "vitola": "Torpedo",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Padron",
+    "line": "1964 Anniversary",
+    "vitola": "Belicoso",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Padron",
+    "line": "1964 Anniversary",
+    "vitola": "Robusto",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Padron",
+    "line": "1964 Anniversary",
+    "vitola": "Toro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Padron",
+    "line": "1964 Anniversary",
+    "vitola": "Toro Gordo",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Partagas",
+    "line": "Serie D Tubos",
+    "vitola": "Serie D Tubos",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Powstanie",
+    "line": "Wojtek",
+    "vitola": "Gran Perfecto",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Quesada",
+    "line": "Corona Gorda",
+    "vitola": "Corona Gorda",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Quesada",
+    "line": "Robusto",
+    "vitola": "Robusto",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Quesada",
+    "line": "Toro",
+    "vitola": "Toro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Romeo y Julieta",
+    "line": "Corona Gorda",
+    "vitola": "Corona Gorda",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Romeo y Julieta",
+    "line": "Robusto",
+    "vitola": "Robusto",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Romeo y Julieta",
+    "line": "Toro",
+    "vitola": "Toro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Room101",
+    "line": "Farce Connecticut",
+    "vitola": "Belicoso",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Room101",
+    "line": "Farce Connecticut",
+    "vitola": "Gran Toro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Room101",
+    "line": "Farce Connecticut",
+    "vitola": "Robusto",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Room101",
+    "line": "Farce Connecticut",
+    "vitola": "Toro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "San Cristobal",
+    "line": "Belicoso",
+    "vitola": "Belicoso",
+    "tier": "CHC"
+  },
+  {
+    "brand": "San Cristobal",
+    "line": "Gran Toro",
+    "vitola": "Gran Toro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "San Cristobal",
+    "line": "Robusto",
+    "vitola": "Robusto",
+    "tier": "CHC"
+  },
+  {
+    "brand": "San Cristobal",
+    "line": "Toro",
+    "vitola": "Toro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Sin Compromiso",
+    "line": "Belicoso",
+    "vitola": "Belicoso",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Sin Compromiso",
+    "line": "Robusto",
+    "vitola": "Robusto",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Sin Compromiso",
+    "line": "Toro",
+    "vitola": "Toro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Sin Compromiso",
+    "line": "Toro Gordo",
+    "vitola": "Toro Gordo",
+    "tier": "CHC"
+  },
+  {
+    "brand": "The T3ST",
+    "line": "Robusto",
+    "vitola": "Robusto",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Trinidad",
+    "line": "Belicoso",
+    "vitola": "Belicoso",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Trinidad",
+    "line": "Gran Toro",
+    "vitola": "Gran Toro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Trinidad",
+    "line": "Robusto",
+    "vitola": "Robusto",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Trinidad",
+    "line": "Robusto Extra 2008",
+    "vitola": "Robusto Extra 2008",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Trinidad",
+    "line": "Topes",
+    "vitola": "Topes",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Trinidad",
+    "line": "Toro",
+    "vitola": "Toro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "West Tampa",
+    "line": "White",
+    "vitola": "Belicoso",
+    "tier": "CHC"
+  },
+  {
+    "brand": "West Tampa",
+    "line": "White",
+    "vitola": "Gran Toro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "West Tampa",
+    "line": "White",
+    "vitola": "Robusto",
+    "tier": "CHC"
+  },
+  {
+    "brand": "West Tampa",
+    "line": "White",
+    "vitola": "Toro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Zino",
+    "line": "Nicaragua",
+    "vitola": "Belicoso",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Zino",
+    "line": "Nicaragua",
+    "vitola": "Gran Toro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Zino",
+    "line": "Nicaragua",
+    "vitola": "Robusto",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Zino",
+    "line": "Nicaragua",
+    "vitola": "Toro",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Zino",
+    "line": "Platinum",
+    "vitola": "Corona Gorda",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Zino",
+    "line": "Platinum",
+    "vitola": "Robusto",
+    "tier": "CHC"
+  },
+  {
+    "brand": "Zino",
+    "line": "Platinum",
+    "vitola": "Toro",
+    "tier": "CHC"
   }
 ]

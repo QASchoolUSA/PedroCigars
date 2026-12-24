@@ -34,6 +34,55 @@ public struct CigarPairing: Identifiable, Hashable, Sendable {
     }
 }
 
+public struct PairingBarDrink: Identifiable, Hashable, Sendable {
+    public var id: String { name }
+    public var name: String
+    public var category: String
+    public var intensity: Int?
+    public var body: Int?
+    public var tags: [String]
+
+    public var isScorable: Bool {
+        intensity != nil && body != nil && !tags.isEmpty
+    }
+}
+
+public struct PairingHumidorCigar: Identifiable, Hashable, Sendable {
+    public var id: String { name }
+    public var name: String
+    public var origin: String
+    public var intensity: Int?
+    public var body: Int?
+    public var tags: [String]
+    public var notes: String
+
+    public var isScorable: Bool {
+        intensity != nil && body != nil && !tags.isEmpty
+    }
+}
+
+public struct CHCArchivePairing: Identifiable, Hashable, Sendable {
+    public var id: String
+    public var cigar: String
+    public var drink: String
+    public var category: String
+    public var format: String?
+    public var season: String?
+    public var status: String
+    public var score: Double?
+    public var scale: Double?
+    public var note: String
+    public var sourceLabel: String
+}
+
+public struct DrinkCigarMatch: Identifiable, Hashable, Sendable {
+    public var id: String
+    public var cigar: String
+    public var score: Double?
+    public var note: String
+    public var sourceLabel: String
+}
+
 /// Loads CHC pairing archive + seed profiles and recommends drinks for a cigar.
 public final class CigarPairingService: @unchecked Sendable {
     public static let shared = CigarPairingService()
@@ -105,6 +154,91 @@ public final class CigarPairingService: @unchecked Sendable {
             }
         }
         return Array(results.prefix(limit))
+    }
+
+    public var barDrinks: [PairingBarDrink] {
+        seedDrinks.map {
+            PairingBarDrink(
+                name: $0.name,
+                category: $0.category,
+                intensity: $0.intensity,
+                body: $0.body,
+                tags: $0.tags
+            )
+        }
+    }
+
+    public var humidorReferences: [PairingHumidorCigar] {
+        seedCigars.map {
+            PairingHumidorCigar(
+                name: $0.name,
+                origin: $0.origin,
+                intensity: $0.intensity,
+                body: $0.body,
+                tags: $0.tags,
+                notes: $0.notes
+            )
+        }
+    }
+
+    public var archivePairings: [CHCArchivePairing] {
+        records.map(archivePairing(from:))
+    }
+
+    public var bookPairings: [CHCArchivePairing] {
+        archivePairings.filter { $0.status == "book" }
+    }
+
+    public var calendarPairings: [CHCArchivePairing] {
+        archivePairings.filter { $0.status != "book" }
+    }
+
+    public func drink(named name: String) -> PairingBarDrink? {
+        let key = Self.normalize(name)
+        return barDrinks.first { Self.normalize($0.name) == key }
+            ?? barDrinks.first { Self.normalize($0.name).contains(key) || key.contains(Self.normalize($0.name)) }
+    }
+
+    public func cigars(forDrink drinkName: String, limit: Int = 6) -> [DrinkCigarMatch] {
+        let key = Self.normalize(drinkName)
+        var matches: [DrinkCigarMatch] = records.compactMap { record in
+            let drinkKey = Self.normalize(record.drink)
+            guard drinkKey == key || drinkKey.contains(key) || key.contains(drinkKey) else { return nil }
+            let archive = archivePairing(from: record)
+            return DrinkCigarMatch(
+                id: archive.id,
+                cigar: record.cigar,
+                score: record.score,
+                note: archive.note,
+                sourceLabel: archive.sourceLabel
+            )
+        }
+        .uniqued(by: { Self.normalize($0.cigar) })
+
+        if matches.count < limit, let drink = seedDrinks.first(where: { Self.normalize($0.name) == key || Self.normalize($0.name).contains(key) }) {
+            let estimated: [DrinkCigarMatch] = seedCigars.compactMap { cigar in
+                guard let estimate = Self.estimate(cigar, drink) else { return nil }
+                let complementText = estimate.complements.isEmpty
+                    ? "Balance first: structure with structure, sweetness as a tool."
+                    : "Shared structure with \(estimate.complements.joined(separator: ", "))."
+                return DrinkCigarMatch(
+                    id: "estimate-\(Self.normalize(cigar.name))",
+                    cigar: cigar.name,
+                    score: (estimate.score * 10).rounded() / 10,
+                    note: complementText,
+                    sourceLabel: estimate.score >= 8.5 ? "CHC estimate · undisputed range" : "CHC estimate"
+                )
+            }
+            .sorted { ($0.score ?? 0) > ($1.score ?? 0) }
+
+            let seen = Set(matches.map { Self.normalize($0.cigar) })
+            for match in estimated where matches.count < limit {
+                if seen.contains(Self.normalize(match.cigar)) { continue }
+                matches.append(match)
+            }
+        }
+
+        return Array(matches.prefix(limit))
     }
 
     // MARK: - Matching
@@ -219,6 +353,23 @@ public final class CigarPairingService: @unchecked Sendable {
                 isArchiveMatch: false
             )
         }
+    }
+
+    private func archivePairing(from record: ArchiveRecord) -> CHCArchivePairing {
+        let pairing = pairing(from: record, archiveMatch: true)
+        return CHCArchivePairing(
+            id: pairing.id,
+            cigar: record.cigar,
+            drink: record.drink,
+            category: pairing.category,
+            format: record.format,
+            season: record.season.map(Self.englishSeason),
+            status: record.status,
+            score: record.score,
+            scale: record.scale,
+            note: pairing.note,
+            sourceLabel: pairing.sourceLabel
+        )
     }
 
     private func pairing(from record: ArchiveRecord, archiveMatch: Bool) -> CigarPairing {

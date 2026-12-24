@@ -159,6 +159,13 @@ struct ProfileView: View {
                     "Worth",
                     value: MoneyFormat.dollars(appState.portfolioValueCents(humidors: humidors))
                 )
+
+                NavigationLink {
+                    PairingsView()
+                } label: {
+                    metaRow("Pairings", value: "CHC bar")
+                }
+                .buttonStyle(.plain)
             }
         }
     }

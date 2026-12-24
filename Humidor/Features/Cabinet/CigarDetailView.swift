@@ -234,12 +234,21 @@ struct CigarDetailView: View {
             vitola: item.vitola,
             wrapper: item.wrapper,
             country: item.country,
-            strength: catalog?.strength
+            strength: catalog?.strength,
+            limit: 6
         )
         return VStack(alignment: .leading, spacing: 12) {
-            Text("Pairings")
+            HStack(alignment: .firstTextBaseline) {
+                Text("Pairings")
+                    .font(HumidorFont.body(.caption, weight: .medium))
+                    .foregroundStyle(HumidorTheme.muted)
+                Spacer(minLength: 8)
+                NavigationLink("CHC bar") {
+                    PairingsView()
+                }
                 .font(HumidorFont.body(.caption, weight: .medium))
-                .foregroundStyle(HumidorTheme.muted)
+                .foregroundStyle(HumidorTheme.brass)
+            }
             Text("Drinks that sit with this cigar — scotch, cognac, rum, and similar.")
                 .font(HumidorFont.body(.subheadline))
                 .foregroundStyle(HumidorTheme.mist)
@@ -278,7 +287,6 @@ struct CigarDetailView: View {
         .padding(HumidorTheme.cardPadding)
         .frame(maxWidth: .infinity, alignment: .leading)
         .background(HumidorCardBackground(radius: HumidorTheme.panelRadius))
-        .accessibilityElement(children: .combine)
     }
 
     private func save() {

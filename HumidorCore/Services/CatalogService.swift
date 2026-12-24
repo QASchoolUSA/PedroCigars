@@ -6,15 +6,21 @@ public final class CatalogService: @unchecked Sendable {
 
     private let cigars: [CatalogCigar]
     private let barcodeMap: [String: UUID]
+    private let chcAliases: [String: [UUID]]
 
     public init(cigars: [CatalogCigar]? = nil) {
-        let seeded = cigars ?? Self.seedCatalog()
+        let identity = cigars == nil ? Self.loadCHCIdentity() : CHCIdentityFile(cigars: [], aliases: [])
+        var seeded = cigars ?? Self.seedCatalog()
+        if cigars == nil {
+            seeded = Self.merge(seeded, with: identity.cigars)
+        }
         self.cigars = seeded
         var map: [String: UUID] = [:]
         for (code, cigar) in Self.seedBarcodes(catalog: seeded) {
             map[code] = cigar.id
         }
         self.barcodeMap = map
+        self.chcAliases = Self.aliasMap(identity.aliases, catalog: seeded)
     }
 
     public var all: [CatalogCigar] { cigars }
@@ -24,14 +30,28 @@ public final class CatalogService: @unchecked Sendable {
     }
 
     public func search(_ query: String, limit: Int = 20) -> [CigarMatchCandidate] {
-        let q = query.trimmingCharacters(in: .whitespacesAndNewlines).lowercased()
+        let q = Self.normalize(query)
         guard !q.isEmpty else { return [] }
 
-        let tokens = q.split(separator: " ").map(String.init)
-        var scored: [CigarMatchCandidate] = []
+        var scored: [UUID: CigarMatchCandidate] = [:]
+        if let aliasIDs = chcAliases[q] {
+            for (index, id) in aliasIDs.enumerated() {
+                guard let cigar = cigar(id: id) else { continue }
+                scored[id] = CigarMatchCandidate(
+                    cigar: cigar,
+                    score: 4.0 - Double(index) * 0.01,
+                    reason: "CHC name"
+                )
+            }
+        }
 
+        let tokens = q.split(separator: " ").map(String.init)
         for cigar in cigars {
-            let hay = cigar.searchText
+            let hay = Self.normalize(
+                [cigar.brand, cigar.line, cigar.vitola, cigar.wrapper, cigar.country, cigar.strength]
+                    .compactMap { $0 }
+                    .joined(separator: " ")
+            )
             var score = 0.0
             var hits = 0
             for token in tokens {
@@ -39,16 +59,22 @@ public final class CatalogService: @unchecked Sendable {
                     hits += 1
                     score += token.count >= 4 ? 1.2 : 0.8
                 }
-                if cigar.brand.lowercased().hasPrefix(token) { score += 0.6 }
-                if cigar.line.lowercased().hasPrefix(token) { score += 0.5 }
+                if Self.normalize(cigar.brand).hasPrefix(token) { score += 0.6 }
+                if Self.normalize(cigar.line).hasPrefix(token) { score += 0.5 }
             }
             if hits == 0 { continue }
             score += Double(hits) / Double(tokens.count)
             if hay == q { score += 2 }
-            scored.append(CigarMatchCandidate(cigar: cigar, score: score, reason: "Catalog search"))
+            if let existing = scored[cigar.id] {
+                if score > existing.score {
+                    scored[cigar.id] = CigarMatchCandidate(cigar: cigar, score: score, reason: existing.reason)
+                }
+            } else {
+                scored[cigar.id] = CigarMatchCandidate(cigar: cigar, score: score, reason: "Catalog search")
+            }
         }
 
-        return scored.sorted { $0.score > $1.score }.prefix(limit).map { $0 }
+        return scored.values.sorted { $0.score > $1.score }.prefix(limit).map { $0 }
     }
 
     public func resolveBarcode(_ code: String) -> [CigarMatchCandidate] {
@@ -59,11 +85,22 @@ public final class CatalogService: @unchecked Sendable {
 
     public func resolveOCRTexts(_ texts: [String], aliases: [String: UUID] = [:]) -> [CigarMatchCandidate] {
         var results: [UUID: CigarMatchCandidate] = [:]
+        let probes = texts + [texts.joined(separator: " ")]
 
-        for text in texts {
-            let normalized = text.lowercased()
+        for text in probes {
+            let normalized = text.trimmingCharacters(in: .whitespacesAndNewlines).lowercased()
             if let aliasId = aliases[normalized], let cigar = cigar(id: aliasId) {
                 results[cigar.id] = CigarMatchCandidate(cigar: cigar, score: 0.98, reason: "Learned alias")
+                continue
+            }
+            let folded = Self.normalize(text)
+            if let chcIDs = chcAliases[folded] {
+                for id in chcIDs {
+                    guard let cigar = cigar(id: id) else { continue }
+                    let candidate = CigarMatchCandidate(cigar: cigar, score: 0.99, reason: "CHC name")
+                    if let existing = results[cigar.id], existing.score >= candidate.score { continue }
+                    results[cigar.id] = candidate
+                }
                 continue
             }
             for candidate in search(text, limit: 5) {
@@ -83,6 +120,17 @@ public final class CatalogService: @unchecked Sendable {
         }
 
         return results.values.sorted { $0.score > $1.score }.prefix(8).map { $0 }
+    }
+
+    /// Fold accents, punctuation, and OpusX spelling so CHC names and band OCR share one key.
+    public static func normalize(_ value: String) -> String {
+        var folded = value.folding(options: [.diacriticInsensitive, .caseInsensitive], locale: Locale(identifier: "en_US_POSIX"))
+        folded = folded.replacingOccurrences(of: "’", with: "'")
+        folded = folded.replacingOccurrences(of: "opusx", with: "opus x")
+        folded = folded.replacingOccurrences(of: "[^a-z0-9]+", with: " ", options: .regularExpression)
+        return folded
+            .replacingOccurrences(of: "\\s+", with: " ", options: .regularExpression)
+            .trimmingCharacters(in: .whitespacesAndNewlines)
     }
 
     // MARK: - Seed data
@@ -294,4 +342,84 @@ public final class CatalogService: @unchecked Sendable {
             return (code, cigar)
         }
     }
+
+    private static func merge(_ base: [CatalogCigar], with extra: [CHCIdentityCigar]) -> [CatalogCigar] {
+        var merged = base
+        var seen = Set(base.map { skuKey(brand: $0.brand, line: $0.line, vitola: $0.vitola) })
+        for row in extra {
+            let key = skuKey(brand: row.brand, line: row.line, vitola: row.vitola)
+            guard seen.insert(key).inserted else { continue }
+            merged.append(
+                CatalogCigar(
+                    id: StableUUID.cigarID(brand: row.brand, line: row.line, vitola: row.vitola),
+                    brand: row.brand,
+                    line: row.line,
+                    vitola: row.vitola,
+                    lengthInches: row.lengthInches,
+                    ringGauge: row.ringGauge,
+                    wrapper: row.wrapper,
+                    country: row.country,
+                    strength: row.strength
+                )
+            )
+        }
+        return merged
+    }
+
+    private static func aliasMap(_ aliases: [CHCIdentityAlias], catalog: [CatalogCigar]) -> [String: [UUID]] {
+        var bySKU: [String: UUID] = [:]
+        for cigar in catalog {
+            bySKU[skuKey(brand: cigar.brand, line: cigar.line, vitola: cigar.vitola)] = cigar.id
+        }
+        var map: [String: [UUID]] = [:]
+        for alias in aliases {
+            let key = normalize(alias.name)
+            let sku = skuKey(brand: alias.brand, line: alias.line, vitola: alias.vitola)
+            guard !key.isEmpty, let id = bySKU[sku] else { continue }
+            if map[key, default: []].contains(id) { continue }
+            map[key, default: []].append(id)
+        }
+        return map
+    }
+
+    private static func skuKey(brand: String, line: String, vitola: String) -> String {
+        [normalize(brand), normalize(line), normalize(vitola)].joined(separator: "|")
+    }
+
+    private static func loadCHCIdentity() -> CHCIdentityFile {
+        let bundles = [Bundle.main, Bundle(for: CatalogBundleToken.self)]
+        for bundle in bundles {
+            guard let url = bundle.url(forResource: "chc_cigar_identity", withExtension: "json"),
+                  let data = try? Data(contentsOf: url),
+                  let decoded = try? JSONDecoder().decode(CHCIdentityFile.self, from: data)
+            else { continue }
+            return decoded
+        }
+        return CHCIdentityFile(cigars: [], aliases: [])
+    }
+}
+
+private final class CatalogBundleToken {}
+
+private struct CHCIdentityFile: Codable {
+    var cigars: [CHCIdentityCigar]
+    var aliases: [CHCIdentityAlias]
+}
+
+private struct CHCIdentityCigar: Codable {
+    var brand: String
+    var line: String
+    var vitola: String
+    var lengthInches: Double?
+    var ringGauge: Int?
+    var wrapper: String?
+    var country: String?
+    var strength: String?
+}
+
+private struct CHCIdentityAlias: Codable {
+    var name: String
+    var brand: String
+    var line: String
+    var vitola: String
 }

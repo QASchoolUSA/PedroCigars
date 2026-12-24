@@ -11,8 +11,10 @@
 		0F0C4AF25058869CC2973D4E /* DomainModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8CD932DF84DF6FB4D89438F3 /* DomainModels.swift */; };
 		0F4ABB50566E7C4AF3E35230 /* AuthView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A32E2D74852BD104046A2AE9 /* AuthView.swift */; };
 		116A6A09D817CD4C6136FC73 /* WorthView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74FB042ECE0EC713B801A983 /* WorthView.swift */; };
+		142CE4B02F893897E69F943A /* PairingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF927CC4A93587B73D32F5C2 /* PairingsView.swift */; };
 		14961302D3DE4D2BE6967E6C /* HumidorDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82E4DFCB3FD373ACE0FADE26 /* HumidorDetailView.swift */; };
 		194ABD83144E0FB18BE3E90F /* WorthDisplaySettingsSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = E54E7DC86A7E0C48837F7DC8 /* WorthDisplaySettingsSheet.swift */; };
+		26BE9857C4434C7E5E328E6A /* chc_cigar_identity.json in Resources */ = {isa = PBXBuildFile; fileRef = 022C77DD0BB5FBC670095709 /* chc_cigar_identity.json */; };
 		297170D751A33F1997436FDA /* SmokePlateA.png in Resources */ = {isa = PBXBuildFile; fileRef = EA64B46EBAAE5036A50C530D /* SmokePlateA.png */; };
 		2E95D5A3B29D32A9E3C38804 /* SensorPairingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FADD1B74E7AA59C792A927D3 /* SensorPairingView.swift */; };
 		3047221D06A29C4887F1F788 /* chc_pairing_seeds.json in Resources */ = {isa = PBXBuildFile; fileRef = 80180B67A30CBED527DFA6EE /* chc_pairing_seeds.json */; };
@@ -80,6 +82,7 @@
 
 /* Begin PBXFileReference section */
 		01A7998FF6BBEF6C01543DB7 /* SupabaseREST.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupabaseREST.swift; sourceTree = "<group>"; };
+		022C77DD0BB5FBC670095709 /* chc_cigar_identity.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = chc_cigar_identity.json; sourceTree = "<group>"; };
 		08459CF93EA0BDC039906A58 /* SmokePlume.metal */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.metal; path = SmokePlume.metal; sourceTree = "<group>"; };
 		0C58F5D4168997FD60B8BC63 /* SmokePlumeMetalResources.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmokePlumeMetalResources.swift; sourceTree = "<group>"; };
 		13F31642C609A5D175C1CAC7 /* LeaderboardService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LeaderboardService.swift; sourceTree = "<group>"; };
@@ -120,6 +123,7 @@
 		AF8526311234B078A1D1A1C0 /* WelcomeTourView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WelcomeTourView.swift; sourceTree = "<group>"; };
 		B28034D4949EB43763620979 /* CigarPhoto.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CigarPhoto.swift; sourceTree = "<group>"; };
 		B4CE2EF2FC4188A742581245 /* SmokeCelebrationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmokeCelebrationView.swift; sourceTree = "<group>"; };
+		BF927CC4A93587B73D32F5C2 /* PairingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PairingsView.swift; sourceTree = "<group>"; };
 		C3233D8B9968F679927D32B1 /* VisualFingerprintService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VisualFingerprintService.swift; sourceTree = "<group>"; };
 		C43C94A0C435DBF649F89531 /* .gitkeep */ = {isa = PBXFileReference; path = .gitkeep; sourceTree = "<group>"; };
 		C66BF63947D49269E273649C /* CigarBandEmbedding.mlmodel */ = {isa = PBXFileReference; lastKnownFileType = file.mlmodel; path = CigarBandEmbedding.mlmodel; sourceTree = "<group>"; };
@@ -222,6 +226,14 @@
 				FADD1B74E7AA59C792A927D3 /* SensorPairingView.swift */,
 			);
 			path = Cabinet;
+			sourceTree = "<group>";
+		};
+		4D439F2020509A36839E22DA /* Pairings */ = {
+			isa = PBXGroup;
+			children = (
+				BF927CC4A93587B73D32F5C2 /* PairingsView.swift */,
+			);
+			path = Pairings;
 			sourceTree = "<group>";
 		};
 		50B19E0AD7DCCB0BA143C2FB /* Worth */ = {
@@ -348,6 +360,7 @@
 				3D3685F7A88C3D30E16C0770 /* Cabinet */,
 				311B51E1D89025D67F75FBC0 /* Main */,
 				DDD667806833D3C45E0B1BEA /* Onboarding */,
+				4D439F2020509A36839E22DA /* Pairings */,
 				E49F1FAC988B5578FE5E73A5 /* Profile */,
 				2601C208DB2392E8429BC73A /* Ranks */,
 				50B19E0AD7DCCB0BA143C2FB /* Worth */,
@@ -376,6 +389,7 @@
 			isa = PBXGroup;
 			children = (
 				F4FAD466AAE1C9E0C54C953D /* catalog_note.txt */,
+				022C77DD0BB5FBC670095709 /* chc_cigar_identity.json */,
 				F5B03698B978AE08DEB9D85B /* chc_pairing_archive.json */,
 				80180B67A30CBED527DFA6EE /* chc_pairing_seeds.json */,
 			);
@@ -486,6 +500,7 @@
 				297170D751A33F1997436FDA /* SmokePlateA.png in Resources */,
 				3AC3EDBBCF2B4C7EEDF406B2 /* SmokePlateB.png in Resources */,
 				D5C77125BF47104FFB613795 /* catalog_note.txt in Resources */,
+				26BE9857C4434C7E5E328E6A /* chc_cigar_identity.json in Resources */,
 				C7A37646AE99C6123AC658D2 /* chc_pairing_archive.json in Resources */,
 				3047221D06A29C4887F1F788 /* chc_pairing_seeds.json in Resources */,
 			);
@@ -532,6 +547,7 @@
 				3CA9B8B9E4426664026FECE7 /* HumidorMotion.swift in Sources */,
 				B56BD631E193666AFCC5D44D /* LeaderboardService.swift in Sources */,
 				056180E5879A78DD4F660CE0 /* MainTabView.swift in Sources */,
+				142CE4B02F893897E69F943A /* PairingsView.swift in Sources */,
 				78FBFCD1245C4713B1FB2E9A /* PriceService.swift in Sources */,
 				EF4D0A40133C945C6A460AA3 /* ProfileView.swift in Sources */,
 				ABAD1A27B5C9E2DE7B6C3B30 /* RanksView.swift in Sources */,
@@ -650,7 +666,6 @@
 				ENABLE_TESTABILITY = YES;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = Humidor/Info.plist;
-				CODE_SIGN_ENTITLEMENTS = Humidor/Humidor.entitlements;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -673,7 +688,6 @@
 				ENABLE_TESTABILITY = YES;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = Humidor/Info.plist;
-				CODE_SIGN_ENTITLEMENTS = Humidor/Humidor.entitlements;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",

@@ -125,7 +125,7 @@
 		8CD932DF84DF6FB4D89438F3 /* DomainModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DomainModels.swift; sourceTree = "<group>"; };
 		8DA6CBF82747C6660978BEE3 /* HumidorMotion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HumidorMotion.swift; sourceTree = "<group>"; };
 		91033F68A039A4F23146BAA9 /* WorthLayoutPreferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorthLayoutPreferences.swift; sourceTree = "<group>"; };
-		934B06073E73C3BBD276A7BF /* Humidor.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Humidor.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		934B06073E73C3BBD276A7BF /* PedroCigars.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = PedroCigars.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		93F68E847AB53750F50F25D0 /* SwiftDataModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftDataModels.swift; sourceTree = "<group>"; };
 		969EB31ACFB2C52A6BF2546A /* BandPhotoCaptureView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BandPhotoCaptureView.swift; sourceTree = "<group>"; };
 		9C13185B693F346B4CEECBB7 /* AuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthService.swift; sourceTree = "<group>"; };
@@ -345,7 +345,7 @@
 		9EE22099360F9C7C8C2AF9A1 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				934B06073E73C3BBD276A7BF /* Humidor.app */,
+				934B06073E73C3BBD276A7BF /* PedroCigars.app */,
 				5EA5FB3717D15FDB6FCC7925 /* HumidorTests.xctest */,
 			);
 			name = Products;
@@ -476,7 +476,7 @@
 			packageProductDependencies = (
 			);
 			productName = Humidor;
-			productReference = 934B06073E73C3BBD276A7BF /* Humidor.app */;
+			productReference = 934B06073E73C3BBD276A7BF /* PedroCigars.app */;
 			productType = "com.apple.product-type.application";
 		};
 		57E542E9F51EDC420F46B625 /* HumidorTests */ = {

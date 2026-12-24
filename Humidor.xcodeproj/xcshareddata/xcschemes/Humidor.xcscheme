@@ -17,7 +17,7 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "1AB4400C0DCD704E67465C73"
-               BuildableName = "Humidor.app"
+               BuildableName = "PedroCigars.app"
                BlueprintName = "Humidor"
                ReferencedContainer = "container:Humidor.xcodeproj">
             </BuildableReference>
@@ -48,7 +48,7 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "1AB4400C0DCD704E67465C73"
-            BuildableName = "Humidor.app"
+            BuildableName = "PedroCigars.app"
             BlueprintName = "Humidor"
             ReferencedContainer = "container:Humidor.xcodeproj">
          </BuildableReference>
@@ -84,7 +84,7 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "1AB4400C0DCD704E67465C73"
-            BuildableName = "Humidor.app"
+            BuildableName = "PedroCigars.app"
             BlueprintName = "Humidor"
             ReferencedContainer = "container:Humidor.xcodeproj">
          </BuildableReference>
@@ -103,7 +103,7 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "1AB4400C0DCD704E67465C73"
-            BuildableName = "Humidor.app"
+            BuildableName = "PedroCigars.app"
             BlueprintName = "Humidor"
             ReferencedContainer = "container:Humidor.xcodeproj">
          </BuildableReference>

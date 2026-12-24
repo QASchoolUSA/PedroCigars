@@ -163,6 +163,58 @@ public final class CHCNotebookStore: ObservableObject {
         save()
     }
 
+    /// Adds a cigar from barcode, band photo, catalog search, or manual entry.
+    /// An existing name is marked available and its quantity is increased.
+    @discardableResult
+    public func addCigar(
+        name: String,
+        category: String = "",
+        quantity: Int = 1,
+        notes: String = "",
+        pairingService: CigarPairingService = .shared
+    ) -> (item: CHCNotebookItem, incremented: Bool) {
+        let trimmed = name.trimmingCharacters(in: .whitespacesAndNewlines)
+        let profile = pairingService.reference(matching: trimmed)
+        let resolvedName = profile?.name ?? trimmed
+        let key = CigarPairingService.normalize(resolvedName)
+
+        if let index = notebook.cigars.firstIndex(where: { CigarPairingService.normalize($0.name) == key }) {
+            var existing = notebook.cigars[index]
+            let current = Int(existing.quantity) ?? 0
+            existing.quantity = String(max(1, current + max(1, quantity)))
+            existing.active = true
+            notebook.cigars[index] = existing
+            save()
+            return (existing, true)
+        }
+
+        let item = CHCNotebookItem(
+            id: UUID().uuidString.lowercased(),
+            name: resolvedName,
+            category: {
+                let fromProfile = profile?.origin.trimmingCharacters(in: .whitespacesAndNewlines) ?? ""
+                if !fromProfile.isEmpty { return fromProfile }
+                return category.trimmingCharacters(in: .whitespacesAndNewlines)
+            }(),
+            intensity: profile?.intensity.map(Double.init),
+            body: profile?.body.map(Double.init),
+            tags: profile?.tags ?? [],
+            notes: {
+                let extra = notes.trimmingCharacters(in: .whitespacesAndNewlines)
+                if !extra.isEmpty { return extra }
+                return profile?.notes ?? ""
+            }(),
+            active: true,
+            quantity: String(max(1, quantity)),
+            source: "new",
+            profile: profile == nil ? "user" : "estimate",
+            abv: nil
+        )
+        notebook.cigars.append(item)
+        save()
+        return (item, false)
+    }
+
     public func deleteItem(id: String, kind: CHCInventoryKind) {
         switch kind {
         case .cigars:

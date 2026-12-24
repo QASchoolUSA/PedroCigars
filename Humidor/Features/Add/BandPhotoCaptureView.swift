@@ -25,25 +25,25 @@ struct BandPhotoCaptureView: View {
     var body: some View {
         NavigationStack {
             ZStack {
-                HumidorBackground()
+                CHCTheme.bg.ignoresSafeArea()
                 VStack(spacing: 16) {
-                    Text("Photograph the band")
-                        .font(HumidorFont.display(24, weight: .medium))
-                        .foregroundStyle(HumidorTheme.ash)
+                    Text("Photograph the ring")
+                        .font(HumidorFont.display(.title2, weight: .medium))
+                        .foregroundStyle(CHCTheme.text)
                     Text(image == nil
                          ? "Center the ring in the guide. A plain, contrasting surface helps lift the stick from the background — all processing stays on this phone."
                          : "Pinch and drag so the band sits in the guide, then identify.")
-                        .font(HumidorFont.body(14))
-                        .foregroundStyle(HumidorTheme.mist)
+                        .font(HumidorFont.body(.subheadline))
+                        .foregroundStyle(CHCTheme.muted)
                         .multilineTextAlignment(.center)
 
                     ZStack {
                         RoundedRectangle(cornerRadius: HumidorTheme.panelRadius, style: .continuous)
-                            .fill(HumidorTheme.smoke)
+                            .fill(CHCTheme.panel)
                             .frame(height: previewHeight)
                             .overlay(
                                 RoundedRectangle(cornerRadius: HumidorTheme.panelRadius, style: .continuous)
-                                    .stroke(HumidorTheme.hairline, lineWidth: 1)
+                                    .stroke(CHCTheme.line, lineWidth: 1)
                             )
 
                         if let image {
@@ -57,10 +57,10 @@ struct BandPhotoCaptureView: View {
                             VStack(spacing: 10) {
                                 Image(systemName: "camera.viewfinder")
                                     .font(.system(size: 36, weight: .light))
-                                    .foregroundStyle(HumidorTheme.muted)
-                                Text("Band facing the lens, good light")
-                                    .font(HumidorFont.body(14))
-                                    .foregroundStyle(HumidorTheme.mist)
+                                    .foregroundStyle(CHCTheme.muted)
+                                Text("Ring facing the lens, good light")
+                                    .font(HumidorFont.body(.subheadline))
+                                    .foregroundStyle(CHCTheme.muted)
                             }
                         }
 
@@ -133,15 +133,15 @@ struct BandPhotoCaptureView: View {
                 }
                 .padding(HumidorTheme.pagePadding)
             }
-            .navigationTitle("Photo")
+            .navigationTitle("Cigar ring")
             .navigationBarTitleDisplayMode(.inline)
-            .humidorNavigationChrome()
+            .chcNavigationChrome()
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) {
                     Button("Close") { dismiss() }
                 }
             }
-            .confirmationDialog("Cigar band photo", isPresented: $showSourcePicker, titleVisibility: .visible) {
+            .confirmationDialog("Cigar ring photo", isPresented: $showSourcePicker, titleVisibility: .visible) {
                 if UIImagePickerController.isSourceTypeAvailable(.camera) {
                     Button("Take photo") {
                         showCameraPicker = true
@@ -349,7 +349,7 @@ struct BandCropGuide: View {
                     .stroke(HumidorTheme.brass, style: StrokeStyle(lineWidth: 1.5, dash: [6, 4]))
                     .frame(width: band.width, height: band.height)
 
-                Text("Align band here")
+                Text("Align ring here")
                     .font(HumidorFont.body(11, weight: .medium))
                     .foregroundStyle(HumidorTheme.ash)
                     .padding(.horizontal, 8)

@@ -82,12 +82,12 @@ struct BarcodeScannerView_Fallback: View {
     var body: some View {
         NavigationStack {
             ZStack {
-                HumidorBackground()
+                CHCTheme.bg.ignoresSafeArea()
                 ScrollView {
-                    VStack(alignment: .leading, spacing: HumidorTheme.groupGap) {
+                    VStack(alignment: .leading, spacing: 16) {
                         Text("Choose a demo barcode")
                             .font(HumidorFont.body(.subheadline))
-                            .foregroundStyle(HumidorTheme.mist)
+                            .foregroundStyle(CHCTheme.muted)
 
                         VStack(spacing: HumidorTheme.rowGap) {
                             ForEach(demos, id: \.0) { code, label in
@@ -98,17 +98,22 @@ struct BarcodeScannerView_Fallback: View {
                                         VStack(alignment: .leading, spacing: 4) {
                                             Text(label)
                                                 .font(HumidorFont.body(.subheadline, weight: .medium))
-                                                .foregroundStyle(HumidorTheme.ash)
+                                                .foregroundStyle(CHCTheme.text)
                                             Text(code)
                                                 .font(HumidorFont.mono(.caption))
-                                                .foregroundStyle(HumidorTheme.muted)
+                                                .foregroundStyle(CHCTheme.muted)
                                         }
                                         Spacer()
                                         Image(systemName: "barcode")
-                                            .foregroundStyle(HumidorTheme.brass)
+                                            .foregroundStyle(CHCTheme.gold)
                                     }
-                                    .padding(HumidorTheme.cardPadding)
-                                    .background(HumidorCardBackground())
+                                    .padding(14)
+                                    .background(CHCTheme.panel)
+                                    .overlay(
+                                        RoundedRectangle(cornerRadius: 12, style: .continuous)
+                                            .stroke(CHCTheme.line, lineWidth: 1)
+                                    )
+                                    .clipShape(RoundedRectangle(cornerRadius: 12, style: .continuous))
                                 }
                                 .buttonStyle(HumidorPressStyle())
                             }
@@ -119,7 +124,7 @@ struct BarcodeScannerView_Fallback: View {
             }
             .navigationTitle("Scan")
             .navigationBarTitleDisplayMode(.inline)
-            .humidorNavigationChrome()
+            .chcNavigationChrome()
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) {
                     Button("Close") { dismiss() }

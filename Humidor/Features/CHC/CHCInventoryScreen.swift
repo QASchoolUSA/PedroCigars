@@ -10,6 +10,7 @@ struct CHCInventoryScreen: View {
     @State private var editing: CHCNotebookItem?
     @State private var creating = false
     @State private var savedToast = false
+    @State private var capturing = false
 
     private var english: Bool { store.isEnglish }
     private var cigars: Bool { kind == .cigars }
@@ -39,25 +40,12 @@ struct CHCInventoryScreen: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
             CHCPageHead(
-                title: cigars
-                    ? CHCCopy.t("Mi humidor", "My humidor", english: english)
-                    : CHCCopy.t("Mi bar", "My bar", english: english),
                 detail: CHCCopy.t(
                     "Inventario editable · la disponibilidad inicial debe confirmarse.",
                     "Editable inventory · initial availability must be confirmed.",
                     english: english
-                ),
-                actionTitle: CHCCopy.t("Añadir referencia", "Add reference", english: english),
-                action: { creating = true }
+                )
             )
-            TextField(CHCCopy.t("Buscar por nombre, perfil…", "Search name, profile…", english: english), text: $search)
-                .textInputAutocapitalization(.never)
-                .autocorrectionDisabled()
-                .padding(.horizontal, 12)
-                .frame(minHeight: 43)
-                .background(CHCTheme.field)
-                .overlay(RoundedRectangle(cornerRadius: 8).stroke(CHCTheme.line, lineWidth: 1))
-                .foregroundStyle(CHCTheme.text)
             Picker(CHCCopy.t("Filtrar", "Filter", english: english), selection: $filter) {
                 Text(CHCCopy.t("Todas las referencias", "All references", english: english)).tag("all")
                 Text(CHCCopy.t("Disponibles", "Available", english: english)).tag("active")
@@ -73,10 +61,34 @@ struct CHCInventoryScreen: View {
                 .foregroundStyle(CHCTheme.muted)
             if visible.isEmpty {
                 CHCEmpty(text: CHCCopy.t("No hay resultados.", "No results.", english: english))
+                CHCButton(
+                    title: cigars
+                        ? CHCCopy.t("Añadir un cigarro", "Add a cigar", english: english)
+                        : CHCCopy.t("Añadir referencia", "Add reference", english: english),
+                    kind: .primary
+                ) {
+                    startAdd()
+                }
             } else {
                 ForEach(visible) { item in
                     card(item)
                 }
+            }
+        }
+        .searchable(
+            text: $search,
+            prompt: CHCCopy.t("Buscar por nombre, perfil…", "Search name, profile…", english: english)
+        )
+        .toolbar {
+            ToolbarItem(placement: .topBarTrailing) {
+                Button(action: startAdd) {
+                    Image(systemName: "plus")
+                }
+                .accessibilityLabel(
+                    cigars
+                        ? CHCCopy.t("Añadir un cigarro", "Add a cigar", english: english)
+                        : CHCCopy.t("Añadir referencia", "Add reference", english: english)
+                )
             }
         }
         .sheet(isPresented: $creating) {
@@ -84,6 +96,11 @@ struct CHCInventoryScreen: View {
                 savedToast = true
             }) {
                 creating = false
+            }
+        }
+        .sheet(isPresented: $capturing) {
+            CHCAddCigarView(store: store) {
+                capturing = false
             }
         }
         .sheet(item: $editing) { item in
@@ -114,6 +131,14 @@ struct CHCInventoryScreen: View {
                         }
                     }
             }
+        }
+    }
+
+    private func startAdd() {
+        if cigars {
+            capturing = true
+        } else {
+            creating = true
         }
     }
 

@@ -142,6 +142,38 @@ final class HumidorCoreTests: XCTestCase {
         )
     }
 
+    @MainActor
+    func testAddCigarFromCatalogNameFillsCHCProfileAndIncrements() throws {
+        let directory = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString, isDirectory: true)
+        let store = CHCNotebookStore(directory: directory)
+        let before = store.notebook.cigars.count
+        let seededQuantity = Int(store.notebook.cigars.first { $0.name == "Cohiba Behike 56" }?.quantity ?? "") ?? 0
+
+        let added = store.addCigar(name: "Cohiba Behike 56", quantity: 2)
+        XCTAssertTrue(added.incremented)
+        XCTAssertEqual(added.item.name, "Cohiba Behike 56")
+        XCTAssertEqual(added.item.quantity, String(seededQuantity + 2))
+        XCTAssertTrue(added.item.active)
+        XCTAssertNotNil(added.item.intensity)
+        XCTAssertFalse(added.item.tags.isEmpty)
+        XCTAssertEqual(store.notebook.cigars.count, before)
+
+        let again = store.addCigar(name: "cohiba behike 56", quantity: 3)
+        XCTAssertTrue(again.incremented)
+        XCTAssertEqual(again.item.quantity, String(seededQuantity + 5))
+        XCTAssertEqual(store.notebook.cigars.count, before)
+
+        let custom = store.addCigar(name: "House Blend Robusto", category: "Nicaragua", quantity: 1)
+        XCTAssertFalse(custom.incremented)
+        XCTAssertEqual(custom.item.category, "Nicaragua")
+        XCTAssertEqual(store.notebook.cigars.count, before + 1)
+    }
+
+    func testPairingReferenceMatchesBehike() {
+        let reference = CigarPairingService.shared.reference(matching: "Cohiba Behike 56 BHK 56")
+        XCTAssertEqual(reference?.name, "Cohiba Behike 56")
+    }
+
     func testUnknownCigarStillGetsFallbackPairings() {
         let pairings = CigarPairingService.shared.pairings(
             brand: "House",

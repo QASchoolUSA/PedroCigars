@@ -27,23 +27,12 @@ struct CHCJournalScreen: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
             CHCPageHead(
-                title: CHCCopy.t("Diario de experiencias", "Tasting journal", english: english),
                 detail: CHCCopy.t(
                     "Evaluaciones personales, confirmadas o pendientes. También las fallidas.",
                     "Personal evaluations, confirmed or pending. Include failed pairings.",
                     english: english
-                ),
-                actionTitle: CHCCopy.t("Nueva evaluación", "New evaluation", english: english),
-                action: { onEdit(CHCJournalDraft()) }
+                )
             )
-            TextField(CHCCopy.t("Buscar experiencias…", "Search experiences…", english: english), text: $search)
-                .textInputAutocapitalization(.never)
-                .autocorrectionDisabled()
-                .padding(.horizontal, 12)
-                .frame(minHeight: 43)
-                .background(CHCTheme.field)
-                .overlay(RoundedRectangle(cornerRadius: 8).stroke(CHCTheme.line, lineWidth: 1))
-                .foregroundStyle(CHCTheme.text)
             Picker("Filter", selection: $filter) {
                 Text(CHCCopy.t("Todas", "All", english: english)).tag("all")
                 Text(CHCCopy.t("Confirmadas por mí", "Confirmed by me", english: english)).tag("confirmed")
@@ -63,6 +52,10 @@ struct CHCJournalScreen: View {
                 }
             }
         }
+        .searchable(
+            text: $search,
+            prompt: CHCCopy.t("Buscar experiencias…", "Search experiences…", english: english)
+        )
     }
 
     private func card(_ entry: CHCJournalEntry) -> some View {

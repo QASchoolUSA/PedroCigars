@@ -27,7 +27,6 @@ struct CHCArchiveScreen: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
             CHCPageHead(
-                title: CHCCopy.t("Archivo CHC", "CHC archive", english: english),
                 detail: CHCCopy.t(
                     "Documentación original recuperada · marzo y abril de 2026.",
                     "Original recovered records · March and April 2026.",
@@ -39,15 +38,6 @@ struct CHCArchiveScreen: View {
                 "The book states personal experiences, but individual confirmation was not recovered. The calendar contains suggestions, not tests. Ratings retain their original scale.",
                 english: english
             ))
-            TextField(CHCCopy.t("Buscar cigarro o bebida…", "Search cigar or drink…", english: english), text: $search)
-                .textInputAutocapitalization(.never)
-                .autocorrectionDisabled()
-                .padding(.horizontal, 12)
-                .frame(minHeight: 43)
-                .background(CHCTheme.field)
-                .overlay(RoundedRectangle(cornerRadius: 8).stroke(CHCTheme.line, lineWidth: 1))
-                .foregroundStyle(CHCTheme.text)
-                .onChange(of: search) { _, _ in limit = 30 }
             Picker("Origin", selection: $origin) {
                 Text(CHCCopy.t("Todos los orígenes", "All origins", english: english)).tag("all")
                 Text(CHCCopy.t("Libro maestro", "Master book", english: english)).tag("book")
@@ -89,6 +79,11 @@ struct CHCArchiveScreen: View {
                 }
             }
         }
+        .searchable(
+            text: $search,
+            prompt: CHCCopy.t("Buscar cigarro o bebida…", "Search cigar or drink…", english: english)
+        )
+        .onChange(of: search) { _, _ in limit = 30 }
     }
 
     private func row(_ record: CHCArchiveRecord) -> some View {

@@ -3,7 +3,6 @@ import UniformTypeIdentifiers
 
 struct CHCDataScreen: View {
     @ObservedObject var store: CHCNotebookStore
-    var onOpenTool: (CHCCollectionTool) -> Void
     var onToast: (String) -> Void
 
     @State private var importing = false
@@ -16,7 +15,6 @@ struct CHCDataScreen: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 14) {
             CHCPageHead(
-                title: CHCCopy.t("Datos y respaldo", "Data & backup", english: english),
                 detail: CHCCopy.t("Control de tus inventarios y experiencias.", "Manage your inventories and tastings.", english: english)
             )
             CHCPanel {
@@ -79,25 +77,6 @@ struct CHCDataScreen: View {
                     .foregroundStyle(CHCTheme.muted)
                 }
             }
-            CHCPanel {
-                VStack(alignment: .leading, spacing: 10) {
-                    Text(CHCCopy.t("Humidor del teléfono", "Phone humidor", english: english))
-                        .font(HumidorFont.display(23, weight: .regular))
-                        .foregroundStyle(CHCTheme.text)
-                    Text(CHCCopy.t(
-                        "El gabinete, el sensor Govee, el valor, los rangos y la cuenta siguen disponibles aquí.",
-                        "The cabinet, Govee sensor, worth, ranks, and account stay available here.",
-                        english: english
-                    ))
-                    .font(HumidorFont.body(15))
-                    .foregroundStyle(CHCTheme.muted)
-                    toolButton(CHCCopy.t("Gabinete y clima", "Cabinet and climate", english: english), .cabinet)
-                    toolButton(CHCCopy.t("Añadir un cigarro", "Add a cigar", english: english), .add)
-                    toolButton(CHCCopy.t("Valor de la colección", "Collection worth", english: english), .worth)
-                    toolButton(CHCCopy.t("Rangos", "Ranks", english: english), .ranks)
-                    toolButton(CHCCopy.t("Cuenta", "Account", english: english), .account)
-                }
-            }
         }
         .fileImporter(isPresented: $importing, allowedContentTypes: [.json]) { result in
             switch result {
@@ -132,10 +111,6 @@ struct CHCDataScreen: View {
                 pendingImport = nil
             }
         }
-    }
-
-    private func toolButton(_ title: String, _ tool: CHCCollectionTool) -> some View {
-        CHCButton(title: title) { onOpenTool(tool) }
     }
 
     private func exportBackup() {

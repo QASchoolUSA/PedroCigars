@@ -1,30 +1,36 @@
 import Foundation
 
-enum CHCPage: String, CaseIterable, Identifiable {
-    case home, pair, cigars, drinks, journal, archive, settings
+enum CHCTab: String, CaseIterable, Identifiable, Hashable {
+    case home, humidor, pair, journal, more
     var id: String { rawValue }
-
-    var icon: String {
-        switch self {
-        case .home: return "square.grid.2x2"
-        case .pair: return "magnifyingglass"
-        case .cigars: return "archivebox"
-        case .drinks: return "wineglass"
-        case .journal: return "book"
-        case .archive: return "tray.full"
-        case .settings: return "plus.circle"
-        }
-    }
 
     func label(english: Bool) -> String {
         switch self {
         case .home: return english ? "Home" : "Inicio"
+        case .humidor: return english ? "Humidor" : "Humidor"
         case .pair: return english ? "Pairings" : "Maridajes"
-        case .cigars: return english ? "My humidor" : "Mi humidor"
-        case .drinks: return english ? "My bar" : "Mi bar"
         case .journal: return english ? "Journal" : "Diario"
-        case .archive: return english ? "CHC archive" : "Archivo CHC"
-        case .settings: return english ? "Data" : "Datos"
+        case .more: return english ? "More" : "Más"
+        }
+    }
+
+    var icon: String {
+        switch self {
+        case .home: return "house"
+        case .humidor: return "archivebox"
+        case .pair: return "wineglass"
+        case .journal: return "book"
+        case .more: return "ellipsis.circle"
+        }
+    }
+
+    var selectedIcon: String {
+        switch self {
+        case .home: return "house.fill"
+        case .humidor: return "archivebox.fill"
+        case .pair: return "wineglass.fill"
+        case .journal: return "book.fill"
+        case .more: return "ellipsis.circle.fill"
         }
     }
 }

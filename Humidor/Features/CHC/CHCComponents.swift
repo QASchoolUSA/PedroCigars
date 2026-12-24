@@ -2,19 +2,22 @@ import SwiftUI
 import UIKit
 
 struct CHCPageHead: View {
-    let title: String
+    var title: String? = nil
     let detail: String
     var actionTitle: String? = nil
     var action: (() -> Void)? = nil
 
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
-            Text(title)
-                .font(HumidorFont.display(29, weight: .regular))
-                .foregroundStyle(CHCTheme.text)
-                .fixedSize(horizontal: false, vertical: true)
+            if let title, !title.isEmpty {
+                Text(title)
+                    .font(HumidorFont.display(.title, weight: .regular))
+                    .foregroundStyle(CHCTheme.text)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .accessibilityAddTraits(.isHeader)
+            }
             Text(detail)
-                .font(HumidorFont.body(15))
+                .font(HumidorFont.body(.body))
                 .foregroundStyle(CHCTheme.muted)
                 .fixedSize(horizontal: false, vertical: true)
             if let actionTitle, let action {
@@ -22,7 +25,21 @@ struct CHCPageHead: View {
             }
         }
         .frame(maxWidth: .infinity, alignment: .leading)
-        .padding(.bottom, 8)
+        .padding(.bottom, 4)
+    }
+}
+
+extension View {
+    /// Native navigation chrome that keeps the CHC palette on grouped iOS screens.
+    func chcNavigationChrome() -> some View {
+        self
+            .toolbarBackground(CHCTheme.sidebar.opacity(0.94), for: .navigationBar)
+            .toolbarBackground(.visible, for: .navigationBar)
+            .toolbarColorScheme(.dark, for: .navigationBar)
+            .toolbarBackground(.ultraThinMaterial, for: .tabBar)
+            .toolbarBackground(.visible, for: .tabBar)
+            .toolbarColorScheme(.dark, for: .tabBar)
+            .tint(CHCTheme.gold)
     }
 }
 

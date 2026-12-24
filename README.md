@@ -50,4 +50,6 @@ Ink `#12110F` · Walnut `#1C1A18` · Smoke `#262421` · Ash `#EFE9DE` · Mist `#
 
 ## Tabs
 
-Cabinet · Add · Worth · Ranks · You
+Home · Humidor · Pairings · Journal · More
+
+The humidor **+** button adds a cigar by barcode, a photo of the ring, a library photo, catalog search, or manual entry. My bar, the CHC archive, cabinet climate, worth, ranks, data, and account live under More.

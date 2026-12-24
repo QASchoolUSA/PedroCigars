@@ -40,7 +40,6 @@ struct CHCPairScreen: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 14) {
             CHCPageHead(
-                title: CHCCopy.t("Buscador de maridajes", "Pairing finder", english: english),
                 detail: CHCCopy.t(
                     "Compatibilidad sensorial bidireccional · modelo CHC 40/30/20/10.",
                     "Two-way sensory compatibility · CHC 40/30/20/10 model.",

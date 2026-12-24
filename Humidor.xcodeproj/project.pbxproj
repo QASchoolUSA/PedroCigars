@@ -54,6 +54,8 @@
 		88A2762AC635FD50DDD400DB /* WorthAnalytics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53E6376C1EB629FEFA98F987 /* WorthAnalytics.swift */; };
 		96C9A0E3691DA13E7F1AAE76 /* ClimateCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9EAC966941DB6A90D9285053 /* ClimateCard.swift */; };
 		96E20CC62E2F96A9F6A1B588 /* CHCComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1F4FF533D95C29BEC63576C /* CHCComponents.swift */; };
+		C33E38C33E38C33E38C33E38 /* CHCAddCigarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A11C16A11C16A11C16A11C16 /* CHCAddCigarView.swift */; };
+		D44F49D44F49D44F49D44F49 /* CHCMoreScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = B22D27B22D27B22D27B22D27 /* CHCMoreScreen.swift */; };
 		9DA03FC7E98CFB1BE63441E1 /* SmokeCelebrationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4CE2EF2FC4188A742581245 /* SmokeCelebrationView.swift */; };
 		A6090A05CDCF4797E6A641DF /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7CFAD2C6AD806C81FA85D39 /* Theme.swift */; };
 		A8F40D47160171FFBC385D5C /* VisualFingerprintService.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3233D8B9968F679927D32B1 /* VisualFingerprintService.swift */; };
@@ -161,6 +163,8 @@
 		EA64B46EBAAE5036A50C530D /* SmokePlateA.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = SmokePlateA.png; sourceTree = "<group>"; };
 		EFBCF584872F66F89375A2EA /* GoveeH5074Parser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoveeH5074Parser.swift; sourceTree = "<group>"; };
 		F1F4FF533D95C29BEC63576C /* CHCComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CHCComponents.swift; sourceTree = "<group>"; };
+		A11C16A11C16A11C16A11C16 /* CHCAddCigarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CHCAddCigarView.swift; sourceTree = "<group>"; };
+		B22D27B22D27B22D27B22D27 /* CHCMoreScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CHCMoreScreen.swift; sourceTree = "<group>"; };
 		F4FAD466AAE1C9E0C54C953D /* catalog_note.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = catalog_note.txt; sourceTree = "<group>"; };
 		F5B03698B978AE08DEB9D85B /* chc_pairing_archive.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = chc_pairing_archive.json; sourceTree = "<group>"; };
 		FA6CB0BA1875977471713FD2 /* Secrets.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Secrets.plist; sourceTree = "<group>"; };
@@ -254,7 +258,9 @@
 			isa = PBXGroup;
 			children = (
 				9D9267F9C0297A231DD5FCF5 /* CHCArchiveScreen.swift */,
+				A11C16A11C16A11C16A11C16 /* CHCAddCigarView.swift */,
 				F1F4FF533D95C29BEC63576C /* CHCComponents.swift */,
+				B22D27B22D27B22D27B22D27 /* CHCMoreScreen.swift */,
 				D8FC18FCF6C9C4CFAFD4A85B /* CHCCopy.swift */,
 				C11CAF9362C0EC2B83AB47B4 /* CHCDataScreen.swift */,
 				DD593CEC51E62F300B0B85A3 /* CHCHomeScreen.swift */,
@@ -571,6 +577,8 @@
 				C1C7C6D9B15A3550FA132561 /* BarcodeScannerView.swift in Sources */,
 				D052F5C0893EFD7EF0B64B69 /* CHCArchiveScreen.swift in Sources */,
 				96E20CC62E2F96A9F6A1B588 /* CHCComponents.swift in Sources */,
+				C33E38C33E38C33E38C33E38 /* CHCAddCigarView.swift in Sources */,
+				D44F49D44F49D44F49D44F49 /* CHCMoreScreen.swift in Sources */,
 				77B52445171D64D35507010D /* CHCCopy.swift in Sources */,
 				4898CE8974ED0148AA76C7D0 /* CHCDataScreen.swift in Sources */,
 				14391F4D2CAFE2D1E432582F /* CHCHomeScreen.swift in Sources */,

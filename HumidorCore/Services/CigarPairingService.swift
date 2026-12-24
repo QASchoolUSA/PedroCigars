@@ -238,6 +238,17 @@ public final class CigarPairingService: @unchecked Sendable {
             ?? barDrinks.first { Self.normalize($0.name).contains(key) || key.contains(Self.normalize($0.name)) }
     }
 
+    /// Closest seeded humidor profile for a catalog, barcode, or band-photo name.
+    public func reference(matching query: String) -> PairingHumidorCigar? {
+        let tokens = Self.tokens(query)
+        guard !tokens.isEmpty else { return nil }
+        return humidorReferences
+            .map { ($0, Self.matchScore(queryTokens: tokens, candidate: $0.name)) }
+            .filter { $0.1 >= 2 }
+            .max(by: { $0.1 < $1.1 })?
+            .0
+    }
+
     public func cigars(forDrink drinkName: String, limit: Int = 6) -> [DrinkCigarMatch] {
         let key = Self.normalize(drinkName)
         var matches: [DrinkCigarMatch] = records.compactMap { record in

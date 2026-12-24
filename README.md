@@ -50,6 +50,6 @@ Ink `#12110F` · Walnut `#1C1A18` · Smoke `#262421` · Ash `#EFE9DE` · Mist `#
 
 ## Tabs
 
-Home · Humidor · Pairings · Journal · More
+Home · Humidor · Pairings · Journal · More, on the bottom tab bar. On iOS 26 that bar uses the system Liquid Glass appearance.
 
 The humidor **+** button adds a cigar by barcode, a photo of the ring, a library photo, catalog search, or manual entry. My bar, the CHC archive, cabinet climate, worth, ranks, data, and account live under More.

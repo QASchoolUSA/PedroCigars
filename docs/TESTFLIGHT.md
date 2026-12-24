@@ -17,4 +17,5 @@
 
 - Leaderboard defaults **opt-out**
 - Camera / photo library / Bluetooth usage strings are in Info.plist
+- `ITSAppUsesNonExemptEncryption` is `false`: the app uses HTTPS and an MD5 digest for catalog IDs, with no custom or non-exempt encryption
 - No purchase links for Cuban catalog SKUs in US build

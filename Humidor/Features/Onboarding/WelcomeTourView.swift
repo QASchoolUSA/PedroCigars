@@ -2,6 +2,7 @@ import SwiftUI
 
 struct WelcomeTourView: View {
     var onFinished: () -> Void
+    var onDemo: (() -> Void)? = nil
 
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @State private var pageIndex = 0
@@ -39,12 +40,29 @@ struct WelcomeTourView: View {
                 pageDots
                     .padding(.bottom, 20)
 
-                Button(action: advanceOrFinish) {
-                    Text(pageIndex == pages.count - 1 ? "Get started" : "Continue")
+                VStack(spacing: 10) {
+                    Button(action: advanceOrFinish) {
+                        Text(pageIndex == pages.count - 1 ? "Get started" : "Continue")
+                    }
+                    .buttonStyle(BrassButtonStyle())
+
+                    if onDemo != nil {
+                        Button(action: enterDemo) {
+                            Text("Continue in demo mode")
+                                .font(HumidorFont.body(.subheadline, weight: .medium))
+                                .foregroundStyle(HumidorTheme.brass)
+                                .frame(maxWidth: .infinity)
+                                .frame(minHeight: 48)
+                                .overlay(
+                                    RoundedRectangle(cornerRadius: HumidorTheme.controlRadius, style: .continuous)
+                                        .stroke(HumidorTheme.brass, lineWidth: 1)
+                                )
+                        }
+                        .accessibilityLabel("Continue in demo mode")
+                    }
                 }
-                .buttonStyle(BrassButtonStyle())
                 .padding(.horizontal, HumidorTheme.pagePadding)
-                .padding(.bottom, 36)
+                .padding(.bottom, 28)
             }
             .opacity(exiting ? 0 : 1)
             .offset(y: exiting && !reduceMotion ? -12 : 0)
@@ -80,6 +98,11 @@ struct WelcomeTourView: View {
         } else {
             finish()
         }
+    }
+
+    private func enterDemo() {
+        HumidorHaptics.success()
+        onDemo?()
     }
 
     private func finish() {

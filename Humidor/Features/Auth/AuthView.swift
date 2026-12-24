@@ -104,11 +104,16 @@ struct AuthView: View {
                         auth.enterDemo()
                     } label: {
                         Text("Continue in demo mode")
-                            .font(HumidorFont.body(.subheadline, weight: .medium))
-                            .foregroundStyle(HumidorTheme.mist)
+                            .font(HumidorFont.body(.body, weight: .medium))
+                            .foregroundStyle(HumidorTheme.brass)
                             .frame(maxWidth: .infinity)
-                            .frame(minHeight: 44)
+                            .frame(minHeight: 52)
+                            .overlay(
+                                RoundedRectangle(cornerRadius: HumidorTheme.controlRadius, style: .continuous)
+                                    .stroke(HumidorTheme.brass, lineWidth: 1)
+                            )
                     }
+                    .accessibilityLabel("Continue in demo mode")
 
                     if let message = auth.errorMessage {
                         Text(message)

@@ -10,11 +10,17 @@ struct RootView: View {
             if !auth.isReady {
                 BootstrapSplashView()
             } else if !hasCompletedWelcomeTour {
-                WelcomeTourView {
-                    withAnimation(HumidorMotion.page(reduceMotion: reduceMotion)) {
+                WelcomeTourView(
+                    onFinished: {
+                        withAnimation(HumidorMotion.page(reduceMotion: reduceMotion)) {
+                            hasCompletedWelcomeTour = true
+                        }
+                    },
+                    onDemo: {
                         hasCompletedWelcomeTour = true
+                        auth.enterDemo()
                     }
-                }
+                )
             } else if auth.isAuthenticated {
                 MainTabView()
             } else {
